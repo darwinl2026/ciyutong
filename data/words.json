@@ -1,8 +1,79 @@
 {
   "version": "2.0",
-  "backupDate": "2026-10-25T14:07:08.941Z",
+  "backupDate": "2026-11-15T07:37:59.789Z",
   "english": {
-    "words": [],
+    "words": [
+      {
+        "id": 1,
+        "word": "After class, we share school duties.",
+        "meaning": "下课后，我们分担班级值日工作。",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [],
+        "addedAt": "2026-11-08T07:03:01.262Z",
+        "source": "custom_book:book_1792761634770"
+      },
+      {
+        "id": 2,
+        "word": "We clean the blackboard and sweep the floor.",
+        "meaning": "我们擦黑板，扫地。",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [],
+        "addedAt": "2026-11-08T07:03:01.263Z",
+        "source": "custom_book:book_1792761634770"
+      },
+      {
+        "id": 3,
+        "word": "We tidy up the desks and chairs, and take out the rubbish.",
+        "meaning": "我们整理桌椅，把垃圾倒出去。",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [],
+        "addedAt": "2026-11-08T07:03:01.263Z",
+        "source": "custom_book:book_1792761634770"
+      },
+      {
+        "id": 4,
+        "word": "clean the blackboard-",
+        "meaning": "擦黑板",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [],
+        "addedAt": "2026-11-08T07:03:01.263Z",
+        "source": "custom_book:book_1792761634770"
+      },
+      {
+        "id": 5,
+        "word": "sweep the floor-",
+        "meaning": "扫地",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [],
+        "addedAt": "2026-11-08T07:03:01.263Z",
+        "source": "custom_book:book_1792761634770"
+      },
+      {
+        "id": 6,
+        "word": "tidy up the desks and chairs",
+        "meaning": "整理桌椅",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [],
+        "addedAt": "2026-11-08T07:03:01.263Z",
+        "source": "custom_book:book_1792761634770"
+      },
+      {
+        "id": 7,
+        "word": "take out the rubbish-",
+        "meaning": "把垃圾倒出去",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [],
+        "addedAt": "2026-11-08T07:03:01.263Z",
+        "source": "custom_book:book_1792761634770"
+      }
+    ],
     "errors": {
       "tonight": 1,
       "this afternoon": 1,
@@ -19313,7 +19384,8 @@
         "children": [
           "book_1791478157428",
           "book_1791814643253",
-          "book_1792933332261"
+          "book_1792933332261",
+          "book_1794728061420"
         ]
       },
       "book_1791478157428": {
@@ -20421,6 +20493,86 @@
           }
         ],
         "createdAt": "2026-10-25T13:09:02.386Z"
+      },
+      "book_1794728061420": {
+        "id": "book_1794728061420",
+        "type": "book",
+        "name": "U5",
+        "parent": "folder_1791478157422",
+        "children": [],
+        "words": [
+          {
+            "word": "实际",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "抵达",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "棉衣",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "细菌",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "一滴",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "金字塔",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "埃及",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "一堆",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "基础",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "彻成",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2026-11-15T07:34:21.420Z"
       }
     },
     "deletedWords": {
@@ -20802,7 +20954,17 @@
       "流离失所": "2026-10-25T14:00:55.375Z",
       "家破人亡": "2026-10-25T14:00:55.375Z",
       "民不聊生": "2026-10-25T14:00:55.375Z",
-      "内忧外患": "2026-10-25T14:00:55.375Z"
+      "内忧外患": "2026-10-25T14:00:55.375Z",
+      "实际": "2026-11-15T07:34:24.270Z",
+      "抵达": "2026-11-15T07:34:24.270Z",
+      "棉衣": "2026-11-15T07:34:24.270Z",
+      "细菌": "2026-11-15T07:34:24.270Z",
+      "一滴": "2026-11-15T07:34:24.270Z",
+      "金字塔": "2026-11-15T07:34:24.270Z",
+      "埃及": "2026-11-15T07:34:24.270Z",
+      "一堆": "2026-11-15T07:34:24.270Z",
+      "基础": "2026-11-15T07:34:24.270Z",
+      "彻成": "2026-11-15T07:34:24.270Z"
     },
     "deletedErrors": {
       "碉": "2026-09-24T15:15:06.468Z"
