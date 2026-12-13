@@ -1,79 +1,8 @@
 {
   "version": "2.0",
-  "backupDate": "2026-11-15T08:19:43.055Z",
+  "backupDate": "2026-12-13T13:27:55.519Z",
   "english": {
-    "words": [
-      {
-        "id": 1,
-        "word": "After class, we share school duties.",
-        "meaning": "下课后，我们分担班级值日工作。",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-11-08T07:03:01.262Z",
-        "source": "custom_book:book_1792761634770"
-      },
-      {
-        "id": 2,
-        "word": "We clean the blackboard and sweep the floor.",
-        "meaning": "我们擦黑板，扫地。",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-11-08T07:03:01.263Z",
-        "source": "custom_book:book_1792761634770"
-      },
-      {
-        "id": 3,
-        "word": "We tidy up the desks and chairs, and take out the rubbish.",
-        "meaning": "我们整理桌椅，把垃圾倒出去。",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-11-08T07:03:01.263Z",
-        "source": "custom_book:book_1792761634770"
-      },
-      {
-        "id": 4,
-        "word": "clean the blackboard-",
-        "meaning": "擦黑板",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-11-08T07:03:01.263Z",
-        "source": "custom_book:book_1792761634770"
-      },
-      {
-        "id": 5,
-        "word": "sweep the floor-",
-        "meaning": "扫地",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-11-08T07:03:01.263Z",
-        "source": "custom_book:book_1792761634770"
-      },
-      {
-        "id": 6,
-        "word": "tidy up the desks and chairs",
-        "meaning": "整理桌椅",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-11-08T07:03:01.263Z",
-        "source": "custom_book:book_1792761634770"
-      },
-      {
-        "id": 7,
-        "word": "take out the rubbish-",
-        "meaning": "把垃圾倒出去",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-11-08T07:03:01.263Z",
-        "source": "custom_book:book_1792761634770"
-      }
-    ],
+    "words": [],
     "errors": {
       "tonight": 1,
       "this afternoon": 1,
@@ -14815,13 +14744,13 @@
       "may waits for the train on sunday.": "2026-10-23T07:00:43.784Z",
       "--which one do you like?": "2026-10-23T07:00:43.784Z",
       "--i like the white one.": "2026-10-23T07:00:43.784Z",
-      "after class, we share school duties.": "2026-10-23T13:21:00.869Z",
-      "we clean the blackboard and sweep the floor.": "2026-10-23T13:21:00.869Z",
-      "we tidy up the desks and chairs, and take out the rubbish.": "2026-10-23T13:21:00.869Z",
-      "tidy up the desks and chairs": "2026-10-23T13:21:00.869Z",
-      "clean the blackboard-": "2026-10-23T13:21:00.869Z",
-      "sweep the floor-": "2026-10-23T13:21:00.869Z",
-      "take out the rubbish-": "2026-10-23T13:21:00.869Z",
+      "after class, we share school duties.": "2026-11-29T07:38:25.607Z",
+      "we clean the blackboard and sweep the floor.": "2026-11-29T07:38:25.607Z",
+      "we tidy up the desks and chairs, and take out the rubbish.": "2026-11-29T07:38:25.607Z",
+      "tidy up the desks and chairs": "2026-11-29T07:38:25.607Z",
+      "clean the blackboard-": "2026-11-29T07:38:25.607Z",
+      "sweep the floor-": "2026-11-29T07:38:25.607Z",
+      "take out the rubbish-": "2026-11-29T07:38:25.607Z",
       "children, what school duties do you do?": "2026-10-23T13:21:46.220Z",
       "i usually sweep the floor. tuesday is my duty day.": "2026-10-23T13:21:46.220Z",
       "i usually tidy up the desks and chairs on thursdays.": "2026-10-23T13:21:46.220Z",
@@ -15133,8 +15062,7 @@
           "folder_1788657503293",
           "folder_1791478157421",
           "folder_1791478157422",
-          "folder_1791808635468",
-          "book_1789653093552"
+          "folder_1791808635468"
         ]
       },
       "folder_1778163196395": {
@@ -16749,7 +16677,7 @@
           "book_1788657774577",
           "book_1788657815339",
           "book_1788657931565",
-          "book_1788657903275",
+          "book_1797168378109",
           "book_1788657967496"
         ]
       },
@@ -18394,230 +18322,6 @@
         ],
         "createdAt": "2026-09-06T01:23:35.339Z"
       },
-      "book_1788657903275": {
-        "id": "book_1788657903275",
-        "type": "book",
-        "name": "第七单元",
-        "parent": "folder_1788657503293",
-        "children": [],
-        "words": [
-          {
-            "word": "侵入",
-            "meaning": "用武力强行进入；侵入",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "敌军侵入了边境，遭到了顽强抵抗。"
-            ]
-          },
-          {
-            "word": "飘落",
-            "meaning": "飘着落下",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "秋天到了，树叶一片片飘落下来。"
-            ]
-          },
-          {
-            "word": "粉妆玉砌",
-            "meaning": "用白粉装饰，用白玉砌成，形容雪景",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "一场大雪后，整个村庄粉妆玉砌，美极了。"
-            ]
-          },
-          {
-            "word": "彩虹",
-            "meaning": "雨后天空中出现的彩色圆弧",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "雨过天晴，天空出现了一道美丽的彩虹。"
-            ]
-          },
-          {
-            "word": "俗话",
-            "meaning": "通俗并广泛流行的话",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "俗话说：“早睡早起身体好。”"
-            ]
-          },
-          {
-            "word": "瑞雪",
-            "meaning": "应时的好雪，预兆丰年",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "瑞雪兆丰年，明年一定是个好收成。"
-            ]
-          },
-          {
-            "word": "供应",
-            "meaning": "以物资满足需要",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "超市供应各种新鲜蔬菜。"
-            ]
-          },
-          {
-            "word": "第22课",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "精巧",
-            "meaning": "精细巧妙",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "这个木雕非常精巧，每一处细节都很用心。"
-            ]
-          },
-          {
-            "word": "身段",
-            "meaning": "身体的样子、姿态",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "舞蹈演员的身段非常优美。"
-            ]
-          },
-          {
-            "word": "适宜",
-            "meaning": "合适；相宜",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "这里的气候适宜种植水稻。"
-            ]
-          },
-          {
-            "word": "寻常",
-            "meaning": "平常；普通",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "对他来说，这是很寻常的一天。"
-            ]
-          },
-          {
-            "word": "忘却",
-            "meaning": "忘记",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "那段不愉快的经历，他早已忘却了。"
-            ]
-          },
-          {
-            "word": "安稳",
-            "meaning": "稳当；平稳",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "他睡得很安稳，一觉到天亮。"
-            ]
-          },
-          {
-            "word": "悠然",
-            "meaning": "悠闲的样子",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "他悠然自得地坐在湖边钓鱼。"
-            ]
-          },
-          {
-            "word": "恩惠",
-            "meaning": "给予的好处",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "我们应当记住别人对我们的恩惠。"
-            ]
-          },
-          {
-            "word": "湘菜",
-            "meaning": "湖南风味的菜肴",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "湘菜以辣闻名，剁椒鱼头是经典菜。"
-            ]
-          },
-          {
-            "word": "粤菜",
-            "meaning": "广东风味的菜肴",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "粤菜讲究食材新鲜，口味清淡。"
-            ]
-          },
-          {
-            "word": "蜀绣",
-            "meaning": "四川的刺绣，中国四大名绣之一",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "蜀绣的针法严谨，色彩鲜艳。"
-            ]
-          },
-          {
-            "word": "苏绣",
-            "meaning": "江苏的刺绣，中国四大名绣之一",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "苏绣以精细雅洁著称。"
-            ]
-          },
-          {
-            "word": "沪剧",
-            "meaning": "上海的地方戏曲剧种",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "沪剧的唱腔委婉动听。"
-            ]
-          },
-          {
-            "word": "滇剧",
-            "meaning": "云南的地方戏曲剧种",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "滇剧是云南的主要剧种之一。"
-            ]
-          },
-          {
-            "word": "窑洞",
-            "meaning": "在土崖上挖成的供人居住的洞",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "陕北的窑洞冬暖夏凉。"
-            ]
-          },
-          {
-            "word": "民居",
-            "meaning": "民间的居住建筑",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "这些古民居保存完好，很有特色。"
-            ]
-          }
-        ],
-        "createdAt": "2026-09-06T01:25:03.275Z"
-      },
       "book_1788657931565": {
         "id": "book_1788657931565",
         "type": "book",
@@ -19070,143 +18774,6 @@
         ],
         "createdAt": "2026-09-06T01:26:07.496Z"
       },
-      "book_1789653093552": {
-        "id": "book_1789653093552",
-        "type": "book",
-        "name": "生词",
-        "parent": "root",
-        "children": [],
-        "words": [
-          {
-            "word": "武装",
-            "meaning": "用武器加以装备；也指军事装备",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "这是一支用现代化装备武装起来的人民军队。"
-            ]
-          },
-          {
-            "word": "拐弯",
-            "meaning": "沿着曲线走或改变方向；也指转弯的地方",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "到了一个岔路口，她说：“往右边拐弯。”"
-            ]
-          },
-          {
-            "word": "零钱",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "检查",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "去繁就简",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "妨碍",
-            "meaning": "使事情不能顺利进行",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "在图书馆大声喧哗会妨碍别人看书。"
-            ]
-          },
-          {
-            "word": "试卷",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "诚实",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "敲打",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "召集",
-            "meaning": "通知人们聚集起来",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [
-              "村长召集村民开会，布置春耕生产。"
-            ]
-          },
-          {
-            "word": "罢工",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "商量",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "委托",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "依托",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "目录",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "循规蹈矩",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "中规中矩",
-            "meaning": "",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-09-17T13:51:33.552Z"
-      },
       "folder_1791478157421": {
         "id": "folder_1791478157421",
         "type": "folder",
@@ -19215,7 +18782,9 @@
         "children": [
           "book_1791478157427",
           "book_1791814627966",
-          "book_1792933742386"
+          "book_1792933742386",
+          "book_1795957643425",
+          "book_1797167758471"
         ]
       },
       "book_1791478157427": {
@@ -19385,7 +18954,9 @@
           "book_1791478157428",
           "book_1791814643253",
           "book_1792933332261",
-          "book_1794730775151"
+          "book_1794730775151",
+          "book_1795958181736",
+          "book_1797168030702"
         ]
       },
       "book_1791478157428": {
@@ -20566,6 +20137,765 @@
           }
         ],
         "createdAt": "2026-11-15T08:19:35.151Z"
+      },
+      "book_1795957643425": {
+        "id": "book_1795957643425",
+        "type": "book",
+        "name": "U6",
+        "parent": "folder_1791478157421",
+        "children": [],
+        "words": [
+          {
+            "word": "失魂落魄",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "缝纫机",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "疲惫",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "衣兜",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "茧子",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "冤枉",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "客栈",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "高跷",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "偏僻",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "起迪",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "撩起",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "缴费",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "锡纸",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "嘲笑",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "粗鲁",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "帐篷",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "涟漪",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "原谅",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "铠甲",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "软肋",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "奔赴",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "星辰",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "凯旋",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "姥姥",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "泥淖",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "尚未",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "遗憾",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2026-11-29T13:07:23.425Z"
+      },
+      "book_1795958181736": {
+        "id": "book_1795958181736",
+        "type": "book",
+        "name": "U6",
+        "parent": "folder_1791478157422",
+        "children": [],
+        "words": [
+          {
+            "word": "掏出",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "皱皱",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "蚕丝",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "挣钱",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "缺乏",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "包扎",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "出嫁",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "陪伴",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "猪肉",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "鲁菜",
+            "meaning": "",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2026-11-29T13:16:21.736Z"
+      },
+      "book_1797167758471": {
+        "id": "book_1797167758471",
+        "type": "book",
+        "name": "U7",
+        "parent": "folder_1791478157421",
+        "children": [],
+        "words": [
+          {
+            "word": "山居秋暝",
+            "meaning": "唐代诗人王维创作的一首山水诗，“暝”指日落时分，描写了秋天傍晚山林中的景色",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "王维的《山居秋暝》描绘了一幅清幽宁静的秋日雨后图。"
+            ]
+          },
+          {
+            "word": "浣女",
+            "meaning": "洗衣物的女子",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "诗中的“竹喧归浣女”写的是洗衣服的姑娘们结伴归来的欢笑声。"
+            ]
+          },
+          {
+            "word": "韩愈",
+            "meaning": "唐代著名文学家、思想家，唐宋八大家之首",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "韩愈的《早春呈水部张十八员外》写出了早春的生机。"
+            ]
+          },
+          {
+            "word": "润如酥",
+            "meaning": "形容春雨细腻滋润，像酥油一样",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "“天街小雨润如酥”，写出了初春小雨的细腻柔滑。"
+            ]
+          },
+          {
+            "word": "凛冽",
+            "meaning": "刺骨的寒冷",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "冬天的早晨寒风凛冽，冻得人直打哆嗦。"
+            ]
+          },
+          {
+            "word": "咯吱",
+            "meaning": "拟声词，形容物体受压发出的声音",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "走在厚厚的雪地上，脚下发出咯吱咯吱的响声。"
+            ]
+          },
+          {
+            "word": "玉屑",
+            "meaning": "玉的碎末，多用来比喻雪或细碎洁白的东西",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "一场大雪过后，树上落满了洁白的玉屑。"
+            ]
+          },
+          {
+            "word": "农谚",
+            "meaning": "关于农业生产方面的谚语",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "爷爷懂得很多农谚，常常看着天气就知道该种什么庄稼了。"
+            ]
+          },
+          {
+            "word": "馒头",
+            "meaning": "一种用发酵的面粉蒸成的食品，多为圆形",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "早餐我吃了两个热气腾腾的白馒头。"
+            ]
+          },
+          {
+            "word": "白鹭",
+            "meaning": "一种水鸟，羽毛纯白，腿长，嘴长而尖",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "水田里，几只白鹭正悠闲地踱步。"
+            ]
+          },
+          {
+            "word": "蓑毛",
+            "meaning": "鸟类（如白鹭）身上细长而松散、像蓑衣一样的羽毛",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "白鹭那雪白的蓑毛，在阳光下显得格外柔美。"
+            ]
+          },
+          {
+            "word": "嵌在",
+            "meaning": "把较小的东西卡进较大东西的凹处",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "那颗红宝石深深地嵌在戒指上，非常耀眼。"
+            ]
+          },
+          {
+            "word": "镜匣",
+            "meaning": "装镜子的匣子",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "她从镜匣里取出梳子，整理了一下头发。"
+            ]
+          },
+          {
+            "word": "嗜好",
+            "meaning": "特别深的爱好（多指不良的）",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "爷爷最大的嗜好就是每天喝一杯清茶。"
+            ]
+          },
+          {
+            "word": "清澄",
+            "meaning": "清澈，清亮透明",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "湖水清澄见底，连水底的小石子都能看得清清楚楚。"
+            ]
+          }
+        ],
+        "createdAt": "2026-12-13T13:15:58.471Z"
+      },
+      "book_1797168030702": {
+        "id": "book_1797168030702",
+        "type": "book",
+        "name": "U7",
+        "parent": "folder_1791478157422",
+        "children": [],
+        "words": [
+          {
+            "word": "王维",
+            "meaning": "唐代著名诗人、画家，字摩诘，被称为“诗佛”",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "《山居秋暝》是唐代诗人王维写的一首著名的山水诗。"
+            ]
+          },
+          {
+            "word": "王孙",
+            "meaning": "古代对贵族子弟的称呼，也泛指隐居的人",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "古诗中的“王孙自可留”，表达了诗人对隐居生活的喜爱。"
+            ]
+          },
+          {
+            "word": "睡眠",
+            "meaning": "人和动物的一种生理状态，在睡眠中身体得到休息和恢复",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "充足的睡眠对小朋友的健康成长非常重要。"
+            ]
+          },
+          {
+            "word": "寒山寺",
+            "meaning": "位于江苏省苏州市的一座著名寺庙，因唐代诗人张继的《枫桥夜泊》而闻名",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "姑苏城外寒山寺，夜半钟声到客船。"
+            ]
+          },
+          {
+            "word": "白茫茫",
+            "meaning": "形容一望无际的白色，多指雪、雾或大水",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "下了一场大雪，整个村子变得白茫茫的一片。"
+            ]
+          },
+          {
+            "word": "枕着",
+            "meaning": "把头放在枕头或其他东西上",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "他枕着双臂，躺在草地上看天上的云朵。"
+            ]
+          },
+          {
+            "word": "色素",
+            "meaning": "使物体呈现颜色的物质",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "花瓣里含有不同的色素，所以花朵才会五颜六色。"
+            ]
+          },
+          {
+            "word": "朱鹭",
+            "meaning": "一种鸟类，也就是朱鹮，羽毛呈白色，但翅膀和尾部略带粉红色",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "朱鹭是国家一级保护动物，非常珍贵。"
+            ]
+          },
+          {
+            "word": "望哨",
+            "meaning": "观察、放哨，多用来比喻白鹭站在树枝上像在站岗放哨一样",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "树枝顶端的那只白鹭，静静地站立着，就像在望哨一样。"
+            ]
+          },
+          {
+            "word": "韵在",
+            "meaning": "韵味存在、蕴含在其中，常用来形容事物具有独特的美感和情调",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "他的这篇作文语言优美，给人一种“韵在言外”的感觉。"
+            ]
+          }
+        ],
+        "createdAt": "2026-12-13T13:20:30.702Z"
+      },
+      "book_1797168378109": {
+        "id": "book_1797168378109",
+        "type": "book",
+        "name": "第七单元",
+        "parent": "folder_1788657503293",
+        "children": [],
+        "words": [
+          {
+            "word": "侵入",
+            "meaning": "用武力强行进入；侵入",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "敌军侵入了边境，遭到了顽强抵抗。"
+            ]
+          },
+          {
+            "word": "飘落",
+            "meaning": "飘着落下",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "秋天到了，树叶一片片飘落下来。"
+            ]
+          },
+          {
+            "word": "粉妆玉砌",
+            "meaning": "用白粉装饰，用白玉砌成，形容雪景",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "一场大雪后，整个村庄粉妆玉砌，美极了。"
+            ]
+          },
+          {
+            "word": "彩虹",
+            "meaning": "雨后天空中出现的彩色圆弧",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "雨过天晴，天空出现了一道美丽的彩虹。"
+            ]
+          },
+          {
+            "word": "俗话",
+            "meaning": "通俗并广泛流行的话",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "俗话说：“早睡早起身体好。”"
+            ]
+          },
+          {
+            "word": "瑞雪",
+            "meaning": "应时的好雪，预兆丰年",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "瑞雪兆丰年，明年一定是个好收成。"
+            ]
+          },
+          {
+            "word": "供应",
+            "meaning": "以物资满足需要",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "超市供应各种新鲜蔬菜。"
+            ]
+          },
+          {
+            "word": "精巧",
+            "meaning": "精细巧妙",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "这个木雕非常精巧，每一处细节都很用心。"
+            ]
+          },
+          {
+            "word": "身段",
+            "meaning": "身体的样子、姿态",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "舞蹈演员的身段非常优美。"
+            ]
+          },
+          {
+            "word": "适宜",
+            "meaning": "合适；相宜",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "这里的气候适宜种植水稻。"
+            ]
+          },
+          {
+            "word": "寻常",
+            "meaning": "平常；普通",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "对他来说，这是很寻常的一天。"
+            ]
+          },
+          {
+            "word": "忘却",
+            "meaning": "忘记",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "那段不愉快的经历，他早已忘却了。"
+            ]
+          },
+          {
+            "word": "安稳",
+            "meaning": "稳当；平稳",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "他睡得很安稳，一觉到天亮。"
+            ]
+          },
+          {
+            "word": "悠然",
+            "meaning": "悠闲的样子",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "他悠然自得地坐在湖边钓鱼。"
+            ]
+          },
+          {
+            "word": "恩惠",
+            "meaning": "给予的好处",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "我们应当记住别人对我们的恩惠。"
+            ]
+          },
+          {
+            "word": "湘菜",
+            "meaning": "湖南风味的菜肴",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "湘菜以辣闻名，剁椒鱼头是经典菜。"
+            ]
+          },
+          {
+            "word": "粤菜",
+            "meaning": "广东风味的菜肴",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "粤菜讲究食材新鲜，口味清淡。"
+            ]
+          },
+          {
+            "word": "蜀绣",
+            "meaning": "四川的刺绣，中国四大名绣之一",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "蜀绣的针法严谨，色彩鲜艳。"
+            ]
+          },
+          {
+            "word": "苏绣",
+            "meaning": "江苏的刺绣，中国四大名绣之一",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "苏绣以精细雅洁著称。"
+            ]
+          },
+          {
+            "word": "沪剧",
+            "meaning": "上海的地方戏曲剧种",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "沪剧的唱腔委婉动听。"
+            ]
+          },
+          {
+            "word": "滇剧",
+            "meaning": "云南的地方戏曲剧种",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "滇剧是云南的主要剧种之一。"
+            ]
+          },
+          {
+            "word": "赣江",
+            "meaning": "江西省最大的河流，由南向北纵贯全省",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "赣江是江西的母亲河，两岸风景秀丽。"
+            ]
+          },
+          {
+            "word": "陕北窑洞",
+            "meaning": "陕北黄土高原上的一种传统民居，在土崖上挖洞而成，冬暖夏凉",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "陕北窑洞是黄土高原上特有的民居形式。"
+            ]
+          },
+          {
+            "word": "闽江",
+            "meaning": "福建省最大的河流，流经福州入海",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "闽江穿城而过，给福州带来了丰富的水资源和美丽的景色。"
+            ]
+          },
+          {
+            "word": "皖南民居",
+            "meaning": "安徽省南部地区的传统民居建筑，以粉墙黛瓦、马头墙为特色，是徽派建筑的代表",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "皖南民居古朴典雅，吸引了无数游客前来参观。"
+            ]
+          }
+        ],
+        "createdAt": "2026-12-13T13:26:18.109Z"
       }
     },
     "deletedWords": {
@@ -20605,22 +20935,22 @@
       "平原": "2026-09-25T06:26:13.873Z",
       "扫荡": "2026-09-25T06:26:13.873Z",
       "封锁": "2026-09-25T06:26:13.873Z",
-      "武装": "2026-10-08T17:38:28.102Z",
+      "武装": "2026-12-13T13:06:59.274Z",
       "粉碎": "2026-09-25T06:26:13.873Z",
       "简直": "2026-09-25T06:26:13.873Z",
       "广阔": "2026-09-25T06:26:13.873Z",
       "不计其数": "2026-09-25T06:26:13.873Z",
       "游击": "2026-09-25T06:26:13.873Z",
       "战争": "2026-09-25T06:26:13.873Z",
-      "妨碍": "2026-09-25T06:26:13.873Z",
+      "妨碍": "2026-12-13T13:06:59.274Z",
       "距离": "2026-09-25T06:26:13.873Z",
       "武器": "2026-09-25T06:26:13.873Z",
-      "拐弯": "2026-09-25T06:26:13.873Z",
+      "拐弯": "2026-12-13T13:06:59.274Z",
       "想方设法": "2026-09-25T06:26:13.873Z",
       "转移": "2026-09-25T06:26:13.873Z",
       "无穷无尽": "2026-09-25T06:26:13.873Z",
       "无价之宝": "2026-09-25T06:26:13.873Z",
-      "召集": "2026-09-25T06:26:13.873Z",
+      "召集": "2026-12-13T13:06:59.274Z",
       "大臣": "2026-09-25T06:26:13.873Z",
       "商议": "2026-09-25T06:26:13.873Z",
       "理亏": "2026-09-25T06:26:13.873Z",
@@ -20760,99 +21090,99 @@
       "悲惨": "2026-09-24T15:50:08.024Z",
       "碉堡": "2026-10-08T17:39:09.681Z",
       "入侵": "2026-10-25T14:00:55.375Z",
-      "零钱": "2026-09-25T06:12:02.005Z",
-      "检查": "2026-09-25T06:12:02.005Z",
-      "去繁就简": "2026-09-25T06:12:02.005Z",
-      "试卷": "2026-09-25T06:12:02.005Z",
-      "诚实": "2026-09-25T06:12:02.005Z",
-      "敲打": "2026-09-25T06:12:02.005Z",
-      "罢工": "2026-09-25T06:12:02.005Z",
-      "商量": "2026-09-25T06:12:02.005Z",
-      "委托": "2026-09-25T06:12:02.005Z",
-      "依托": "2026-09-25T06:12:02.005Z",
-      "目录": "2026-09-25T06:12:02.005Z",
-      "循规蹈矩": "2026-09-25T06:12:02.005Z",
-      "中规中矩": "2026-09-25T06:12:02.005Z",
-      "第22课": "2026-09-25T06:18:51.144Z",
-      "侵入": "2026-09-25T06:19:55.918Z",
-      "飘落": "2026-09-25T06:19:55.918Z",
-      "粉妆玉砌": "2026-09-25T06:19:55.918Z",
-      "彩虹": "2026-09-25T06:19:55.918Z",
-      "俗话": "2026-09-25T06:19:55.918Z",
-      "瑞雪": "2026-09-25T06:19:55.918Z",
-      "供应": "2026-09-25T06:19:55.918Z",
-      "精巧": "2026-09-25T06:19:55.918Z",
-      "身段": "2026-09-25T06:19:55.918Z",
-      "适宜": "2026-09-25T06:19:55.918Z",
-      "寻常": "2026-09-25T06:19:55.918Z",
-      "忘却": "2026-09-25T06:19:55.918Z",
-      "安稳": "2026-09-25T06:19:55.918Z",
-      "悠然": "2026-09-25T06:19:55.918Z",
-      "恩惠": "2026-09-25T06:19:55.918Z",
-      "湘菜": "2026-09-25T06:19:55.918Z",
-      "粤菜": "2026-09-25T06:19:55.918Z",
-      "蜀绣": "2026-09-25T06:19:55.918Z",
-      "苏绣": "2026-09-25T06:19:55.918Z",
-      "沪剧": "2026-09-25T06:19:55.918Z",
-      "滇剧": "2026-09-25T06:19:55.918Z",
-      "窑洞": "2026-09-25T06:19:55.918Z",
-      "民居": "2026-09-25T06:19:55.918Z",
+      "零钱": "2026-12-13T13:06:59.274Z",
+      "检查": "2026-12-13T13:06:59.274Z",
+      "去繁就简": "2026-12-13T13:06:59.274Z",
+      "试卷": "2026-12-13T13:06:59.274Z",
+      "诚实": "2026-12-13T13:06:59.274Z",
+      "敲打": "2026-12-13T13:06:59.274Z",
+      "罢工": "2026-12-13T13:06:59.274Z",
+      "商量": "2026-12-13T13:06:59.274Z",
+      "委托": "2026-12-13T13:06:59.274Z",
+      "依托": "2026-12-13T13:06:59.274Z",
+      "目录": "2026-12-13T13:06:59.274Z",
+      "循规蹈矩": "2026-12-13T13:06:59.274Z",
+      "中规中矩": "2026-12-13T13:06:59.274Z",
+      "第22课": "2026-12-13T13:22:27.242Z",
+      "侵入": "2026-12-13T13:27:03.620Z",
+      "飘落": "2026-12-13T13:27:03.620Z",
+      "粉妆玉砌": "2026-12-13T13:27:03.620Z",
+      "彩虹": "2026-12-13T13:27:03.620Z",
+      "俗话": "2026-12-13T13:27:03.620Z",
+      "瑞雪": "2026-12-13T13:27:03.620Z",
+      "供应": "2026-12-13T13:27:03.620Z",
+      "精巧": "2026-12-13T13:27:03.620Z",
+      "身段": "2026-12-13T13:27:03.620Z",
+      "适宜": "2026-12-13T13:27:03.620Z",
+      "寻常": "2026-12-13T13:27:03.620Z",
+      "忘却": "2026-12-13T13:27:03.620Z",
+      "安稳": "2026-12-13T13:27:03.620Z",
+      "悠然": "2026-12-13T13:27:03.620Z",
+      "恩惠": "2026-12-13T13:27:03.620Z",
+      "湘菜": "2026-12-13T13:27:03.620Z",
+      "粤菜": "2026-12-13T13:27:03.620Z",
+      "蜀绣": "2026-12-13T13:27:03.620Z",
+      "苏绣": "2026-12-13T13:27:03.620Z",
+      "沪剧": "2026-12-13T13:27:03.620Z",
+      "滇剧": "2026-12-13T13:27:03.620Z",
+      "窑洞": "2026-12-13T13:24:50.992Z",
+      "民居": "2026-12-13T13:25:22.618Z",
       "百折不挠": "2026-09-25T06:26:13.874Z",
       "泰然自若": "2026-09-25T06:26:13.874Z",
       "身先士卒": "2026-09-25T06:26:13.874Z",
       "神机妙算": "2026-09-25T06:26:13.874Z",
       "勇往直前": "2026-09-25T06:26:13.874Z",
       "坚韧不拔": "2026-09-25T06:26:13.874Z",
-      "挑选": "2026-10-12T16:09:49.241Z",
-      "挑战": "2026-10-12T16:09:49.241Z",
-      "挨着": "2026-10-12T16:09:49.241Z",
-      "挨打": "2026-10-12T16:09:49.241Z",
-      "朝向": "2026-10-12T16:09:49.241Z",
-      "丢三落四": "2026-10-12T16:09:49.241Z",
-      "落泪": "2026-10-12T16:09:49.241Z",
-      "落枕": "2026-10-12T16:09:49.241Z",
-      "飞禽": "2026-10-12T16:09:49.241Z",
-      "筛子": "2026-10-12T16:09:49.241Z",
-      "梭子": "2026-10-12T16:09:49.241Z",
-      "咧嘴": "2026-10-12T16:09:49.241Z",
-      "酿酒": "2026-10-12T16:09:49.241Z",
-      "打瞌睡": "2026-10-12T16:09:49.241Z",
-      "依偎": "2026-10-12T16:09:49.241Z",
-      "礁石": "2026-10-12T16:09:49.241Z",
-      "竹筐": "2026-10-12T16:09:49.241Z",
-      "执拗": "2026-10-12T16:09:49.241Z",
-      "汹涌": "2026-10-12T16:09:49.241Z",
-      "郎中": "2026-10-12T16:09:49.241Z",
-      "嫂子": "2026-10-12T16:09:49.241Z",
-      "挺立": "2026-10-12T16:09:49.241Z",
-      "牛棚": "2026-10-12T16:09:49.241Z",
-      "打柴": "2026-10-12T16:09:49.241Z",
-      "习惯": "2026-10-12T16:09:49.241Z",
-      "纱衣": "2026-10-12T16:09:49.241Z",
-      "姑娘": "2026-10-12T16:09:49.241Z",
-      "哎呀": "2026-10-12T16:09:49.241Z",
-      "结婚": "2026-10-12T16:09:49.241Z",
-      "一辈子": "2026-10-12T16:09:49.241Z",
-      "飞禽走兽": "2026-10-12T16:09:49.241Z",
-      "怒气冲冲": "2026-10-12T16:09:49.241Z",
-      "气急败坏": "2026-10-12T16:09:49.241Z",
-      "乌云密布": "2026-10-12T16:09:49.241Z",
-      "狂风怒号": "2026-10-12T16:09:49.241Z",
-      "一无所有": "2026-10-12T16:09:49.241Z",
-      "无拘无束": "2026-10-12T16:09:49.241Z",
-      "畏首畏尾": "2026-10-12T16:09:49.241Z",
-      "无缘无故": "2026-10-12T16:09:49.241Z",
-      "一心一意": "2026-10-12T16:09:49.241Z",
-      "有声有色": "2026-10-12T16:09:49.241Z",
-      "半信半疑": "2026-10-12T16:09:49.241Z",
-      "老老小小": "2026-10-12T16:09:49.241Z",
-      "原原本本": "2026-10-12T16:09:49.241Z",
-      "勤勤恳恳": "2026-10-12T16:09:49.241Z",
-      "干干净净": "2026-10-12T16:09:49.241Z",
-      "整整齐齐": "2026-10-12T16:09:49.241Z",
-      "清清楚楚": "2026-10-12T16:09:49.242Z",
-      "忙忙碌碌": "2026-10-12T16:09:49.242Z",
-      "慌慌张张": "2026-10-12T16:09:49.242Z",
+      "挑选": "2026-12-13T13:07:22.615Z",
+      "挑战": "2026-12-13T13:07:22.615Z",
+      "挨着": "2026-12-13T13:07:22.615Z",
+      "挨打": "2026-12-13T13:07:22.615Z",
+      "朝向": "2026-12-13T13:07:22.615Z",
+      "丢三落四": "2026-12-13T13:07:22.615Z",
+      "落泪": "2026-12-13T13:07:22.615Z",
+      "落枕": "2026-12-13T13:07:22.615Z",
+      "飞禽": "2026-12-13T13:07:22.615Z",
+      "筛子": "2026-12-13T13:07:22.615Z",
+      "梭子": "2026-12-13T13:07:22.615Z",
+      "咧嘴": "2026-12-13T13:07:22.615Z",
+      "酿酒": "2026-12-13T13:07:22.615Z",
+      "打瞌睡": "2026-12-13T13:07:22.615Z",
+      "依偎": "2026-12-13T13:07:22.615Z",
+      "礁石": "2026-12-13T13:07:22.615Z",
+      "竹筐": "2026-12-13T13:07:22.615Z",
+      "执拗": "2026-12-13T13:07:22.615Z",
+      "汹涌": "2026-12-13T13:07:22.615Z",
+      "郎中": "2026-12-13T13:07:22.615Z",
+      "嫂子": "2026-12-13T13:07:22.615Z",
+      "挺立": "2026-12-13T13:07:22.615Z",
+      "牛棚": "2026-12-13T13:07:22.615Z",
+      "打柴": "2026-12-13T13:07:22.615Z",
+      "习惯": "2026-12-13T13:07:22.615Z",
+      "纱衣": "2026-12-13T13:07:22.615Z",
+      "姑娘": "2026-12-13T13:07:22.615Z",
+      "哎呀": "2026-12-13T13:07:22.615Z",
+      "结婚": "2026-12-13T13:07:22.615Z",
+      "一辈子": "2026-12-13T13:07:22.615Z",
+      "飞禽走兽": "2026-12-13T13:07:22.615Z",
+      "怒气冲冲": "2026-12-13T13:07:22.615Z",
+      "气急败坏": "2026-12-13T13:07:22.615Z",
+      "乌云密布": "2026-12-13T13:07:22.615Z",
+      "狂风怒号": "2026-12-13T13:07:22.615Z",
+      "一无所有": "2026-12-13T13:07:22.615Z",
+      "无拘无束": "2026-12-13T13:07:22.615Z",
+      "畏首畏尾": "2026-12-13T13:07:22.615Z",
+      "无缘无故": "2026-12-13T13:07:22.615Z",
+      "一心一意": "2026-12-13T13:07:22.615Z",
+      "有声有色": "2026-12-13T13:07:22.615Z",
+      "半信半疑": "2026-12-13T13:07:22.615Z",
+      "老老小小": "2026-12-13T13:07:22.615Z",
+      "原原本本": "2026-12-13T13:07:22.615Z",
+      "勤勤恳恳": "2026-12-13T13:07:22.615Z",
+      "干干净净": "2026-12-13T13:07:22.615Z",
+      "整整齐齐": "2026-12-13T13:07:22.615Z",
+      "清清楚楚": "2026-12-13T13:07:22.615Z",
+      "忙忙碌碌": "2026-12-13T13:07:22.615Z",
+      "慌慌张张": "2026-12-13T13:07:22.615Z",
       "流传": "2026-10-12T15:01:51.397Z",
       "呼救": "2026-10-12T15:01:51.397Z",
       "酬谢": "2026-10-12T15:01:51.397Z",
@@ -20877,18 +21207,18 @@
       "稀罕": "2026-10-12T15:01:51.397Z",
       "幸亏": "2026-10-12T15:01:51.397Z",
       "相依为命": "2026-10-12T15:01:51.397Z",
-      "望眼欲穿": "2026-10-12T16:09:49.242Z",
-      "直言不讳": "2026-10-12T16:09:49.242Z",
-      "饮水思源": "2026-10-12T16:09:49.242Z",
-      "孤掌难鸣": "2026-10-12T16:09:49.242Z",
-      "贪得无厌": "2026-10-12T16:09:49.242Z",
-      "欲盖弥彰": "2026-10-12T16:09:49.242Z",
-      "自相矛盾": "2026-10-12T16:09:49.242Z",
-      "自食其果": "2026-10-12T16:09:49.242Z",
-      "吹毛求疵": "2026-10-12T16:09:49.242Z",
-      "一诺千金": "2026-10-12T16:09:49.242Z",
-      "强人所难": "2026-10-12T16:09:49.242Z",
-      "因小失大": "2026-10-12T16:09:49.242Z",
+      "望眼欲穿": "2026-12-13T13:07:22.615Z",
+      "直言不讳": "2026-12-13T13:07:22.615Z",
+      "饮水思源": "2026-12-13T13:07:22.615Z",
+      "孤掌难鸣": "2026-12-13T13:07:22.615Z",
+      "贪得无厌": "2026-12-13T13:07:22.615Z",
+      "欲盖弥彰": "2026-12-13T13:07:22.615Z",
+      "自相矛盾": "2026-12-13T13:07:22.615Z",
+      "自食其果": "2026-12-13T13:07:22.615Z",
+      "吹毛求疵": "2026-12-13T13:07:22.615Z",
+      "一诺千金": "2026-12-13T13:07:22.615Z",
+      "强人所难": "2026-12-13T13:07:22.615Z",
+      "因小失大": "2026-12-13T13:07:22.615Z",
       "崩塌": "2026-10-12T15:01:51.396Z",
       "涌起": "2026-10-12T15:01:51.397Z",
       "筛选": "2026-10-12T15:01:51.396Z",
@@ -20958,20 +21288,134 @@
       "一堆": "2026-11-15T08:19:38.713Z",
       "基础": "2026-11-15T08:19:38.713Z",
       "彻成": "2026-11-15T08:19:03.622Z",
-      "寸草不生": "2026-11-15T08:17:03.328Z",
-      "摄氏度": "2026-11-15T08:17:03.328Z",
-      "繁殖": "2026-11-15T08:17:03.328Z",
-      "粮食": "2026-11-15T08:17:03.328Z",
-      "煤炭": "2026-11-15T08:17:03.328Z",
-      "水蒸气": "2026-11-15T08:17:03.328Z",
-      "地区": "2026-11-15T08:17:03.328Z",
-      "热量": "2026-11-15T08:17:03.328Z",
-      "杀菌": "2026-11-15T08:17:03.328Z",
-      "治疗": "2026-11-15T08:17:03.328Z",
-      "陵墓": "2026-11-15T08:17:03.328Z",
-      "堆砌": "2026-11-15T08:17:03.328Z",
-      "狭长": "2026-11-15T08:17:03.328Z",
-      "叹为观止": "2026-11-15T08:17:03.328Z"
+      "寸草不生": "2026-11-29T12:44:59.043Z",
+      "摄氏度": "2026-11-29T12:44:59.043Z",
+      "繁殖": "2026-11-29T12:44:59.043Z",
+      "粮食": "2026-11-29T12:44:59.043Z",
+      "煤炭": "2026-11-29T12:44:59.043Z",
+      "水蒸气": "2026-11-29T12:44:59.043Z",
+      "地区": "2026-11-29T12:44:59.043Z",
+      "热量": "2026-11-29T12:44:59.043Z",
+      "杀菌": "2026-11-29T12:44:59.043Z",
+      "治疗": "2026-11-29T12:44:59.043Z",
+      "陵墓": "2026-11-29T12:44:59.043Z",
+      "堆砌": "2026-11-29T12:44:59.043Z",
+      "狭长": "2026-11-29T12:44:59.043Z",
+      "叹为观止": "2026-11-29T12:44:59.043Z",
+      "慈母": "2026-12-13T13:22:06.091Z",
+      "长篇": "2026-12-13T13:22:06.091Z",
+      "怂恿": "2026-12-13T13:22:06.091Z",
+      "压抑": "2026-12-13T13:22:06.091Z",
+      "潮湿": "2026-12-13T13:22:06.091Z",
+      "忙碌": "2026-12-13T13:22:06.091Z",
+      "酷暑": "2026-12-13T13:22:06.091Z",
+      "扫视": "2026-12-13T13:22:06.091Z",
+      "噪声": "2026-12-13T13:22:06.091Z",
+      "恶心": "2026-12-13T13:22:06.091Z",
+      "机械": "2026-12-13T13:22:06.091Z",
+      "权利": "2026-12-13T13:22:06.091Z",
+      "节省": "2026-12-13T13:22:06.091Z",
+      "旅店": "2026-12-13T13:22:06.091Z",
+      "教训": "2026-12-13T13:22:06.091Z",
+      "糖果": "2026-12-13T13:22:06.091Z",
+      "委屈": "2026-12-13T13:22:06.091Z",
+      "抽象": "2026-12-13T13:22:06.091Z",
+      "启迪": "2026-12-13T13:22:06.091Z",
+      "毕业": "2026-12-13T13:22:06.091Z",
+      "品尝": "2026-12-13T13:22:06.091Z",
+      "意识": "2026-12-13T13:22:06.091Z",
+      "领略": "2026-12-13T13:22:06.091Z",
+      "星斗": "2026-12-13T13:22:06.091Z",
+      "精致": "2026-12-13T13:22:06.091Z",
+      "兄友弟恭": "2026-12-13T13:22:06.091Z",
+      "父慈子孝": "2026-12-13T13:22:06.091Z",
+      "家喻户晓": "2026-12-13T13:22:06.091Z",
+      "心浮气躁": "2026-12-13T13:22:06.091Z",
+      "如泣如诉": "2026-12-13T13:22:06.091Z",
+      "一张一弛": "2026-12-13T13:22:06.091Z",
+      "不卑不亢": "2026-12-13T13:22:06.091Z",
+      "诗词歌赋": "2026-12-13T13:22:06.091Z",
+      "失魂落魄": "2026-12-13T13:06:09.363Z",
+      "缝纫机": "2026-12-13T13:06:09.363Z",
+      "疲惫": "2026-12-13T13:06:09.363Z",
+      "衣兜": "2026-12-13T13:06:09.363Z",
+      "茧子": "2026-12-13T13:06:09.363Z",
+      "冤枉": "2026-12-13T13:06:09.363Z",
+      "客栈": "2026-12-13T13:06:09.363Z",
+      "高跷": "2026-12-13T13:06:09.363Z",
+      "偏僻": "2026-12-13T13:06:09.363Z",
+      "起迪": "2026-12-13T13:06:09.363Z",
+      "撩起": "2026-12-13T13:06:09.363Z",
+      "缴费": "2026-12-13T13:06:09.363Z",
+      "锡纸": "2026-12-13T13:06:09.363Z",
+      "嘲笑": "2026-12-13T13:06:09.363Z",
+      "粗鲁": "2026-12-13T13:06:09.363Z",
+      "帐篷": "2026-12-13T13:06:09.363Z",
+      "涟漪": "2026-12-13T13:06:09.363Z",
+      "原谅": "2026-12-13T13:06:09.363Z",
+      "铠甲": "2026-12-13T13:06:09.363Z",
+      "软肋": "2026-12-13T13:06:09.363Z",
+      "奔赴": "2026-12-13T13:06:09.363Z",
+      "星辰": "2026-12-13T13:06:09.363Z",
+      "凯旋": "2026-12-13T13:06:09.363Z",
+      "姥姥": "2026-12-13T13:06:09.363Z",
+      "泥淖": "2026-12-13T13:06:09.363Z",
+      "尚未": "2026-12-13T13:06:09.363Z",
+      "遗憾": "2026-12-13T13:06:09.363Z",
+      "掏出": "2026-12-13T13:06:09.362Z",
+      "皱皱": "2026-12-13T13:06:09.363Z",
+      "蚕丝": "2026-12-13T13:06:09.363Z",
+      "挣钱": "2026-12-13T13:06:09.363Z",
+      "缺乏": "2026-12-13T13:06:09.363Z",
+      "包扎": "2026-12-13T13:06:09.363Z",
+      "出嫁": "2026-12-13T13:06:09.363Z",
+      "陪伴": "2026-12-13T13:06:09.363Z",
+      "猪肉": "2026-12-13T13:06:09.363Z",
+      "鲁菜": "2026-12-13T13:06:09.363Z",
+      "山居秋暝": "2026-12-13T13:16:39.225Z",
+      "浣女": "2026-12-13T13:16:39.225Z",
+      "韩愈": "2026-12-13T13:16:39.225Z",
+      "润如酥": "2026-12-13T13:16:39.225Z",
+      "凛冽": "2026-12-13T13:16:39.225Z",
+      "咯吱": "2026-12-13T13:16:39.225Z",
+      "玉屑": "2026-12-13T13:16:39.225Z",
+      "农谚": "2026-12-13T13:16:39.225Z",
+      "馒头": "2026-12-13T13:16:39.225Z",
+      "白鹭": "2026-12-13T13:16:39.225Z",
+      "蓑毛": "2026-12-13T13:16:39.225Z",
+      "嵌在": "2026-12-13T13:16:39.225Z",
+      "镜匣": "2026-12-13T13:16:39.225Z",
+      "嗜好": "2026-12-13T13:16:39.225Z",
+      "清澄": "2026-12-13T13:16:39.225Z",
+      "王维": "2026-12-13T13:20:40.196Z",
+      "王孙": "2026-12-13T13:20:40.196Z",
+      "睡眠": "2026-12-13T13:20:40.196Z",
+      "寒山寺": "2026-12-13T13:20:40.196Z",
+      "白茫茫": "2026-12-13T13:20:40.196Z",
+      "枕着": "2026-12-13T13:20:40.196Z",
+      "色素": "2026-12-13T13:20:40.196Z",
+      "朱鹭": "2026-12-13T13:20:40.196Z",
+      "望哨": "2026-12-13T13:20:40.196Z",
+      "韵在": "2026-12-13T13:20:40.196Z",
+      "津津有味": "2026-12-13T13:21:20.778Z",
+      "公事": "2026-12-13T13:21:20.778Z",
+      "一知半解": "2026-12-13T13:21:20.778Z",
+      "兴趣": "2026-12-13T13:21:20.778Z",
+      "述说": "2026-12-13T13:21:20.778Z",
+      "厌烦": "2026-12-13T13:21:20.778Z",
+      "朝代": "2026-12-13T13:21:20.778Z",
+      "兴亡盛衰": "2026-12-13T13:21:20.778Z",
+      "处世": "2026-12-13T13:21:20.778Z",
+      "书刊": "2026-12-13T13:21:20.778Z",
+      "精彩": "2026-12-13T13:21:20.778Z",
+      "质朴": "2026-12-13T13:21:20.778Z",
+      "浅显": "2026-12-13T13:21:20.778Z",
+      "国际": "2026-12-13T13:21:20.778Z",
+      "刊物": "2026-12-13T13:21:20.778Z",
+      "赣江": "2026-12-13T13:27:03.620Z",
+      "陕北窑洞": "2026-12-13T13:27:03.620Z",
+      "闽江": "2026-12-13T13:27:03.620Z",
+      "皖南民居": "2026-12-13T13:27:03.620Z"
     },
     "deletedErrors": {
       "碉": "2026-09-24T15:15:06.468Z"
@@ -20986,7 +21430,9 @@
       "单元7": "2026-10-08T17:33:17.605Z",
       "单元8": "2026-10-08T17:33:21.408Z",
       "五上写字表/U4写字表": "2026-10-25T13:02:24.132Z",
-      "五上写字表/U5": "2026-11-15T08:19:13.304Z"
+      "五上写字表/U5": "2026-11-15T08:19:13.304Z",
+      "生词": "2026-12-13T13:06:52.832Z",
+      "五上词语表/第七单元": "2026-12-13T13:26:09.336Z"
     }
   }
 }
