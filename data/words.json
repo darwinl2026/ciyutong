@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "backupDate": "2026-12-15T06:32:06.290Z",
+  "backupDate": "2026-12-15T10:46:02.180Z",
   "english": {
     "words": [],
     "errors": {
@@ -706,7 +706,8 @@
             "meaning": "印度",
             "pronunciation": "",
             "partOfSpeech": "n.",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2026-12-15T10:34:29.038Z"
           },
           {
             "word": "fair",
@@ -5068,10 +5069,13 @@
           },
           {
             "word": "for",
-            "meaning": "为了；给",
+            "meaning": "+三餐",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "for breakfast/lunch/dinner 早餐/午餐/晚餐吃…"
+            ],
+            "updatedAt": "2026-12-15T10:37:50.243Z"
           },
           {
             "word": "from",
@@ -6501,12 +6505,10 @@
         "name": "五上单词",
         "parent": "folder_1783923255818",
         "children": [
-          "book_1789981346726",
+          "book_1783923620132",
           "book_1783925910211",
           "book_1783926018602",
           "book_1783926057735",
-          "book_1789981192957",
-          "book_1783923620132",
           "book_1783927314240"
         ]
       },
@@ -7050,7 +7052,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-23T13:52:13.792Z"
+            "updatedAt": "2026-12-15T10:37:13.098Z"
           },
           {
             "word": "glass",
@@ -7568,10 +7570,11 @@
           },
           {
             "word": "on time",
-            "meaning": "准时",
+            "meaning": "按时",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2026-12-15T10:40:33.568Z"
           },
           {
             "word": "play ping-pong",
@@ -7980,356 +7983,6 @@
           }
         ],
         "createdAt": "2026-07-31T08:26:45.296Z"
-      },
-      "book_1789981192957": {
-        "id": "book_1789981192957",
-        "type": "book",
-        "name": "U5",
-        "parent": "folder_1783923387660",
-        "children": [],
-        "words": [
-          {
-            "word": "flu",
-            "meaning": "流行性感冒",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "sore",
-            "meaning": "疼痛的，酸痛的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "throat",
-            "meaning": "咽喉，喉咙",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "fever",
-            "meaning": "发烧",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "catch",
-            "meaning": "患（病）",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "cold",
-            "meaning": "感冒",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "cough",
-            "meaning": "咳嗽",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "sleep",
-            "meaning": "睡觉",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "feel",
-            "meaning": "感觉到，觉得",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "headache",
-            "meaning": "头疼",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "matter",
-            "meaning": "问题",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "temperature",
-            "meaning": "体温",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "night",
-            "meaning": "夜晚",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "medicine",
-            "meaning": "药",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "record",
-            "meaning": "记录",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "word",
-            "meaning": "话，言语",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "soup",
-            "meaning": "汤",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "dress",
-            "meaning": "穿衣服",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "fall",
-            "meaning": "摔倒",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "wet",
-            "meaning": "湿的；潮湿的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "stand up",
-            "meaning": "站起，站立，起立",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "move",
-            "meaning": "移动",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "ask",
-            "meaning": "要求；请求",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "leave",
-            "meaning": "假",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "careful",
-            "meaning": "小心的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "worry",
-            "meaning": "担心",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "talk",
-            "meaning": "说话",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "exercise",
-            "meaning": "运动，锻炼",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "young",
-            "meaning": "年轻的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "grain",
-            "meaning": "谷物",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-09-21T08:59:52.957Z"
-      },
-      "book_1789981346726": {
-        "id": "book_1789981346726",
-        "type": "book",
-        "name": "U1",
-        "parent": "folder_1783923387660",
-        "children": [],
-        "words": [
-          {
-            "word": "grade",
-            "meaning": "年级",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "lovely",
-            "meaning": "可爱的；美丽的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "best",
-            "meaning": "最好的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "fan",
-            "meaning": "迷",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "study",
-            "meaning": "学习；功课",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "indeed",
-            "meaning": "真正地",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "share",
-            "meaning": "分享",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "train",
-            "meaning": "训练",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "clever",
-            "meaning": "聪明的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "model",
-            "meaning": "模型",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "science",
-            "meaning": "科学",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-16T16:00:58.108Z"
-          },
-          {
-            "word": "hurt",
-            "meaning": "感到疼痛的；受伤的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "help(sb.)with...",
-            "meaning": "帮着（某人）做……",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "idea",
-            "meaning": "想法，办法",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "write",
-            "meaning": "写",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "get-well card",
-            "meaning": "祝愿康复卡",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "laugh",
-            "meaning": "大笑；发笑",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-09-21T09:02:26.726Z"
       },
       "book_1790085440236": {
         "id": "book_1790085440236",
@@ -9126,7 +8779,10 @@
           "book_1791478157420",
           "book_1792166477700",
           "book_1792166545375",
-          "book_1792166573097"
+          "book_1792166573097",
+          "book_1797330904789",
+          "book_1797330964359",
+          "book_1797331259989"
         ]
       },
       "book_1791478157418": {
@@ -9561,10 +9217,13 @@
           },
           {
             "word": "for",
-            "meaning": "为了（介词）：表示目的、原因或受益者",
+            "meaning": "+三餐",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "for breakfast/lunch/dinner 早餐/午餐/晚餐吃…"
+            ],
+            "updatedAt": "2026-12-15T10:37:50.243Z"
           },
           {
             "word": "on",
@@ -10019,10 +9678,11 @@
           },
           {
             "word": "should",
-            "meaning": "应该（情态动词）：表建议或义务",
+            "meaning": "应该",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2026-12-15T10:40:33.568Z"
           },
           {
             "word": "must",
@@ -13620,17 +13280,19 @@
           },
           {
             "word": "Fried eggs with tomatoes",
-            "meaning": "西红柿炒蛋",
+            "meaning": "西红柿炒鸡蛋",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
           },
           {
             "word": "Orange juice",
             "meaning": "橙汁",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
           }
         ],
         "createdAt": "2026-10-23T13:53:29.860Z"
@@ -14194,6 +13856,345 @@
           }
         ],
         "createdAt": "2026-10-23T14:02:20.165Z"
+      },
+      "book_1797330904789": {
+        "id": "book_1797330904789",
+        "type": "book",
+        "name": "U4L1",
+        "parent": "folder_1791478157418",
+        "children": [],
+        "words": [
+          {
+            "word": "sour",
+            "meaning": "酸的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "bitter",
+            "meaning": "苦的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "salty",
+            "meaning": "咸的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "England",
+            "meaning": "英格兰",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "spaghetti",
+            "meaning": "意大利面",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "yummy/tasty",
+            "meaning": "美味的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "foods around the world",
+            "meaning": "世界各地美食",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "different",
+            "meaning": "不同的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "I would like=I'd like",
+            "meaning": "我想要",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "sweet",
+            "meaning": "甜的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "spicy/hot",
+            "meaning": "辣的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "America=the USA",
+            "meaning": "美国",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Italy",
+            "meaning": "意大利",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Thailand",
+            "meaning": "泰国",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "hamburger",
+            "meaning": "汉堡",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "come from=be from",
+            "meaning": "来自",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have it with tea",
+            "meaning": "搭配着茶来吃",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "on the go",
+            "meaning": "在路上",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2026-12-15T10:35:04.789Z"
+      },
+      "book_1797330964359": {
+        "id": "book_1797330964359",
+        "type": "book",
+        "name": "U4L2",
+        "parent": "folder_1791478157418",
+        "children": [],
+        "words": [
+          {
+            "word": "dining out",
+            "meaning": "外出就餐",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "starters",
+            "meaning": "前菜",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "drinks",
+            "meaning": "饮品",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "a glass of",
+            "meaning": "一杯…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "a cup of",
+            "meaning": "一杯…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "let me think",
+            "meaning": "让我想想",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "way(s)",
+            "meaning": "方法",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "meat",
+            "meaning": "肉类",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "main courses",
+            "meaning": "主菜",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "chicken",
+            "meaning": "鸡肉",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "too much",
+            "meaning": "太多",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "two glasses of",
+            "meaning": "两杯…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "two cups of",
+            "meaning": "两杯…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "think well",
+            "meaning": "仔细思考",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          },
+          {
+            "word": "clear your plate",
+            "meaning": "光盘行动",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-15T10:37:13.098Z"
+          }
+        ],
+        "createdAt": "2026-12-15T10:36:04.359Z"
+      },
+      "book_1797331259989": {
+        "id": "book_1797331259989",
+        "type": "book",
+        "name": "U4L3",
+        "parent": "folder_1791478157418",
+        "children": [],
+        "words": [
+          {
+            "word": "groups",
+            "meaning": "种类",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "grains",
+            "meaning": "谷物",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "for breakfast/lunch/dinner",
+            "meaning": "早餐/午餐/晚餐吃…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "scan-scanning",
+            "meaning": "查看",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "good for you",
+            "meaning": "对你有好处",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "dairy",
+            "meaning": "奶制品",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "protein",
+            "meaning": "蛋白质",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "fried food",
+            "meaning": "油炸食品",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "shouldn't",
+            "meaning": "不应该",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2026-12-15T10:40:59.989Z"
       }
     },
     "deletedWords": {
@@ -14248,27 +14249,27 @@
       "make me laugh": "2026-09-23T02:54:39.685Z",
       "thank-you note": "2026-09-23T02:54:39.685Z",
       "bring me some books": "2026-09-23T02:54:39.685Z",
-      "grade": "2026-09-23T02:54:39.685Z",
-      "lovely": "2026-09-23T02:54:39.685Z",
-      "both": "2026-10-08T17:30:37.605Z",
-      "best": "2026-09-23T02:54:39.685Z",
-      "fan": "2026-09-23T02:54:39.685Z",
-      "study": "2026-09-23T02:54:39.685Z",
-      "indeed": "2026-09-23T02:54:39.685Z",
-      "each other": "2026-09-23T02:54:39.685Z",
-      "share": "2026-09-23T02:54:39.685Z",
-      "warm up": "2026-09-23T02:54:39.685Z",
-      "train": "2026-09-23T02:54:39.685Z",
-      "clever": "2026-09-23T02:54:39.685Z",
-      "model": "2026-09-23T02:54:39.685Z",
-      "science": "2026-09-23T02:54:39.685Z",
-      "hurt （": "2026-09-23T02:54:39.685Z",
-      "help(sb.)with...": "2026-09-23T02:54:39.685Z",
-      "idea": "2026-09-23T02:54:39.685Z",
-      "write": "2026-09-23T02:54:39.685Z",
-      "get-well card": "2026-09-23T02:54:39.685Z",
-      "laugh": "2026-09-23T02:54:39.685Z",
-      "hurt": "2026-09-23T02:54:39.685Z",
+      "grade": "2026-12-15T10:43:58.523Z",
+      "lovely": "2026-12-15T10:43:58.523Z",
+      "both": "2026-12-15T10:43:58.523Z",
+      "best": "2026-12-15T10:43:58.523Z",
+      "fan": "2026-12-15T10:43:58.523Z",
+      "study": "2026-12-15T10:43:58.523Z",
+      "indeed": "2026-12-15T10:43:58.523Z",
+      "each other": "2026-12-15T10:43:58.523Z",
+      "share": "2026-12-15T10:43:58.523Z",
+      "warm up": "2026-12-15T10:43:58.523Z",
+      "train": "2026-12-15T10:43:58.523Z",
+      "clever": "2026-12-15T10:43:58.523Z",
+      "model": "2026-12-15T10:43:58.523Z",
+      "science": "2026-12-15T10:43:58.523Z",
+      "hurt （": "2026-12-15T10:43:58.523Z",
+      "help(sb.)with...": "2026-12-15T10:43:58.523Z",
+      "idea": "2026-12-15T10:43:58.523Z",
+      "write": "2026-12-15T10:43:58.523Z",
+      "get-well card": "2026-12-15T10:43:58.523Z",
+      "laugh": "2026-12-15T10:43:58.523Z",
+      "hurt": "2026-12-15T10:44:06.511Z",
       "chinese": "2026-10-21T14:58:04.638Z",
       "monday": "2026-10-21T14:58:04.638Z",
       "tuesday": "2026-10-21T14:58:04.638Z",
@@ -14281,53 +14282,53 @@
       "scientist": "2026-10-21T14:58:04.638Z",
       "learn": "2026-10-21T14:58:04.638Z",
       "english": "2026-10-21T14:58:04.638Z",
-      "their": "2026-10-21T14:58:04.638Z",
+      "their": "2026-12-15T10:39:30.621Z",
       "paint": "2026-10-21T14:58:04.638Z",
       "weekend": "2026-10-21T14:58:04.638Z",
       "saturday": "2026-10-21T14:58:04.638Z",
       "sunday": "2026-10-21T14:58:04.638Z",
       "film": "2026-10-21T14:58:04.638Z",
       "tomorrow": "2026-10-21T14:58:04.638Z",
-      "leave": "2026-10-21T14:58:04.638Z",
+      "leave": "2026-12-15T10:44:11.619Z",
       "finland": "2026-10-21T14:58:04.638Z",
       "village": "2026-10-21T14:58:04.638Z",
-      "so": "2026-10-21T14:58:04.638Z",
+      "so": "2026-12-15T10:39:30.621Z",
       "report": "2026-10-21T14:58:04.638Z",
       "turn in": "2026-10-21T14:58:04.638Z",
-      "next": "2026-10-21T14:58:04.638Z",
+      "next": "2026-12-15T10:39:30.621Z",
       "hour": "2026-10-21T14:58:04.638Z",
-      "am": "2026-10-08T17:30:37.605Z",
-      "is": "2026-10-08T17:30:37.605Z",
-      "are": "2026-10-08T17:30:37.605Z",
-      "i": "2026-10-08T17:30:37.605Z",
-      "you": "2026-10-08T17:30:37.605Z",
-      "he": "2026-10-08T17:30:37.605Z",
-      "she": "2026-10-08T17:30:37.605Z",
-      "it": "2026-10-08T17:30:37.605Z",
-      "we": "2026-10-08T17:30:37.605Z",
-      "they": "2026-10-08T17:30:37.605Z",
-      "me": "2026-10-08T17:30:37.605Z",
-      "him": "2026-10-08T17:30:37.605Z",
-      "her": "2026-10-08T17:30:37.605Z",
-      "us": "2026-10-08T17:30:37.605Z",
-      "them": "2026-10-08T17:30:37.605Z",
-      "my": "2026-10-08T17:30:37.605Z",
-      "your": "2026-10-08T17:30:37.605Z",
-      "his": "2026-10-08T17:30:37.605Z",
-      "its": "2026-10-08T17:30:37.605Z",
-      "our": "2026-10-08T17:30:37.605Z",
-      "this": "2026-10-08T17:30:37.605Z",
+      "am": "2026-12-15T10:39:30.621Z",
+      "is": "2026-12-15T10:39:30.621Z",
+      "are": "2026-12-15T10:39:30.621Z",
+      "i": "2026-12-15T10:39:30.621Z",
+      "you": "2026-12-15T10:39:30.621Z",
+      "he": "2026-12-15T10:39:30.621Z",
+      "she": "2026-12-15T10:39:30.621Z",
+      "it": "2026-12-15T10:39:30.621Z",
+      "we": "2026-12-15T10:39:30.621Z",
+      "they": "2026-12-15T10:39:30.621Z",
+      "me": "2026-12-15T10:39:30.621Z",
+      "him": "2026-12-15T10:39:30.621Z",
+      "her": "2026-12-15T10:39:30.621Z",
+      "us": "2026-12-15T10:39:30.621Z",
+      "them": "2026-12-15T10:39:30.621Z",
+      "my": "2026-12-15T10:39:30.621Z",
+      "your": "2026-12-15T10:39:30.621Z",
+      "his": "2026-12-15T10:39:30.621Z",
+      "its": "2026-12-15T10:39:30.621Z",
+      "our": "2026-12-15T10:39:30.621Z",
+      "this": "2026-12-15T10:39:30.621Z",
       "these": "2026-10-08T17:30:37.605Z",
-      "that": "2026-10-08T17:30:37.605Z",
+      "that": "2026-12-15T10:39:30.621Z",
       "those": "2026-10-08T17:30:37.605Z",
       "who": "2026-10-08T17:30:37.605Z",
-      "what": "2026-10-08T17:30:37.605Z",
+      "what": "2026-12-15T10:39:30.621Z",
       "which": "2026-10-08T17:30:37.605Z",
       "whose": "2026-10-08T17:29:26.203Z",
-      "when": "2026-10-08T17:30:37.605Z",
-      "how": "2026-10-08T17:30:37.605Z",
-      "here": "2026-10-08T17:29:26.203Z",
-      "there": "2026-10-08T17:30:37.605Z",
+      "when": "2026-12-15T10:39:30.621Z",
+      "how": "2026-12-15T10:39:30.621Z",
+      "here": "2026-12-15T10:39:30.621Z",
+      "there": "2026-12-15T10:39:30.621Z",
       "near my home": "2026-10-08T17:04:30.165Z",
       "in front of": "2026-10-08T17:04:30.165Z",
       "read books": "2026-10-08T17:04:30.165Z",
@@ -14400,71 +14401,71 @@
       "hundred": "2026-10-08T17:28:52.634Z",
       "thousand": "2026-10-08T17:28:52.634Z",
       "million": "2026-10-08T17:28:52.634Z",
-      "the": "2026-10-08T17:30:37.605Z",
-      "to": "2026-10-08T17:30:37.605Z",
-      "of": "2026-10-08T17:30:37.605Z",
-      "and": "2026-10-08T17:30:37.605Z",
-      "a": "2026-10-08T17:30:37.605Z",
-      "in": "2026-10-08T17:30:37.605Z",
-      "for": "2026-10-08T17:30:37.605Z",
-      "on": "2026-10-08T17:30:37.605Z",
-      "with": "2026-10-08T17:30:37.605Z",
-      "at": "2026-10-08T17:30:37.605Z",
-      "by": "2026-10-08T17:30:37.605Z",
-      "from": "2026-10-08T17:30:37.605Z",
+      "the": "2026-12-15T10:39:30.621Z",
+      "to": "2026-12-15T10:39:30.621Z",
+      "of": "2026-12-15T10:39:30.621Z",
+      "and": "2026-12-15T10:39:30.621Z",
+      "a": "2026-12-15T10:39:30.621Z",
+      "in": "2026-12-15T10:39:30.621Z",
+      "for": "2026-12-15T10:39:30.621Z",
+      "on": "2026-12-15T10:39:30.621Z",
+      "with": "2026-12-15T10:39:30.621Z",
+      "at": "2026-12-15T10:39:30.621Z",
+      "by": "2026-12-15T10:39:30.621Z",
+      "from": "2026-12-15T10:39:30.621Z",
       "as": "2026-10-08T17:30:37.605Z",
-      "but": "2026-10-08T17:30:37.605Z",
-      "or": "2026-10-08T17:30:37.605Z",
+      "but": "2026-12-15T10:39:30.621Z",
+      "or": "2026-12-15T10:39:30.621Z",
       "if": "2026-10-08T17:30:37.605Z",
-      "because": "2026-10-08T17:30:37.605Z",
+      "because": "2026-12-15T10:39:30.621Z",
       "than": "2026-10-08T17:30:37.605Z",
-      "into": "2026-10-08T17:30:37.605Z",
-      "about": "2026-10-08T17:30:37.605Z",
-      "after": "2026-10-08T17:30:37.605Z",
+      "into": "2026-12-15T10:39:30.621Z",
+      "about": "2026-12-15T10:39:30.621Z",
+      "after": "2026-12-15T10:39:30.621Z",
       "over": "2026-10-08T17:30:37.605Z",
       "through": "2026-10-08T17:30:37.605Z",
       "between": "2026-10-08T17:30:37.605Z",
       "among": "2026-10-08T17:30:37.605Z",
       "without": "2026-10-08T17:30:37.605Z",
-      "before": "2026-10-08T17:30:37.605Z",
-      "under": "2026-10-08T17:30:37.605Z",
+      "before": "2026-12-15T10:39:30.621Z",
+      "under": "2026-12-15T10:39:30.621Z",
       "during": "2026-10-08T17:30:37.605Z",
       "upon": "2026-10-08T17:30:37.605Z",
       "was": "2026-10-08T17:30:37.605Z",
       "were": "2026-10-08T17:30:37.605Z",
-      "be": "2026-10-08T17:30:37.605Z",
+      "be": "2026-12-15T10:39:30.621Z",
       "been": "2026-10-08T17:30:37.605Z",
       "being": "2026-10-08T17:30:37.605Z",
-      "do": "2026-10-08T17:30:37.605Z",
-      "does": "2026-10-08T17:30:37.605Z",
+      "do": "2026-12-15T10:39:30.621Z",
+      "does": "2026-12-15T10:39:30.621Z",
       "did": "2026-10-08T17:30:37.605Z",
-      "have": "2026-10-08T17:30:37.605Z",
+      "have": "2026-12-15T10:39:30.621Z",
       "has": "2026-10-08T17:30:37.605Z",
       "had": "2026-10-08T17:30:37.605Z",
-      "will": "2026-10-08T17:30:37.605Z",
+      "will": "2026-12-15T10:39:30.621Z",
       "would": "2026-10-08T17:30:37.605Z",
-      "can": "2026-10-08T17:30:37.605Z",
+      "can": "2026-12-15T10:39:30.621Z",
       "could": "2026-10-08T17:30:37.605Z",
       "may": "2026-10-08T17:30:37.605Z",
       "might": "2026-10-08T17:30:37.605Z",
       "shall": "2026-10-08T17:30:37.605Z",
       "should": "2026-10-08T17:30:37.605Z",
       "must": "2026-10-08T17:30:37.605Z",
-      "not": "2026-10-08T17:30:37.605Z",
-      "no": "2026-10-08T17:30:37.605Z",
-      "where": "2026-10-08T17:30:37.605Z",
-      "why": "2026-10-08T17:30:37.605Z",
-      "some": "2026-10-08T17:30:37.605Z",
+      "not": "2026-12-15T10:39:30.621Z",
+      "no": "2026-12-15T10:39:30.621Z",
+      "where": "2026-12-15T10:39:30.621Z",
+      "why": "2026-12-15T10:39:30.621Z",
+      "some": "2026-12-15T10:39:30.621Z",
       "any": "2026-10-08T17:30:37.605Z",
       "every": "2026-10-08T17:30:37.605Z",
       "each": "2026-10-08T17:30:37.605Z",
       "neither": "2026-10-08T17:30:37.605Z",
       "either": "2026-10-08T17:30:37.605Z",
       "then": "2026-10-08T17:30:37.605Z",
-      "now": "2026-10-08T17:30:37.605Z",
+      "now": "2026-12-15T10:39:30.621Z",
       "just": "2026-10-08T17:30:37.605Z",
       "only": "2026-10-08T17:30:37.605Z",
-      "also": "2026-10-08T17:30:37.605Z",
+      "also": "2026-12-15T10:39:30.621Z",
       "lunch time": "2026-10-21T14:58:04.638Z",
       "club time": "2026-10-21T14:58:04.638Z",
       "on mondays": "2026-10-21T14:58:04.638Z",
@@ -14495,21 +14496,21 @@
       "sister": "2026-10-21T14:58:04.638Z",
       "parents(father+mother)": "2026-10-21T14:58:04.638Z",
       "grandparents": "2026-10-21T14:58:04.639Z",
-      "this...": "2026-10-21T14:58:04.639Z",
-      "next...": "2026-10-21T14:58:04.639Z",
-      "this morning": "2026-10-21T14:58:04.639Z",
-      "this afternoon": "2026-10-21T14:58:04.639Z",
-      "this evening": "2026-10-21T14:58:04.639Z",
-      "tonight": "2026-10-21T14:58:04.639Z",
-      "the day after tomorrow": "2026-10-21T14:58:04.639Z",
-      "on sunday": "2026-10-21T14:58:04.639Z",
-      "on+星期": "2026-10-21T14:11:45.105Z",
-      "for +时间段": "2026-10-21T14:11:45.105Z",
-      "need +名词": "2026-10-21T14:11:45.105Z",
-      "need to+v原": "2026-10-21T14:11:45.105Z",
-      "which one": "2026-10-21T14:11:45.105Z",
-      "... and i + v原": "2026-10-21T14:11:45.105Z",
-      "i + v原 + with...": "2026-10-21T14:11:45.105Z",
+      "this...": "2026-12-15T10:31:50.347Z",
+      "next...": "2026-12-15T10:31:50.347Z",
+      "this morning": "2026-12-15T10:31:50.347Z",
+      "this afternoon": "2026-12-15T10:31:50.347Z",
+      "this evening": "2026-12-15T10:31:50.347Z",
+      "tonight": "2026-12-15T10:31:50.347Z",
+      "the day after tomorrow": "2026-12-15T10:31:50.347Z",
+      "on sunday": "2026-12-15T10:31:50.347Z",
+      "on+星期": "2026-12-15T10:31:50.347Z",
+      "for +时间段": "2026-12-15T10:31:50.347Z",
+      "need +名词": "2026-12-15T10:31:50.347Z",
+      "need to+v原": "2026-12-15T10:31:50.347Z",
+      "which one": "2026-12-15T10:31:50.347Z",
+      "... and i + v原": "2026-12-15T10:31:50.347Z",
+      "i + v原 + with...": "2026-12-15T10:31:50.347Z",
       "what day is it today?": "2026-10-23T06:33:37.201Z",
       "it's friday.": "2026-10-23T06:09:10.061Z",
       "we have chinese from monday to friday.": "2026-10-23T06:10:05.664Z",
@@ -14959,7 +14960,116 @@
       "step 3 present your work in class.-": "2026-10-23T14:01:53.962Z",
       "step 4 think and share what you learn in this project.-": "2026-10-23T14:01:53.962Z",
       "the mice like rice and ice cream.": "2026-10-23T14:02:27.262Z",
-      "the girl rides a bicycle to do exercise in the city.": "2026-10-23T14:02:27.263Z"
+      "the girl rides a bicycle to do exercise in the city.": "2026-10-23T14:02:27.263Z",
+      "sour": "2026-12-15T10:35:11.088Z",
+      "bitter": "2026-12-15T10:35:11.088Z",
+      "salty": "2026-12-15T10:35:11.088Z",
+      "england": "2026-12-15T10:35:11.088Z",
+      "spaghetti": "2026-12-15T10:35:11.088Z",
+      "yummy/tasty": "2026-12-15T10:35:11.088Z",
+      "foods around the world": "2026-12-15T10:35:11.088Z",
+      "different": "2026-12-15T10:35:11.088Z",
+      "i would like=i'd like": "2026-12-15T10:35:11.088Z",
+      "sweet": "2026-12-15T10:35:11.088Z",
+      "spicy/hot": "2026-12-15T10:35:11.088Z",
+      "america=the usa": "2026-12-15T10:35:11.088Z",
+      "italy": "2026-12-15T10:35:11.088Z",
+      "thailand": "2026-12-15T10:35:11.088Z",
+      "hamburger": "2026-12-15T10:35:11.088Z",
+      "come from=be from": "2026-12-15T10:35:11.088Z",
+      "have it with tea": "2026-12-15T10:35:11.088Z",
+      "on the go": "2026-12-15T10:35:11.088Z",
+      "dining out": "2026-12-15T10:36:07.983Z",
+      "starters": "2026-12-15T10:36:07.983Z",
+      "drinks": "2026-12-15T10:36:07.983Z",
+      "a glass of": "2026-12-15T10:36:07.983Z",
+      "a cup of": "2026-12-15T10:36:07.983Z",
+      "let me think": "2026-12-15T10:36:07.983Z",
+      "way(s)": "2026-12-15T10:36:07.983Z",
+      "meat": "2026-12-15T10:36:07.983Z",
+      "main courses": "2026-12-15T10:36:07.983Z",
+      "chicken": "2026-12-15T10:36:07.983Z",
+      "too much": "2026-12-15T10:36:07.983Z",
+      "two glasses of": "2026-12-15T10:36:07.983Z",
+      "two cups of": "2026-12-15T10:36:07.983Z",
+      "think well": "2026-12-15T10:36:07.983Z",
+      "clear your plate": "2026-12-15T10:36:07.983Z",
+      "groups": "2026-12-15T10:41:02.735Z",
+      "grains": "2026-12-15T10:41:02.735Z",
+      "for+三餐 for breakfast/lunch/dinner": "2026-12-15T10:39:59.429Z",
+      "scan-scanning": "2026-12-15T10:41:02.735Z",
+      "good for you": "2026-12-15T10:41:02.735Z",
+      "dairy": "2026-12-15T10:41:02.735Z",
+      "protein": "2026-12-15T10:41:02.735Z",
+      "fried food": "2026-12-15T10:41:02.735Z",
+      "shouldn't": "2026-12-15T10:41:02.735Z",
+      "all": "2026-12-15T10:39:30.621Z",
+      "already": "2026-12-15T10:39:30.621Z",
+      "always": "2026-12-15T10:39:30.621Z",
+      "an": "2026-12-15T10:39:30.621Z",
+      "behind": "2026-12-15T10:39:30.621Z",
+      "come": "2026-12-15T10:39:30.621Z",
+      "give": "2026-12-15T10:39:30.621Z",
+      "go": "2026-12-15T10:39:30.621Z",
+      "help": "2026-12-15T10:39:30.621Z",
+      "keep": "2026-12-15T10:39:30.621Z",
+      "know": "2026-12-15T10:39:30.621Z",
+      "let": "2026-12-15T10:39:30.621Z",
+      "like": "2026-12-15T10:39:30.621Z",
+      "look": "2026-12-15T10:39:30.621Z",
+      "make": "2026-12-15T10:39:30.621Z",
+      "many": "2026-12-15T10:39:30.621Z",
+      "mean": "2026-12-15T10:39:30.621Z",
+      "much": "2026-12-15T10:39:30.621Z",
+      "near": "2026-12-15T10:39:30.621Z",
+      "need": "2026-12-15T10:39:30.621Z",
+      "never": "2026-12-15T10:39:30.621Z",
+      "often": "2026-12-15T10:39:30.621Z",
+      "out": "2026-12-15T10:39:30.621Z",
+      "play": "2026-12-15T10:39:30.621Z",
+      "read": "2026-12-15T10:39:30.621Z",
+      "say": "2026-12-15T10:39:30.621Z",
+      "see": "2026-12-15T10:39:30.621Z",
+      "sometimes": "2026-12-15T10:39:30.621Z",
+      "take": "2026-12-15T10:39:30.621Z",
+      "think": "2026-12-15T10:39:30.621Z",
+      "together": "2026-12-15T10:39:30.621Z",
+      "too": "2026-12-15T10:39:30.621Z",
+      "usually": "2026-12-15T10:39:30.621Z",
+      "very": "2026-12-15T10:39:30.621Z",
+      "want": "2026-12-15T10:39:30.621Z",
+      "well": "2026-12-15T10:39:30.621Z",
+      "yes": "2026-12-15T10:39:30.621Z",
+      "for breakfast/lunch/dinner": "2026-12-15T10:41:02.735Z",
+      "flu": "2026-12-15T10:44:11.619Z",
+      "sore": "2026-12-15T10:44:11.619Z",
+      "throat": "2026-12-15T10:44:11.619Z",
+      "fever": "2026-12-15T10:44:11.619Z",
+      "catch": "2026-12-15T10:44:11.619Z",
+      "cold": "2026-12-15T10:44:11.619Z",
+      "cough": "2026-12-15T10:44:11.619Z",
+      "sleep": "2026-12-15T10:44:11.619Z",
+      "feel": "2026-12-15T10:44:11.619Z",
+      "headache": "2026-12-15T10:44:11.619Z",
+      "matter": "2026-12-15T10:44:11.619Z",
+      "temperature": "2026-12-15T10:44:11.619Z",
+      "night": "2026-12-15T10:44:11.619Z",
+      "medicine": "2026-12-15T10:44:11.619Z",
+      "record": "2026-12-15T10:44:11.619Z",
+      "word": "2026-12-15T10:44:11.619Z",
+      "soup": "2026-12-15T10:44:11.619Z",
+      "dress": "2026-12-15T10:44:11.619Z",
+      "fall": "2026-12-15T10:44:11.619Z",
+      "wet": "2026-12-15T10:44:11.619Z",
+      "stand up": "2026-12-15T10:44:11.619Z",
+      "move": "2026-12-15T10:44:11.619Z",
+      "ask": "2026-12-15T10:44:11.619Z",
+      "careful": "2026-12-15T10:44:11.619Z",
+      "worry": "2026-12-15T10:44:11.619Z",
+      "talk": "2026-12-15T10:44:11.619Z",
+      "exercise": "2026-12-15T10:44:11.619Z",
+      "young": "2026-12-15T10:44:11.619Z",
+      "grain": "2026-12-15T10:44:11.619Z"
     },
     "deletedErrors": {
       "idea": "2026-09-23T02:54:46.802Z",
@@ -15001,7 +15111,9 @@
       "五上资料/五上基础句型/U5": "2026-10-23T06:09:02.357Z",
       "五上资料/五上课文/(P3) U1L1 Listen, read and talk": "2026-10-23T06:16:37.057Z",
       "五上资料/五上课文/(P4) U1L1 Listen, read and say": "2026-10-23T06:22:41.240Z",
-      "五上资料/五上课文/(P2) U1L1 Listen and say": "2026-10-23T06:28:11.575Z"
+      "五上资料/五上课文/(P2) U1L1 Listen and say": "2026-10-23T06:28:11.575Z",
+      "五上资料/五上单词/U1": "2026-12-15T10:43:44.498Z",
+      "五上资料/五上单词/U5": "2026-12-15T10:44:34.335Z"
     }
   },
   "chinese": {
