@@ -1,859 +1,8 @@
 {
   "version": "2.0",
-  "backupDate": "2026-12-15T13:48:42.010Z",
+  "backupDate": "2026-12-19T17:32:24.847Z",
   "english": {
-    "words": [
-      {
-        "id": 334,
-        "word": "delicious",
-        "meaning": "美味的；可口的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 335,
-        "word": "world",
-        "meaning": "世界",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 336,
-        "word": "taste",
-        "meaning": "尝，品（味道）",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 337,
-        "word": "dim sum",
-        "meaning": "点心（中国食品）",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 338,
-        "word": "tea",
-        "meaning": "茶",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 339,
-        "word": "hot pot",
-        "meaning": "火锅",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 340,
-        "word": "fish and chips",
-        "meaning": "炸鱼薯条",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 341,
-        "word": "hot dog",
-        "meaning": "热狗",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 342,
-        "word": "fast food",
-        "meaning": "快餐",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 343,
-        "word": "America",
-        "meaning": "美洲；美国",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 344,
-        "word": "would",
-        "meaning": "打算，想要",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 345,
-        "word": "smell",
-        "meaning": "闻到",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 346,
-        "word": "Dongpo pork",
-        "meaning": "东坡肉",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 347,
-        "word": "dish",
-        "meaning": "菜肴",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 348,
-        "word": "the West",
-        "meaning": "西方（与东方国家相对照的欧洲和北美）",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 349,
-        "word": "pizza",
-        "meaning": "比萨饼",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 350,
-        "word": "salad",
-        "meaning": "沙拉",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 351,
-        "word": "menu",
-        "meaning": "菜单",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 352,
-        "word": "fried rice",
-        "meaning": "炒饭",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 353,
-        "word": "think",
-        "meaning": "思考",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 354,
-        "word": "cola",
-        "meaning": "可乐",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 355,
-        "word": "glass",
-        "meaning": "一（玻璃）杯（的量）",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 356,
-        "word": "juice",
-        "meaning": "果汁",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 357,
-        "word": "tomato",
-        "meaning": "西红柿",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 358,
-        "word": "order",
-        "meaning": "点菜",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 359,
-        "word": "anything",
-        "meaning": "任何事物",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 360,
-        "word": "else",
-        "meaning": "另外；其他",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 361,
-        "word": "cup",
-        "meaning": "一杯（的量）",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 362,
-        "word": "save",
-        "meaning": "节约",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 363,
-        "word": "clear",
-        "meaning": "清除干净",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 364,
-        "word": "plate",
-        "meaning": "盘子",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 365,
-        "word": "leftover",
-        "meaning": "吃剩的食物",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 366,
-        "word": "box",
-        "meaning": "盒子",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 367,
-        "word": "back",
-        "meaning": "回原处",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 368,
-        "word": "fridge",
-        "meaning": "冰箱",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 369,
-        "word": "rice",
-        "meaning": "米饭",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 370,
-        "word": "healthy",
-        "meaning": "（有益）健康的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 371,
-        "word": "more",
-        "meaning": "更多的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 372,
-        "word": "group",
-        "meaning": "组；群",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 373,
-        "word": "talk",
-        "meaning": "谈论",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 374,
-        "word": "enough",
-        "meaning": "足够的，充足的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 375,
-        "word": "plenty of",
-        "meaning": "许多；大量",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 376,
-        "word": "soft drink",
-        "meaning": "软饮料（不含酒精）",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:06.663Z",
-        "source": "custom_book:book_1783926057735"
-      },
-      {
-        "id": 377,
-        "word": "sour",
-        "meaning": "酸的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 378,
-        "word": "bitter",
-        "meaning": "苦的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 379,
-        "word": "salty",
-        "meaning": "咸的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 380,
-        "word": "England",
-        "meaning": "英格兰",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 381,
-        "word": "spaghetti",
-        "meaning": "意大利面",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 382,
-        "word": "yummy/tasty",
-        "meaning": "美味的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 383,
-        "word": "foods around the world",
-        "meaning": "世界各地美食",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 384,
-        "word": "different",
-        "meaning": "不同的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 385,
-        "word": "I would like=I'd like",
-        "meaning": "我想要",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 386,
-        "word": "sweet",
-        "meaning": "甜的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 387,
-        "word": "spicy/hot",
-        "meaning": "辣的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 388,
-        "word": "America=the USA",
-        "meaning": "美国",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 389,
-        "word": "Italy",
-        "meaning": "意大利",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 390,
-        "word": "Thailand",
-        "meaning": "泰国",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 391,
-        "word": "hamburger",
-        "meaning": "汉堡",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 392,
-        "word": "come from=be from",
-        "meaning": "来自",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 393,
-        "word": "have it with tea",
-        "meaning": "搭配着茶来吃",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 394,
-        "word": "on the go",
-        "meaning": "在路上",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:09.903Z",
-        "source": "custom_book:book_1797330904789"
-      },
-      {
-        "id": 395,
-        "word": "dining out",
-        "meaning": "外出就餐",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 396,
-        "word": "starters",
-        "meaning": "前菜",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 397,
-        "word": "drinks",
-        "meaning": "饮品",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 398,
-        "word": "a glass of",
-        "meaning": "一杯…",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 399,
-        "word": "a cup of",
-        "meaning": "一杯…",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 400,
-        "word": "let me think",
-        "meaning": "让我想想",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 401,
-        "word": "way(s)",
-        "meaning": "方法",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 402,
-        "word": "meat",
-        "meaning": "肉类",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 403,
-        "word": "main courses",
-        "meaning": "主菜",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 404,
-        "word": "chicken",
-        "meaning": "鸡肉",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 405,
-        "word": "too much",
-        "meaning": "太多",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 406,
-        "word": "two glasses of",
-        "meaning": "两杯…",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 407,
-        "word": "two cups of",
-        "meaning": "两杯…",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 408,
-        "word": "think well",
-        "meaning": "仔细思考",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 409,
-        "word": "clear your plate",
-        "meaning": "光盘行动",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:10.555Z",
-        "source": "custom_book:book_1797330964359"
-      },
-      {
-        "id": 410,
-        "word": "groups",
-        "meaning": "种类",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:11.305Z",
-        "source": "custom_book:book_1797331259989"
-      },
-      {
-        "id": 411,
-        "word": "grains",
-        "meaning": "谷物",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:11.305Z",
-        "source": "custom_book:book_1797331259989"
-      },
-      {
-        "id": 412,
-        "word": "for breakfast/lunch/dinner",
-        "meaning": "早餐/午餐/晚餐吃…",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:11.305Z",
-        "source": "custom_book:book_1797331259989"
-      },
-      {
-        "id": 413,
-        "word": "scan-scanning",
-        "meaning": "查看",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:11.305Z",
-        "source": "custom_book:book_1797331259989"
-      },
-      {
-        "id": 414,
-        "word": "good for you",
-        "meaning": "对你有好处",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:11.305Z",
-        "source": "custom_book:book_1797331259989"
-      },
-      {
-        "id": 415,
-        "word": "dairy",
-        "meaning": "奶制品",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:11.305Z",
-        "source": "custom_book:book_1797331259989"
-      },
-      {
-        "id": 416,
-        "word": "protein",
-        "meaning": "蛋白质",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:11.305Z",
-        "source": "custom_book:book_1797331259989"
-      },
-      {
-        "id": 417,
-        "word": "fried food",
-        "meaning": "油炸食品",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:11.305Z",
-        "source": "custom_book:book_1797331259989"
-      },
-      {
-        "id": 418,
-        "word": "shouldn't",
-        "meaning": "不应该",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-15T10:48:11.305Z",
-        "source": "custom_book:book_1797331259989"
-      }
-    ],
+    "words": [],
     "errors": {
       "delicious": 1,
       "America": 1,
@@ -15339,7 +14488,7 @@
       "has": "2026-10-08T17:30:37.605Z",
       "had": "2026-10-08T17:30:37.605Z",
       "will": "2026-12-15T10:39:30.621Z",
-      "would": "2026-10-08T17:30:37.605Z",
+      "would": "2026-12-16T11:03:37.477Z",
       "can": "2026-12-15T10:39:30.621Z",
       "could": "2026-10-08T17:30:37.605Z",
       "may": "2026-10-08T17:30:37.605Z",
@@ -15857,48 +15006,48 @@
       "step 4 think and share what you learn in this project.-": "2026-10-23T14:01:53.962Z",
       "the mice like rice and ice cream.": "2026-10-23T14:02:27.262Z",
       "the girl rides a bicycle to do exercise in the city.": "2026-10-23T14:02:27.263Z",
-      "sour": "2026-12-15T10:35:11.088Z",
-      "bitter": "2026-12-15T10:35:11.088Z",
-      "salty": "2026-12-15T10:35:11.088Z",
-      "england": "2026-12-15T10:35:11.088Z",
-      "spaghetti": "2026-12-15T10:35:11.088Z",
-      "yummy/tasty": "2026-12-15T10:35:11.088Z",
-      "foods around the world": "2026-12-15T10:35:11.088Z",
-      "different": "2026-12-15T10:35:11.088Z",
-      "i would like=i'd like": "2026-12-15T10:35:11.088Z",
-      "sweet": "2026-12-15T10:35:11.088Z",
-      "spicy/hot": "2026-12-15T10:35:11.088Z",
-      "america=the usa": "2026-12-15T10:35:11.088Z",
-      "italy": "2026-12-15T10:35:11.088Z",
-      "thailand": "2026-12-15T10:35:11.088Z",
-      "hamburger": "2026-12-15T10:35:11.088Z",
-      "come from=be from": "2026-12-15T10:35:11.088Z",
-      "have it with tea": "2026-12-15T10:35:11.088Z",
-      "on the go": "2026-12-15T10:35:11.088Z",
-      "dining out": "2026-12-15T10:36:07.983Z",
-      "starters": "2026-12-15T10:36:07.983Z",
-      "drinks": "2026-12-15T10:36:07.983Z",
-      "a glass of": "2026-12-15T10:36:07.983Z",
-      "a cup of": "2026-12-15T10:36:07.983Z",
-      "let me think": "2026-12-15T10:36:07.983Z",
-      "way(s)": "2026-12-15T10:36:07.983Z",
-      "meat": "2026-12-15T10:36:07.983Z",
-      "main courses": "2026-12-15T10:36:07.983Z",
-      "chicken": "2026-12-15T10:36:07.983Z",
-      "too much": "2026-12-15T10:36:07.983Z",
-      "two glasses of": "2026-12-15T10:36:07.983Z",
-      "two cups of": "2026-12-15T10:36:07.983Z",
-      "think well": "2026-12-15T10:36:07.983Z",
-      "clear your plate": "2026-12-15T10:36:07.983Z",
-      "groups": "2026-12-15T10:41:02.735Z",
-      "grains": "2026-12-15T10:41:02.735Z",
+      "sour": "2026-12-16T11:03:37.477Z",
+      "bitter": "2026-12-16T11:03:37.477Z",
+      "salty": "2026-12-16T11:03:37.477Z",
+      "england": "2026-12-16T11:03:37.477Z",
+      "spaghetti": "2026-12-16T11:03:37.477Z",
+      "yummy/tasty": "2026-12-16T11:03:37.477Z",
+      "foods around the world": "2026-12-16T11:03:37.477Z",
+      "different": "2026-12-16T11:03:37.477Z",
+      "i would like=i'd like": "2026-12-16T11:03:37.477Z",
+      "sweet": "2026-12-16T11:03:37.477Z",
+      "spicy/hot": "2026-12-16T11:03:37.477Z",
+      "america=the usa": "2026-12-16T11:03:37.477Z",
+      "italy": "2026-12-16T11:03:37.477Z",
+      "thailand": "2026-12-16T11:03:37.477Z",
+      "hamburger": "2026-12-16T11:03:37.477Z",
+      "come from=be from": "2026-12-16T11:03:37.477Z",
+      "have it with tea": "2026-12-16T11:03:37.477Z",
+      "on the go": "2026-12-16T11:03:37.477Z",
+      "dining out": "2026-12-16T11:03:37.477Z",
+      "starters": "2026-12-16T11:03:37.477Z",
+      "drinks": "2026-12-16T11:03:37.477Z",
+      "a glass of": "2026-12-16T11:03:37.477Z",
+      "a cup of": "2026-12-16T11:03:37.477Z",
+      "let me think": "2026-12-16T11:03:37.477Z",
+      "way(s)": "2026-12-16T11:03:37.477Z",
+      "meat": "2026-12-16T11:03:37.477Z",
+      "main courses": "2026-12-16T11:03:37.477Z",
+      "chicken": "2026-12-16T11:03:37.477Z",
+      "too much": "2026-12-16T11:03:37.477Z",
+      "two glasses of": "2026-12-16T11:03:37.477Z",
+      "two cups of": "2026-12-16T11:03:37.477Z",
+      "think well": "2026-12-16T11:03:37.477Z",
+      "clear your plate": "2026-12-16T11:03:37.477Z",
+      "groups": "2026-12-16T11:03:37.477Z",
+      "grains": "2026-12-16T11:03:37.477Z",
       "for+三餐 for breakfast/lunch/dinner": "2026-12-15T10:39:59.429Z",
-      "scan-scanning": "2026-12-15T10:41:02.735Z",
-      "good for you": "2026-12-15T10:41:02.735Z",
-      "dairy": "2026-12-15T10:41:02.735Z",
-      "protein": "2026-12-15T10:41:02.735Z",
-      "fried food": "2026-12-15T10:41:02.735Z",
-      "shouldn't": "2026-12-15T10:41:02.735Z",
+      "scan-scanning": "2026-12-16T11:03:37.477Z",
+      "good for you": "2026-12-16T11:03:37.477Z",
+      "dairy": "2026-12-16T11:03:37.477Z",
+      "protein": "2026-12-16T11:03:37.477Z",
+      "fried food": "2026-12-16T11:03:37.477Z",
+      "shouldn't": "2026-12-16T11:03:37.477Z",
       "all": "2026-12-15T10:39:30.621Z",
       "already": "2026-12-15T10:39:30.621Z",
       "always": "2026-12-15T10:39:30.621Z",
@@ -15928,7 +15077,7 @@
       "see": "2026-12-15T10:39:30.621Z",
       "sometimes": "2026-12-15T10:39:30.621Z",
       "take": "2026-12-15T10:39:30.621Z",
-      "think": "2026-12-15T10:39:30.621Z",
+      "think": "2026-12-16T11:03:37.477Z",
       "together": "2026-12-15T10:39:30.621Z",
       "too": "2026-12-15T10:39:30.621Z",
       "usually": "2026-12-15T10:39:30.621Z",
@@ -15936,7 +15085,7 @@
       "want": "2026-12-15T10:39:30.621Z",
       "well": "2026-12-15T10:39:30.621Z",
       "yes": "2026-12-15T10:39:30.621Z",
-      "for breakfast/lunch/dinner": "2026-12-15T10:41:02.735Z",
+      "for breakfast/lunch/dinner": "2026-12-16T11:03:37.477Z",
       "flu": "2026-12-15T10:44:11.619Z",
       "sore": "2026-12-15T10:44:11.619Z",
       "throat": "2026-12-15T10:44:11.619Z",
@@ -15962,10 +15111,50 @@
       "ask": "2026-12-15T10:44:11.619Z",
       "careful": "2026-12-15T10:44:11.619Z",
       "worry": "2026-12-15T10:44:11.619Z",
-      "talk": "2026-12-15T10:44:11.619Z",
+      "talk": "2026-12-16T11:03:37.477Z",
       "exercise": "2026-12-15T10:44:11.619Z",
       "young": "2026-12-15T10:44:11.619Z",
-      "grain": "2026-12-15T10:44:11.619Z"
+      "grain": "2026-12-15T10:44:11.619Z",
+      "delicious": "2026-12-16T11:03:37.476Z",
+      "world": "2026-12-16T11:03:37.477Z",
+      "taste": "2026-12-16T11:03:37.477Z",
+      "dim sum": "2026-12-16T11:03:37.477Z",
+      "tea": "2026-12-16T11:03:37.477Z",
+      "hot pot": "2026-12-16T11:03:37.477Z",
+      "fish and chips": "2026-12-16T11:03:37.477Z",
+      "hot dog": "2026-12-16T11:03:37.477Z",
+      "fast food": "2026-12-16T11:03:37.477Z",
+      "america": "2026-12-16T11:03:37.477Z",
+      "smell": "2026-12-16T11:03:37.477Z",
+      "dongpo pork": "2026-12-16T11:03:37.477Z",
+      "dish": "2026-12-16T11:03:37.477Z",
+      "the west": "2026-12-16T11:03:37.477Z",
+      "pizza": "2026-12-16T11:03:37.477Z",
+      "salad": "2026-12-16T11:03:37.477Z",
+      "menu": "2026-12-16T11:03:37.477Z",
+      "fried rice": "2026-12-16T11:03:37.477Z",
+      "cola": "2026-12-16T11:03:37.477Z",
+      "glass": "2026-12-16T11:03:37.477Z",
+      "juice": "2026-12-16T11:03:37.477Z",
+      "tomato": "2026-12-16T11:03:37.477Z",
+      "order": "2026-12-16T11:03:37.477Z",
+      "anything": "2026-12-16T11:03:37.477Z",
+      "else": "2026-12-16T11:03:37.477Z",
+      "cup": "2026-12-16T11:03:37.477Z",
+      "save": "2026-12-16T11:03:37.477Z",
+      "clear": "2026-12-16T11:03:37.477Z",
+      "plate": "2026-12-16T11:03:37.477Z",
+      "leftover": "2026-12-16T11:03:37.477Z",
+      "box": "2026-12-16T11:03:37.477Z",
+      "back": "2026-12-16T11:03:37.477Z",
+      "fridge": "2026-12-16T11:03:37.477Z",
+      "rice": "2026-12-16T11:03:37.477Z",
+      "healthy": "2026-12-16T11:03:37.477Z",
+      "more": "2026-12-16T11:03:37.477Z",
+      "group": "2026-12-16T11:03:37.477Z",
+      "enough": "2026-12-16T11:03:37.477Z",
+      "plenty of": "2026-12-16T11:03:37.477Z",
+      "soft drink": "2026-12-16T11:03:37.477Z"
     },
     "deletedErrors": {
       "idea": "2026-09-23T02:54:46.802Z",
@@ -19785,7 +18974,8 @@
           "book_1791814627966",
           "book_1792933742386",
           "book_1795957643425",
-          "book_1797167758471"
+          "book_1797167758471",
+          "book_1797700347989"
         ]
       },
       "book_1791478157427": {
@@ -19957,7 +19147,8 @@
           "book_1792933332261",
           "book_1794730775151",
           "book_1795958181736",
-          "book_1797168030702"
+          "book_1797168030702",
+          "book_1797700370984"
         ]
       },
       "book_1791478157428": {
@@ -21897,6 +21088,266 @@
           }
         ],
         "createdAt": "2026-12-13T13:26:18.109Z"
+      },
+      "book_1797700347989": {
+        "id": "book_1797700347989",
+        "type": "book",
+        "name": "U8",
+        "parent": "folder_1791478157421",
+        "children": [],
+        "words": [
+          {
+            "word": "可耻",
+            "meaning": "应该感到羞耻；不光彩",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "浪费粮食是一种可耻的行为。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "默而识之",
+            "meaning": "默默地记在心里。“识”读zhì，意思是记住",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "读书时要做到默而识之，才能把知识牢牢掌握。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "吾辈",
+            "meaning": "我们这一代人；我们这些人",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "吾辈少年应当努力学习，将来报效祖国。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "论语",
+            "meaning": "儒家经典著作之一，记录孔子及其弟子言行的书",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "《论语》里有许多关于学习和做人的名言。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "悔之晚矣",
+            "meaning": "后悔已经来不及了",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "平时不努力，等考试不及格才后悔，就悔之晚矣。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "宴会",
+            "meaning": "盛大的招待会或聚会，通常备有酒席",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "国庆节晚上，学校礼堂举行了盛大的宴会。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "水浒传",
+            "meaning": "中国古典四大名著之一，作者施耐庵，描写了梁山好汉的故事",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "我最喜欢读《水浒传》里武松打虎的故事。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "地煞",
+            "meaning": "古代星相家称凶神恶煞为地煞；《水浒传》中指梁山一百零八将里的七十二地煞",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "《水浒传》里有一百零八将，分为三十六天罡和七十二地煞。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "勉勉强强",
+            "meaning": "能力不够或条件不好，但还勉强过得去",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "他虽然不太会做这道菜，但勉勉强强还能吃。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "敌寇",
+            "meaning": "敌人的侵略者；强盗",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "战士们英勇奋战，把敌寇赶出了家园。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "姓贾",
+            "meaning": "姓氏为“贾”。在《红楼梦》中常指贾宝玉家族",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "这个村子里大多数人都姓贾。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "烦琐",
+            "meaning": "繁杂琐碎，不简明",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "这份说明书内容太烦琐，读起来很费劲。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "榜样",
+            "meaning": "值得学习的人或事物",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "雷锋叔叔是我们学习的好榜样。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "栩栩如生",
+            "meaning": "形容艺术形象非常逼真，像活的一样",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "画家笔下的骏马栩栩如生，仿佛要跑出画纸。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "呻吟",
+            "meaning": "因痛苦而发出哼哼的声音",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "受伤的士兵躺在地上低声呻吟。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "某年",
+            "meaning": "不确定的某一年；某一年份",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "某年夏天，我们全家去海边度过了一个愉快的假期。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "伴侣",
+            "meaning": "一起生活、工作或旅行的同伴；多指夫妻",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "书籍是人类最好的伴侣。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "娱乐",
+            "meaning": "使人快乐的活动；消遣",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "周末我们一起去公园娱乐，放松一下心情。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "一趟",
+            "meaning": "一次往返或一次行程",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "爸爸今天去北京出了一趟差。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          }
+        ],
+        "createdAt": "2026-12-19T17:12:27.989Z"
+      },
+      "book_1797700370984": {
+        "id": "book_1797700370984",
+        "type": "book",
+        "name": "U8",
+        "parent": "folder_1791478157422",
+        "children": [],
+        "words": [
+          {
+            "word": "称谓",
+            "meaning": "人们为了表示身份、关系等而使用的名称",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "对长辈要用尊称，这是基本的称谓礼貌。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "岂止",
+            "meaning": "哪里只是；不仅",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "他的优点岂止这些，他还有很多值得学习的地方。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "舅父",
+            "meaning": "母亲的哥哥或弟弟，即舅舅",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "舅父从外地回来，给我带了很多礼物。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "凯歌",
+            "meaning": "打胜仗时奏的乐曲；胜利的歌",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "战士们唱着凯歌凯旋而归。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          },
+          {
+            "word": "消遣",
+            "meaning": "用自己感觉愉快的事来度过空闲时间；排解寂寞",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "爷爷退休后喜欢下棋来消遣时光。"
+            ],
+            "updatedAt": "2026-12-19T17:25:48.660Z"
+          }
+        ],
+        "createdAt": "2026-12-19T17:12:50.984Z"
       }
     },
     "deletedWords": {
@@ -22398,25 +21849,49 @@
       "朱鹭": "2026-12-13T15:15:22.623Z",
       "望哨": "2026-12-13T15:15:22.623Z",
       "韵在": "2026-12-13T15:15:22.623Z",
-      "津津有味": "2026-12-13T13:21:20.778Z",
-      "公事": "2026-12-13T13:21:20.778Z",
-      "一知半解": "2026-12-13T13:21:20.778Z",
-      "兴趣": "2026-12-13T13:21:20.778Z",
-      "述说": "2026-12-13T13:21:20.778Z",
-      "厌烦": "2026-12-13T13:21:20.778Z",
-      "朝代": "2026-12-13T13:21:20.778Z",
-      "兴亡盛衰": "2026-12-13T13:21:20.778Z",
-      "处世": "2026-12-13T13:21:20.778Z",
-      "书刊": "2026-12-13T13:21:20.778Z",
-      "精彩": "2026-12-13T13:21:20.778Z",
-      "质朴": "2026-12-13T13:21:20.778Z",
-      "浅显": "2026-12-13T13:21:20.778Z",
-      "国际": "2026-12-13T13:21:20.778Z",
-      "刊物": "2026-12-13T13:21:20.778Z",
+      "津津有味": "2026-12-19T17:25:46.793Z",
+      "公事": "2026-12-19T17:25:46.793Z",
+      "一知半解": "2026-12-19T17:25:46.793Z",
+      "兴趣": "2026-12-19T17:25:46.793Z",
+      "述说": "2026-12-19T17:25:46.793Z",
+      "厌烦": "2026-12-19T17:25:46.793Z",
+      "朝代": "2026-12-19T17:25:46.793Z",
+      "兴亡盛衰": "2026-12-19T17:25:46.793Z",
+      "处世": "2026-12-19T17:25:46.793Z",
+      "书刊": "2026-12-19T17:25:46.793Z",
+      "精彩": "2026-12-19T17:25:46.793Z",
+      "质朴": "2026-12-19T17:25:46.793Z",
+      "浅显": "2026-12-19T17:25:46.793Z",
+      "国际": "2026-12-19T17:25:46.793Z",
+      "刊物": "2026-12-19T17:25:46.793Z",
       "赣江": "2026-12-13T15:15:22.623Z",
       "陕北窑洞": "2026-12-13T15:15:22.623Z",
       "闽江": "2026-12-13T15:15:22.623Z",
-      "皖南民居": "2026-12-13T15:15:22.623Z"
+      "皖南民居": "2026-12-13T15:15:22.623Z",
+      "可耻": "2026-12-19T17:32:13.447Z",
+      "默而识之": "2026-12-19T17:32:13.447Z",
+      "吾辈": "2026-12-19T17:32:13.447Z",
+      "论语": "2026-12-19T17:32:13.447Z",
+      "悔之晚矣": "2026-12-19T17:32:13.447Z",
+      "称谓": "2026-12-19T17:32:13.447Z",
+      "岂止": "2026-12-19T17:32:13.447Z",
+      "宴会": "2026-12-19T17:32:13.447Z",
+      "水浒传": "2026-12-19T17:32:13.447Z",
+      "地煞": "2026-12-19T17:32:13.447Z",
+      "勉勉强强": "2026-12-19T17:32:13.447Z",
+      "敌寇": "2026-12-19T17:32:13.447Z",
+      "姓贾": "2026-12-19T17:32:13.447Z",
+      "烦琐": "2026-12-19T17:32:13.447Z",
+      "榜样": "2026-12-19T17:32:13.447Z",
+      "栩栩如生": "2026-12-19T17:32:13.447Z",
+      "呻吟": "2026-12-19T17:32:13.447Z",
+      "某年": "2026-12-19T17:32:13.447Z",
+      "舅父": "2026-12-19T17:32:13.447Z",
+      "凯歌": "2026-12-19T17:32:13.447Z",
+      "消遣": "2026-12-19T17:32:13.447Z",
+      "伴侣": "2026-12-19T17:32:13.447Z",
+      "娱乐": "2026-12-19T17:32:13.447Z",
+      "一趟": "2026-12-19T17:32:13.447Z"
     },
     "deletedErrors": {
       "碉": "2026-09-24T15:15:06.468Z",
