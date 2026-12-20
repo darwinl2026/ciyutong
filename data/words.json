@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "backupDate": "2026-12-19T17:32:24.847Z",
+  "backupDate": "2026-12-20T13:21:58.951Z",
   "english": {
     "words": [],
     "errors": {
@@ -8696,7 +8696,8 @@
             "meaning": "记录",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.753Z"
           },
           {
             "word": "word",
@@ -10309,7 +10310,11 @@
           "book_1792763852713",
           "book_1792763895198",
           "book_1792764112048",
-          "book_1792764140165"
+          "book_1792764140165",
+          "book_1797772148592",
+          "book_1797772702893",
+          "book_1797772543498",
+          "book_1797772751748"
         ]
       },
       "book_1792693315688": {
@@ -13133,7 +13138,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-23T13:54:06.467Z"
+            "updatedAt": "2026-12-20T13:17:48.067Z"
           },
           {
             "word": "In my country, people always eat it on the go.",
@@ -13452,7 +13457,8 @@
             "meaning": "好的。",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2026-12-20T13:17:48.067Z"
           }
         ],
         "createdAt": "2026-10-23T13:54:41.169Z"
@@ -14240,6 +14246,361 @@
           }
         ],
         "createdAt": "2026-12-15T10:40:59.989Z"
+      },
+      "book_1797772148592": {
+        "id": "book_1797772148592",
+        "type": "book",
+        "name": "(P67) U5L1 Listen and say",
+        "parent": "folder_1792692461673",
+        "children": [],
+        "words": [
+          {
+            "word": "I may have the flu.",
+            "meaning": "我可能得了流感。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "I have a sore throat.",
+            "meaning": "我喉咙疼。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:17:48.067Z"
+          },
+          {
+            "word": "I have a fever.",
+            "meaning": "我发烧了。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "I catch a cold.",
+            "meaning": "我感冒了。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "I feel bad.",
+            "meaning": "我感觉难受。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "I have a cough.",
+            "meaning": "我咳嗽。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "I can't sleep well.",
+            "meaning": "我睡不好觉。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:17:48.067Z"
+          },
+          {
+            "word": "I'm not feeling well.",
+            "meaning": "我感觉不太舒服。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:17:48.067Z"
+          },
+          {
+            "word": "I have a headache.",
+            "meaning": "我头疼。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2026-12-20T13:09:08.592Z"
+      },
+      "book_1797772543498": {
+        "id": "book_1797772543498",
+        "type": "book",
+        "name": "(P69) U5L1 Listen, read and say",
+        "parent": "folder_1792692461673",
+        "children": [],
+        "words": [
+          {
+            "word": "I have a bad headache.",
+            "meaning": "我头痛得厉害。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "Dad takes me to the doctor.",
+            "meaning": "爸爸带我去看医生。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "The doctor takes my temperature.",
+            "meaning": "医生给我量体温。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "I have a high fever.",
+            "meaning": "我发高烧了。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "I should take the medicine three times a day.",
+            "meaning": "我需要一天吃三次药。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "I should drink some warm water and hot soup.",
+            "meaning": "我要多喝些温水和热汤。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "I shouldn't have any cold drinks.",
+            "meaning": "我不能喝冷饮。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "Here is the record.",
+            "meaning": "这是就诊记录。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "Name: Amber",
+            "meaning": "姓名：安珀",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "Age: 11",
+            "meaning": "年龄：11岁",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "What's wrong?",
+            "meaning": "症状：",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "Amber has a fever.",
+            "meaning": "安珀发烧。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "Doctor's words",
+            "meaning": "医嘱",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "Take the medicine three times a day.",
+            "meaning": "每日服药三次。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "Drink some warm water and hot soup.",
+            "meaning": "多喝温水和热汤。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "Do not have any cold drinks.",
+            "meaning": "请勿饮用冷饮。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "Dress warm, and don't get a cold.",
+            "meaning": "注意保暖，避免受凉。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          },
+          {
+            "word": "Sleep well.",
+            "meaning": "睡个好觉。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2026-12-20T13:16:31.754Z"
+          }
+        ],
+        "createdAt": "2026-12-20T13:15:43.498Z"
+      },
+      "book_1797772702893": {
+        "id": "book_1797772702893",
+        "type": "book",
+        "name": "(P68) U5L1 Listen, read and talk",
+        "parent": "folder_1792692461673",
+        "children": [],
+        "words": [
+          {
+            "word": "What's the matter?",
+            "meaning": "你哪里不舒服？",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Let me take your temperature.",
+            "meaning": "我来给你量一下体温。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "(Ten minutes later)",
+            "meaning": "（十分钟后）",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Oh, you are running a fever.",
+            "meaning": "哦，你发烧了。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Do you cough?",
+            "meaning": "你咳嗽吗？",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "I cough a lot at night.",
+            "meaning": "我夜里咳得很厉害。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "You catch a cold.",
+            "meaning": "你感冒了。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Take this medicine three times a day.",
+            "meaning": "这个药一天吃三次。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Drink warm water.",
+            "meaning": "多喝温水。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Can I go to school?",
+            "meaning": "我可以去上学吗？",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "No, you can't.",
+            "meaning": "不，你不能。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "You need to stay at home for a few days.",
+            "meaning": "你需要在家休息几天。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Thank you, doctor.",
+            "meaning": "谢谢您，医生。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2026-12-20T13:18:22.893Z"
+      },
+      "book_1797772751748": {
+        "id": "book_1797772751748",
+        "type": "book",
+        "name": "(P69) U5L1 Look, write and report",
+        "parent": "folder_1792692461673",
+        "children": [],
+        "words": [
+          {
+            "word": "Holly has a fever.",
+            "meaning": "霍莉发烧了。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "She has a running nose.",
+            "meaning": "她流鼻涕。",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2026-12-20T13:19:11.748Z"
       }
     },
     "deletedWords": {
@@ -14314,7 +14675,7 @@
       "write": "2026-12-15T10:43:58.523Z",
       "get-well card": "2026-12-15T10:43:58.523Z",
       "laugh": "2026-12-15T10:43:58.523Z",
-      "hurt": "2026-12-15T10:44:06.511Z",
+      "hurt": "2026-12-20T13:21:51.501Z",
       "chinese": "2026-10-21T14:58:04.638Z",
       "monday": "2026-10-21T14:58:04.638Z",
       "tuesday": "2026-10-21T14:58:04.638Z",
@@ -14334,7 +14695,7 @@
       "sunday": "2026-10-21T14:58:04.638Z",
       "film": "2026-10-21T14:58:04.638Z",
       "tomorrow": "2026-10-21T14:58:04.638Z",
-      "leave": "2026-12-15T10:44:11.619Z",
+      "leave": "2026-12-20T13:21:51.501Z",
       "finland": "2026-10-21T14:58:04.638Z",
       "village": "2026-10-21T14:58:04.638Z",
       "so": "2026-12-15T10:39:30.621Z",
@@ -15086,35 +15447,35 @@
       "well": "2026-12-15T10:39:30.621Z",
       "yes": "2026-12-15T10:39:30.621Z",
       "for breakfast/lunch/dinner": "2026-12-16T11:03:37.477Z",
-      "flu": "2026-12-15T10:44:11.619Z",
-      "sore": "2026-12-15T10:44:11.619Z",
-      "throat": "2026-12-15T10:44:11.619Z",
-      "fever": "2026-12-15T10:44:11.619Z",
-      "catch": "2026-12-15T10:44:11.619Z",
-      "cold": "2026-12-15T10:44:11.619Z",
-      "cough": "2026-12-15T10:44:11.619Z",
-      "sleep": "2026-12-15T10:44:11.619Z",
-      "feel": "2026-12-15T10:44:11.619Z",
-      "headache": "2026-12-15T10:44:11.619Z",
-      "matter": "2026-12-15T10:44:11.619Z",
-      "temperature": "2026-12-15T10:44:11.619Z",
-      "night": "2026-12-15T10:44:11.619Z",
-      "medicine": "2026-12-15T10:44:11.619Z",
-      "record": "2026-12-15T10:44:11.619Z",
-      "word": "2026-12-15T10:44:11.619Z",
-      "soup": "2026-12-15T10:44:11.619Z",
-      "dress": "2026-12-15T10:44:11.619Z",
-      "fall": "2026-12-15T10:44:11.619Z",
-      "wet": "2026-12-15T10:44:11.619Z",
-      "stand up": "2026-12-15T10:44:11.619Z",
-      "move": "2026-12-15T10:44:11.619Z",
-      "ask": "2026-12-15T10:44:11.619Z",
-      "careful": "2026-12-15T10:44:11.619Z",
-      "worry": "2026-12-15T10:44:11.619Z",
-      "talk": "2026-12-16T11:03:37.477Z",
-      "exercise": "2026-12-15T10:44:11.619Z",
-      "young": "2026-12-15T10:44:11.619Z",
-      "grain": "2026-12-15T10:44:11.619Z",
+      "flu": "2026-12-20T13:21:51.501Z",
+      "sore": "2026-12-20T13:21:51.501Z",
+      "throat": "2026-12-20T13:21:51.501Z",
+      "fever": "2026-12-20T13:21:51.501Z",
+      "catch": "2026-12-20T13:21:51.501Z",
+      "cold": "2026-12-20T13:21:51.501Z",
+      "cough": "2026-12-20T13:21:51.501Z",
+      "sleep": "2026-12-20T13:21:51.501Z",
+      "feel": "2026-12-20T13:21:51.501Z",
+      "headache": "2026-12-20T13:21:51.501Z",
+      "matter": "2026-12-20T13:21:51.501Z",
+      "temperature": "2026-12-20T13:21:51.501Z",
+      "night": "2026-12-20T13:21:51.501Z",
+      "medicine": "2026-12-20T13:21:51.501Z",
+      "record": "2026-12-20T13:21:51.501Z",
+      "word": "2026-12-20T13:21:51.501Z",
+      "soup": "2026-12-20T13:21:51.501Z",
+      "dress": "2026-12-20T13:21:51.501Z",
+      "fall": "2026-12-20T13:21:51.501Z",
+      "wet": "2026-12-20T13:21:51.501Z",
+      "stand up": "2026-12-20T13:21:51.501Z",
+      "move": "2026-12-20T13:21:51.501Z",
+      "ask": "2026-12-20T13:21:51.501Z",
+      "careful": "2026-12-20T13:21:51.501Z",
+      "worry": "2026-12-20T13:21:51.501Z",
+      "talk": "2026-12-20T13:21:51.501Z",
+      "exercise": "2026-12-20T13:21:51.501Z",
+      "young": "2026-12-20T13:21:51.501Z",
+      "grain": "2026-12-20T13:21:51.501Z",
       "delicious": "2026-12-16T11:03:37.476Z",
       "world": "2026-12-16T11:03:37.477Z",
       "taste": "2026-12-16T11:03:37.477Z",
@@ -15154,7 +15515,49 @@
       "group": "2026-12-16T11:03:37.477Z",
       "enough": "2026-12-16T11:03:37.477Z",
       "plenty of": "2026-12-16T11:03:37.477Z",
-      "soft drink": "2026-12-16T11:03:37.477Z"
+      "soft drink": "2026-12-16T11:03:37.477Z",
+      "i may have the flu.": "2026-12-20T13:10:44.433Z",
+      "i have a sore throat.": "2026-12-20T13:10:44.433Z",
+      "i have a fever.": "2026-12-20T13:10:44.433Z",
+      "i catch a cold.": "2026-12-20T13:10:44.433Z",
+      "i feel bad.": "2026-12-20T13:10:44.433Z",
+      "i have a cough.": "2026-12-20T13:10:44.433Z",
+      "i can't sleep well.": "2026-12-20T13:10:44.433Z",
+      "i'm not feeling well.": "2026-12-20T13:10:44.433Z",
+      "i have a headache.": "2026-12-20T13:10:44.433Z",
+      "i have a bad headache.": "2026-12-20T13:15:55.993Z",
+      "dad takes me to the doctor.": "2026-12-20T13:15:55.993Z",
+      "the doctor takes my temperature.": "2026-12-20T13:15:55.993Z",
+      "i have a high fever.": "2026-12-20T13:15:55.993Z",
+      "i should take the medicine three times a day.": "2026-12-20T13:15:55.993Z",
+      "i should drink some warm water and hot soup.": "2026-12-20T13:15:55.993Z",
+      "i shouldn't have any cold drinks.": "2026-12-20T13:15:55.993Z",
+      "here is the record.": "2026-12-20T13:15:55.993Z",
+      "name: amber": "2026-12-20T13:15:55.993Z",
+      "age: 11": "2026-12-20T13:15:55.993Z",
+      "what's wrong?": "2026-12-20T13:15:55.993Z",
+      "amber has a fever.": "2026-12-20T13:15:55.993Z",
+      "doctor's words": "2026-12-20T13:15:55.993Z",
+      "take the medicine three times a day.": "2026-12-20T13:15:55.993Z",
+      "drink some warm water and hot soup.": "2026-12-20T13:15:55.993Z",
+      "do not have any cold drinks.": "2026-12-20T13:15:55.993Z",
+      "dress warm, and don't get a cold.": "2026-12-20T13:15:55.993Z",
+      "sleep well.": "2026-12-20T13:15:55.993Z",
+      "what's the matter?": "2026-12-20T13:18:30.841Z",
+      "let me take your temperature.": "2026-12-20T13:18:30.841Z",
+      "(ten minutes later)": "2026-12-20T13:18:30.841Z",
+      "oh, you are running a fever.": "2026-12-20T13:18:30.841Z",
+      "do you cough?": "2026-12-20T13:18:30.841Z",
+      "i cough a lot at night.": "2026-12-20T13:18:30.841Z",
+      "you catch a cold.": "2026-12-20T13:18:30.841Z",
+      "take this medicine three times a day.": "2026-12-20T13:18:30.841Z",
+      "drink warm water.": "2026-12-20T13:18:30.841Z",
+      "can i go to school?": "2026-12-20T13:18:30.841Z",
+      "no, you can't.": "2026-12-20T13:18:30.841Z",
+      "you need to stay at home for a few days.": "2026-12-20T13:18:30.841Z",
+      "thank you, doctor.": "2026-12-20T13:18:30.841Z",
+      "holly has a fever.": "2026-12-20T13:19:17.559Z",
+      "she has a running nose.": "2026-12-20T13:19:17.559Z"
     },
     "deletedErrors": {
       "idea": "2026-09-23T02:54:46.802Z",
@@ -15211,11 +15614,483 @@
       "五上资料/五上课文/(P4) U1L1 Listen, read and say": "2026-10-23T06:22:41.240Z",
       "五上资料/五上课文/(P2) U1L1 Listen and say": "2026-10-23T06:28:11.575Z",
       "五上资料/五上单词/U1": "2026-12-15T10:43:44.498Z",
-      "五上资料/五上单词/U5": "2026-12-15T10:44:34.335Z"
+      "五上资料/五上单词/U5": "2026-12-15T10:44:34.335Z",
+      "五上资料/五上课文/(P67) U5L1 Listen and say": "2026-12-20T13:08:33.223Z",
+      "(P69) U5L1 Listen, read and say": "2026-12-20T13:15:48.434Z",
+      "五上资料/五上课文/(P68) U5L1 Listen, read and talk": "2026-12-20T13:15:53.429Z"
     }
   },
   "chinese": {
-    "words": [],
+    "words": [
+      {
+        "id": 1,
+        "word": "可耻",
+        "meaning": "应该感到羞耻；不光彩",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "浪费粮食是一种可耻的行为。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 2,
+        "word": "默而识之",
+        "meaning": "默默地记在心里。“识”读zhì，意思是记住",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "读书时要做到默而识之，才能把知识牢牢掌握。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 3,
+        "word": "吾辈",
+        "meaning": "我们这一代人；我们这些人",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "吾辈少年应当努力学习，将来报效祖国。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 4,
+        "word": "论语",
+        "meaning": "儒家经典著作之一，记录孔子及其弟子言行的书",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "《论语》里有许多关于学习和做人的名言。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 5,
+        "word": "悔之晚矣",
+        "meaning": "后悔已经来不及了",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "平时不努力，等考试不及格才后悔，就悔之晚矣。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 6,
+        "word": "宴会",
+        "meaning": "盛大的招待会或聚会，通常备有酒席",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "国庆节晚上，学校礼堂举行了盛大的宴会。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 7,
+        "word": "水浒传",
+        "meaning": "中国古典四大名著之一，作者施耐庵，描写了梁山好汉的故事",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "我最喜欢读《水浒传》里武松打虎的故事。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 8,
+        "word": "地煞",
+        "meaning": "古代星相家称凶神恶煞为地煞；《水浒传》中指梁山一百零八将里的七十二地煞",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "《水浒传》里有一百零八将，分为三十六天罡和七十二地煞。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 9,
+        "word": "勉勉强强",
+        "meaning": "能力不够或条件不好，但还勉强过得去",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他虽然不太会做这道菜，但勉勉强强还能吃。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 10,
+        "word": "敌寇",
+        "meaning": "敌人的侵略者；强盗",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "战士们英勇奋战，把敌寇赶出了家园。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 11,
+        "word": "姓贾",
+        "meaning": "姓氏为“贾”。在《红楼梦》中常指贾宝玉家族",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这个村子里大多数人都姓贾。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 12,
+        "word": "烦琐",
+        "meaning": "繁杂琐碎，不简明",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这份说明书内容太烦琐，读起来很费劲。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 13,
+        "word": "榜样",
+        "meaning": "值得学习的人或事物",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "雷锋叔叔是我们学习的好榜样。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 14,
+        "word": "栩栩如生",
+        "meaning": "形容艺术形象非常逼真，像活的一样",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "画家笔下的骏马栩栩如生，仿佛要跑出画纸。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 15,
+        "word": "呻吟",
+        "meaning": "因痛苦而发出哼哼的声音",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "受伤的士兵躺在地上低声呻吟。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 16,
+        "word": "某年",
+        "meaning": "不确定的某一年；某一年份",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "某年夏天，我们全家去海边度过了一个愉快的假期。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 17,
+        "word": "伴侣",
+        "meaning": "一起生活、工作或旅行的同伴；多指夫妻",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "书籍是人类最好的伴侣。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 18,
+        "word": "娱乐",
+        "meaning": "使人快乐的活动；消遣",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "周末我们一起去公园娱乐，放松一下心情。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 19,
+        "word": "一趟",
+        "meaning": "一次往返或一次行程",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "爸爸今天去北京出了一趟差。"
+        ],
+        "addedAt": "2026-12-20T04:53:01.137Z",
+        "source": "custom_book:book_1797700347989"
+      },
+      {
+        "id": 20,
+        "word": "称谓",
+        "meaning": "人们为了表示身份、关系等而使用的名称",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "对长辈要用尊称，这是基本的称谓礼貌。"
+        ],
+        "addedAt": "2026-12-20T04:53:04.767Z",
+        "source": "custom_book:book_1797700370984"
+      },
+      {
+        "id": 21,
+        "word": "岂止",
+        "meaning": "哪里只是；不仅",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他的优点岂止这些，他还有很多值得学习的地方。"
+        ],
+        "addedAt": "2026-12-20T04:53:04.767Z",
+        "source": "custom_book:book_1797700370984"
+      },
+      {
+        "id": 22,
+        "word": "舅父",
+        "meaning": "母亲的哥哥或弟弟，即舅舅",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "舅父从外地回来，给我带了很多礼物。"
+        ],
+        "addedAt": "2026-12-20T04:53:04.767Z",
+        "source": "custom_book:book_1797700370984"
+      },
+      {
+        "id": 23,
+        "word": "凯歌",
+        "meaning": "打胜仗时奏的乐曲；胜利的歌",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "战士们唱着凯歌凯旋而归。"
+        ],
+        "addedAt": "2026-12-20T04:53:04.767Z",
+        "source": "custom_book:book_1797700370984"
+      },
+      {
+        "id": 24,
+        "word": "消遣",
+        "meaning": "用自己感觉愉快的事来度过空闲时间；排解寂寞",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "爷爷退休后喜欢下棋来消遣时光。"
+        ],
+        "addedAt": "2026-12-20T04:53:04.767Z",
+        "source": "custom_book:book_1797700370984"
+      },
+      {
+        "id": 25,
+        "word": "津津有味",
+        "meaning": "形容兴趣很浓厚，也形容吃得很有味道",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他读着那本故事书，读得津津有味，连吃饭都忘了。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 26,
+        "word": "公事",
+        "meaning": "公家的事；集体的事",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "爸爸今天出差去办一件重要的公事。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 27,
+        "word": "一知半解",
+        "meaning": "知道得不全面，理解得不透彻",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "学习不能一知半解，要把每个问题都弄懂。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 28,
+        "word": "兴趣",
+        "meaning": "喜好的情绪；对事物产生的喜爱和关切",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "我对画画很感兴趣，每周都去上美术课。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 29,
+        "word": "述说",
+        "meaning": "叙述说明；讲述",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他向老师述说了事情的经过。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 30,
+        "word": "厌烦",
+        "meaning": "因次数过多或时间过长而不喜欢、不耐烦",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这个故事我听了太多遍，已经有些厌烦了。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 31,
+        "word": "朝代",
+        "meaning": "建立国号的君主统治的整个时期",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "中国历史上有许多朝代，每个朝代都有不同的故事。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 32,
+        "word": "兴亡盛衰",
+        "meaning": "兴盛和衰亡，旺盛和衰落，指事物发展变化的全过程",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这本书讲述了那个家族兴亡盛衰的历史。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 33,
+        "word": "处世",
+        "meaning": "在社会上活动，与人交往",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "爸爸常教我要诚实做人，认真处世。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 34,
+        "word": "书刊",
+        "meaning": "书籍和刊物",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "图书馆里有各种各样的书刊，供同学们阅读。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 35,
+        "word": "精彩",
+        "meaning": "出色；绝妙",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这场足球比赛非常精彩，观众们不停地鼓掌。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 36,
+        "word": "质朴",
+        "meaning": "朴实；不矫饰",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这篇文章语言质朴，读起来很亲切。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 37,
+        "word": "浅显",
+        "meaning": "简明易懂，不深奥",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这本读物内容浅显，适合低年级同学看。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 38,
+        "word": "国际",
+        "meaning": "国与国之间；世界各国之间",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "六一儿童节是国际性的节日。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      },
+      {
+        "id": 39,
+        "word": "刊物",
+        "meaning": "定期或不定期的出版物，如杂志、报纸",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这本儿童刊物每期都有有趣的故事和图画。"
+        ],
+        "addedAt": "2026-12-20T04:53:13.760Z",
+        "source": "custom_book:book_1788657967496"
+      }
+    ],
     "errors": {
       "凛冽": 1,
       "枕着": 1,
@@ -15240,7 +16115,15 @@
       "安稳": 1,
       "蜀绣": 2,
       "农谚": 1,
-      "滇剧": 2
+      "滇剧": 2,
+      "处世": 1,
+      "消遣": 1,
+      "栩栩如生": 1,
+      "榜样": 1,
+      "烦琐": 1,
+      "姓贾": 1,
+      "敌寇": 1,
+      "地煞": 1
     },
     "customBooks": {
       "root": {
