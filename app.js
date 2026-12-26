@@ -1234,15 +1234,20 @@ function startDictation() {
         const foundWordsLower = wordsToDictate.map(w => w.word.toLowerCase());
         const notFoundInWordList = selectedErrors.filter(w => !foundWordsLower.includes(w.toLowerCase()));
         if (notFoundInWordList.length > 0) {
-            const tempWords = notFoundInWordList.map(word => ({
-                id: Date.now() + Math.random(),
-                word: word,
-                meaning: '',
-                pronunciation: '',
-                partOfSpeech: '',
-                addedAt: new Date().toISOString(),
-                isFromErrorBook: true
-            }));
+            const tempWords = notFoundInWordList.map(word => {
+                // 主词库没有 → 去「我的词库」按同一个词找一条，照抄成临时词条（只读，不写回任何词库）
+                const info = findWordInCustomBooks(word);
+                return {
+                    id: Date.now() + Math.random(),
+                    word: word,
+                    meaning: info ? info.meaning : '',
+                    pronunciation: info ? info.pronunciation : '',
+                    partOfSpeech: info ? info.partOfSpeech : '',
+                    examples: info ? info.examples : [],
+                    addedAt: new Date().toISOString(),
+                    isFromErrorBook: true
+                };
+            });
             wordsToDictate = [...wordsToDictate, ...tempWords];
         }
     }
@@ -2246,6 +2251,41 @@ function migrateToTreeStructure(oldBooks) {
 // 获取当前模式的自定义词库树形结构
 function getCurrentCustomBooks() {
     return App.currentMode === 'english' ? App.englishCustomBooks : App.chineseCustomBooks;
+}
+
+// 在「我的词库」中按词面查词（只读，不改动任何对象）；命中返回一份副本字段，查不到返回 null
+// 错词本听写时，主词库里没有的错词用它补全释义/例句/音标/词性
+function findWordInCustomBooks(word) {
+    try {
+        const key = String(word || '').trim().toLowerCase();
+        if (!key) return null;
+        const books = getCurrentCustomBooks();
+        if (!books || typeof books !== 'object') return null;
+
+        let fallback = null;
+        for (const node of Object.values(books)) {
+            if (!node || !Array.isArray(node.words)) continue;
+            for (const w of node.words) {
+                if (!w || typeof w.word !== 'string') continue;
+                if (w.word.trim().toLowerCase() !== key) continue;
+
+                const info = {
+                    meaning: typeof w.meaning === 'string' ? w.meaning.trim() : '',
+                    pronunciation: typeof w.pronunciation === 'string' ? w.pronunciation : '',
+                    partOfSpeech: typeof w.partOfSpeech === 'string' ? w.partOfSpeech : '',
+                    examples: Array.isArray(w.examples)
+                        ? w.examples.filter(x => typeof x === 'string' && x.trim()).slice()
+                        : []
+                };
+                // 优先取第一本带释义或例句的；都没有就先记住第一条，继续找
+                if (info.meaning || info.examples.length > 0) return info;
+                if (!fallback) fallback = info;
+            }
+        }
+        return fallback;
+    } catch (e) {
+        return null;
+    }
 }
 
 // 获取当前模式的展开状态
