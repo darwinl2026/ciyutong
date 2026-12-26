@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "backupDate": "2026-12-26T10:01:16.291Z",
+  "backupDate": "2026-12-26T13:11:15.201Z",
   "english": {
     "words": [
       {
@@ -15839,7 +15839,41 @@
       "抱头鼠窜": 1,
       "箩筐": 1,
       "茶叶": 1,
-      "浇水": 1
+      "浇水": 1,
+      "廉颇": 1,
+      "和氏壁": 1,
+      "任丘": 1,
+      "岔道": 1,
+      "游隼": 1,
+      "浩瀚": 1,
+      "诺曼底号": 1,
+      "玛丽号": 1,
+      "救生艇": 1,
+      "嘈杂": 1,
+      "铜铃": 1,
+      "杀死": 1,
+      "祸害": 1,
+      "粉碎": 1,
+      "拐弯": 1,
+      "身先士卒": 1,
+      "泰然自若": 1,
+      "忠于职守": 1,
+      "隐约": 1,
+      "坚韧不拔": 1,
+      "记录": 1,
+      "摆脱": 1,
+      "交付": 1,
+      "照例": 1,
+      "百折不挠": 1,
+      "海峡": 1,
+      "承诺": 1,
+      "敲缶": 1,
+      "弥漫": 1,
+      "威严": 1,
+      "赤道": 1,
+      "妨碍": 1,
+      "俯冲": 1,
+      "商议": 1
     },
     "customBooks": {
       "root": {
@@ -15879,45 +15913,63 @@
         "words": [
           {
             "word": "屋檐",
-            "meaning": "",
+            "meaning": "房屋前后坡的边缘部分，俗称房檐",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "燕子在屋檐下筑了一个温暖的窝。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "构成",
-            "meaning": "",
+            "meaning": "形成；造成；组成",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "水和阳光是构成植物生长的重要条件。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "装饰",
-            "meaning": "",
+            "meaning": "在物体表面加些附属的东西，使其美观；也指装饰品",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "节日的教室被彩带和气球装饰得非常漂亮。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "顺序",
-            "meaning": "",
+            "meaning": "事物排列的先后次序",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "请同学们按顺序排队进入教室。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "华丽",
-            "meaning": "",
+            "meaning": "美丽而有光彩",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "她穿着一件华丽的裙子参加演出。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "独特",
-            "meaning": "",
+            "meaning": "独有的；与众不同的",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这座桥的设计很独特，吸引了很多游客。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "照例",
@@ -15930,59 +15982,83 @@
           },
           {
             "word": "率领",
-            "meaning": "",
+            "meaning": "带领；领队",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "老师率领我们参观了科技馆。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "踏步",
-            "meaning": "",
+            "meaning": "原地抬脚踩步；也指迈步",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "体育课上，我们跟着口令原地踏步。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "倘若",
-            "meaning": "",
+            "meaning": "连词，表示假设，相当于“如果”",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "倘若明天不下雨，我们就去公园春游。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "和谐",
-            "meaning": "",
+            "meaning": "配合得适当，和睦协调",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "同学们之间相处得很和谐。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "催眠曲",
-            "meaning": "",
+            "meaning": "使人入睡的乐曲，多指母亲哄孩子睡觉时唱的歌",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "妈妈轻轻哼着催眠曲，小宝宝很快就睡着了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "甜蜜",
-            "meaning": "",
+            "meaning": "形容感到幸福、愉快、舒适",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "回忆起童年的时光，心里总是甜蜜的。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "梦乡",
-            "meaning": "",
+            "meaning": "睡梦中的境界",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "劳累了一天的他，很快就进入了梦乡。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "慰藉",
-            "meaning": "",
+            "meaning": "安慰；抚慰",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "妈妈的拥抱给了受伤的小明很大的慰藉。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "扫荡",
@@ -15995,73 +16071,103 @@
           },
           {
             "word": "威力",
-            "meaning": "",
+            "meaning": "使人敬畏的强大力量和声势",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "核武器的威力非常巨大，我们要和平利用科技。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "锐利",
-            "meaning": "",
+            "meaning": "形容刃、尖等锋利；也形容目光尖锐",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "老鹰有一双锐利的眼睛，能发现地上的小动物。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "河滩",
-            "meaning": "",
+            "meaning": "河边水深时淹没、水浅时露出的地方",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们在河滩上捡到了许多漂亮的小石子。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "帐子",
-            "meaning": "",
+            "meaning": "用布、纱等制成的遮蔽物，多指蚊帐",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "夏天晚上，妈妈把帐子放下来，防止蚊子叮咬。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "闪烁",
-            "meaning": "",
+            "meaning": "光亮动摇不定，忽明忽暗",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "夜空中的星星一闪一闪，闪烁着迷人的光芒。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "奇幻",
-            "meaning": "",
+            "meaning": "奇异而变幻莫测",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这本奇幻小说带领读者走进了一个魔法世界。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "蝙蝠",
-            "meaning": "",
+            "meaning": "一种哺乳动物，能飞行，常在夜间活动",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "蝙蝠在夜里出来捕食，白天倒挂在洞里睡觉。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "霸气",
-            "meaning": "",
+            "meaning": "蛮横霸道的气焰；也形容气势雄伟",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "那只大公鸡走在院子里，显得十分霸气。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "猫头鹰",
-            "meaning": "",
+            "meaning": "一种夜间活动的鸟，头大而圆，眼睛大，主要捕食老鼠",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "猫头鹰是庄稼的好朋友，能帮农民捉老鼠。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "复杂",
-            "meaning": "",
+            "meaning": "事物的种类、头绪多而杂乱；不简单",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这道数学题比较复杂，需要认真思考。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           }
         ],
         "createdAt": "2026-05-07T14:14:40.039Z"
@@ -16075,332 +16181,473 @@
         "words": [
           {
             "word": "怒吼",
-            "meaning": "",
+            "meaning": "猛兽发威吼叫；也形容发出巨大的声响",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "大海怒吼着，巨浪拍打着岸边的礁石。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "松脂",
-            "meaning": "",
+            "meaning": "松树分泌的黏稠液体，呈透明或半透明状",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "工人在松树干上割开一道口子，收集松脂。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "拂拭",
-            "meaning": "",
+            "meaning": "掸掉或擦掉灰尘",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他拿起抹布拂拭桌面上的灰尘。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "灰尘",
-            "meaning": "",
+            "meaning": "尘土；附在物体表面的细小土粒",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "书架上落了一层灰尘，需要好好擦一擦。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "美餐",
-            "meaning": "",
+            "meaning": "美味的饭食；也指吃得很享受",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "啄木鸟捉到害虫，美餐了一顿。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "晌午",
-            "meaning": "",
+            "meaning": "中午；正午",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "晌午的太阳火辣辣地照着大地。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "热辣辣",
-            "meaning": "",
+            "meaning": "形容很热；也形容疼痛或感情激动",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "夏天的中午，阳光晒得人脸上热辣辣的。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "淹没",
-            "meaning": "",
+            "meaning": "被水覆盖；也指被声音等盖过",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "洪水淹没了大片农田，村民们都转移到安全的地方。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "挣扎",
-            "meaning": "",
+            "meaning": "用力支撑或摆脱",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "掉进水里的小虫子拼命挣扎，试图爬到岸边。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "成千上万",
-            "meaning": "",
+            "meaning": "形容数量非常多",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "每年冬天，成千上万只候鸟飞到这里过冬。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "冲刷",
-            "meaning": "",
+            "meaning": "水流冲走泥沙等；也指冲洗",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "雨水冲刷着石板路，路面变得干干净净。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "断绝",
-            "meaning": "",
+            "meaning": "原来有联系的失去联系；不再连续",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他下定决心断绝了和坏朋友的来往。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "推测",
-            "meaning": "",
+            "meaning": "根据已经知道的事情来想象不知道的事情",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "根据天空的云彩，老师推测明天可能会下雨。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "详细",
-            "meaning": "",
+            "meaning": "周密完备，不遗漏细节",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "老师详细地讲解了这道题的做法。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "情形",
-            "meaning": "",
+            "meaning": "事物的样子或情况",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他向我描述了当时危急的情形。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "恐龙",
-            "meaning": "",
+            "meaning": "中生代时期的一类爬行动物，种类繁多，现已灭绝",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "博物馆里陈列着巨大的恐龙骨架化石。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "笨重",
-            "meaning": "",
+            "meaning": "庞大沉重，不灵巧",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "那头大象身躯笨重，走起路来慢吞吞的。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "迟钝",
-            "meaning": "",
+            "meaning": "反应慢，不灵敏",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "爷爷年纪大了，动作有些迟钝，但精神很好。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "鸽子",
-            "meaning": "",
+            "meaning": "一种常见的鸟，羽毛多为白色或灰色，象征和平",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "广场上有很多鸽子，咕咕地叫着。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "凌空",
-            "meaning": "",
+            "meaning": "高高地在空中或升到空中",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "燕子凌空飞过，划出一道优美的弧线。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "根据",
-            "meaning": "",
+            "meaning": "把某种事物作为结论的前提或语言行动的基础",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "根据天气预报，明天会下大雨。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "末期",
-            "meaning": "",
+            "meaning": "一个时期的后段，接近结束的时候",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "唐朝末期，社会动荡不安。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "描绘",
-            "meaning": "",
+            "meaning": "描画，用文字或图画表现出来",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这幅画生动地描绘了乡村的春景。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "隧道",
-            "meaning": "",
+            "meaning": "在山中或地下凿成的通道",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "火车穿过长长的隧道，驶向远方。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "地球",
-            "meaning": "",
+            "meaning": "太阳系中围绕太阳运转的一颗行星，是人类居住的星球",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "地球是我们共同的家园，我们要保护它。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "形态",
-            "meaning": "",
+            "meaning": "事物的形状或表现",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "天上的云彩形态各异，有的像羊群，有的像棉花。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "膨大",
-            "meaning": "",
+            "meaning": "体积变大",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "种子吸收水分后慢慢膨大，开始发芽。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "前肢",
-            "meaning": "",
+            "meaning": "动物身体前面的一对肢体",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "袋鼠的前肢短小，后肢发达，善于跳跃。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "具备",
-            "meaning": "",
+            "meaning": "具有；拥有",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "要参加比赛，必须具备良好的身体素质和心理素质。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "开辟",
-            "meaning": "",
+            "meaning": "打开通路；开拓扩展",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "先辈们开辟了一条通往山村的小路。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "脱离",
-            "meaning": "",
+            "meaning": "离开；断绝",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "鱼儿脱离水就无法生存。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "纳米",
-            "meaning": "",
+            "meaning": "长度单位，一纳米等于十亿分之一米",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "科学家利用纳米技术制造出了更轻更结实的材料。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "无能为力",
-            "meaning": "",
+            "meaning": "用不上力量；没有能力或能力达不到",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "面对这么重的箱子，我一个人实在无能为力。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "拥有",
-            "meaning": "",
+            "meaning": "具有；领有",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "中国拥有广阔的土地和丰富的资源。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "冰箱",
-            "meaning": "",
+            "meaning": "保存食物用的电器，能使食物低温冷藏",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "妈妈把吃剩的菜放进冰箱里保鲜。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "功能",
-            "meaning": "",
+            "meaning": "事物或方法所发挥的有利作用；效能",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这部手机的功能很多，使用起来很方便。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "蔬菜",
-            "meaning": "",
+            "meaning": "可以做菜吃的草本植物",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "多吃新鲜蔬菜对身体有好处。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "材料",
-            "meaning": "",
+            "meaning": "可以直接制成成品的东西；也指写作素材",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "做风筝需要竹条、纸和胶水等材料。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "钢铁",
-            "meaning": "",
+            "meaning": "钢和铁的统称，有时专指钢",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "钢铁在工业建设中有着非常重要的作用。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "隐形",
-            "meaning": "",
+            "meaning": "看不见的形态；也指把真相隐藏起来",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "隐形飞机可以躲避雷达的探测。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "健康",
-            "meaning": "",
+            "meaning": "人体生理机能正常，没有缺陷和疾病",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "坚持锻炼能让我们拥有健康的身体。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "细胞",
-            "meaning": "",
+            "meaning": "生物体的基本结构和功能单位",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "人体是由无数个细胞组成的。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "疾病",
-            "meaning": "",
+            "meaning": "病的总称",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "讲卫生可以预防许多疾病。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "预防",
-            "meaning": "",
+            "meaning": "事先防备",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "勤洗手是预防感冒的好方法。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "病灶",
-            "meaning": "",
+            "meaning": "机体上发生病变的部分",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "医生通过检查找到了病人体内的病灶。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "需要",
-            "meaning": "",
+            "meaning": "应该有或必须有；对事物的欲望或要求",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们需要每天补充足够的水分。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "深刻",
-            "meaning": "",
+            "meaning": "内心感受程度很深；深入透彻",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这次社会实践活动给我留下了深刻的印象。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           }
         ],
         "createdAt": "2026-05-07T14:15:30.401Z"
@@ -16414,115 +16661,163 @@
         "words": [
           {
             "word": "繁星",
-            "meaning": "",
+            "meaning": "许多星星",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "夏夜的天空繁星点点，美丽极了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "藤萝",
-            "meaning": "",
+            "meaning": "紫藤的通称，一种攀援植物",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "春天，校园里的藤萝开出了一串串紫色的花。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "波涛",
-            "meaning": "",
+            "meaning": "大波浪",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "大海波涛起伏，一只海鸥在浪尖上飞翔。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "墨绿",
-            "meaning": "",
+            "meaning": "深绿色",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "山坡上长满了墨绿的松树，一片生机勃勃。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "嫩绿",
-            "meaning": "",
+            "meaning": "像刚长出来的树叶那样的浅绿色",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "春天来了，柳树吐出了嫩绿的新芽。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "集中",
-            "meaning": "",
+            "meaning": "把分散的人、事物或力量聚集起来；也指注意力专一",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "上课时要把注意力集中在老师讲的内容上。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "交叉",
-            "meaning": "",
+            "meaning": "几个方向不同的线条或线路互相穿过",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "两只小狗在路边交叉跑过，非常活泼。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "教练",
-            "meaning": "",
+            "meaning": "负责训练运动员或学员的人",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "篮球教练认真地指导我们练习投篮。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "指挥",
-            "meaning": "",
+            "meaning": "发令调度；也指发令调度的人",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "乐队指挥挥动着指挥棒，音乐整齐地响起来。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "整齐",
-            "meaning": "",
+            "meaning": "有秩序、有条理；外形规整",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "同学们排着整齐的队伍走进操场。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "节拍",
-            "meaning": "",
+            "meaning": "音乐中周期性出现的强弱有规律的交替",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们跟着节拍齐声歌唱。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "白桦",
-            "meaning": "",
+            "meaning": "落叶乔木，树皮白色，可制作器具或造纸",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "白桦树笔直地站在山坡上，树皮白得像雪。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "毛茸茸",
-            "meaning": "",
+            "meaning": "形容细毛丛生的样子",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "小鸡身上长着毛茸茸的绒毛，十分可爱。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "潇洒",
-            "meaning": "",
+            "meaning": "神情、举止、风貌等自然大方，不呆板，不拘束",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他挥笔写下一行潇洒的字，赢得大家的赞叹。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "朦胧",
-            "meaning": "",
+            "meaning": "月光不明；也形容事物模糊不清",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "清晨的湖面上笼罩着一层朦胧的雾气。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "寂静",
-            "meaning": "",
+            "meaning": "没有声音；非常安静",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "深夜的校园一片寂静，只有虫鸣声。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "朝霞",
@@ -16546,255 +16841,363 @@
         "words": [
           {
             "word": "呼唤",
-            "meaning": "",
+            "meaning": "呼叫；召唤",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "母亲站在村口呼唤贪玩的孩子回家。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "响动",
-            "meaning": "",
+            "meaning": "动作或说话的声音；响声",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "屋里传来一阵响动，好像有什么东西掉地上了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "尽职",
-            "meaning": "",
+            "meaning": "尽力做好本职工作",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "保安叔叔尽职尽责，守护着小区的安全。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "屏息",
-            "meaning": "",
+            "meaning": "抑制呼吸；聚精会神或紧张得不敢出气",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "同学们屏息凝神，生怕错过魔术师精彩的表演。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "稿纸",
-            "meaning": "",
+            "meaning": "供写稿用的纸，多有方格",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他拿起钢笔在稿纸上认真地写起了作文。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "梅花",
-            "meaning": "",
+            "meaning": "梅树开的花，冬末春初开放，耐寒，象征坚强",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "寒冬里，梅花迎着风雪开放，散发出阵阵清香。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "解闷",
-            "meaning": "",
+            "meaning": "消除心中的烦闷",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "爷爷到公园里下棋解闷，心情好了许多。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "勇猛",
-            "meaning": "",
+            "meaning": "勇敢而气势强",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "战士们勇猛地冲向敌人的阵地。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "满月",
-            "meaning": "",
+            "meaning": "农历每月十五前后圆圆的月亮；也指婴儿出生满一个月",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "中秋节晚上，天上挂着一轮明亮的满月。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "淘气",
-            "meaning": "",
+            "meaning": "贪玩爱闹，不听劝导；也指顽皮",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "小弟弟非常淘气，一会儿爬上沙发，一会儿钻到桌子底下。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "讨厌",
-            "meaning": "",
+            "meaning": "令人烦恼、厌恶；不喜欢",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我最讨厌夏天里的蚊子，总是叮得人睡不着觉。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "理由",
-            "meaning": "",
+            "meaning": "事情的道理或根据",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "你迟到了，应该给大家一个合理的理由。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "心事",
-            "meaning": "",
+            "meaning": "心里盘算的事，多指感到为难的事",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他这几天总是闷闷不乐，好像有什么心事。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "反抗",
-            "meaning": "",
+            "meaning": "用行动反对；抵抗",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "面对欺负，我们要勇敢地反抗。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "忠厚",
-            "meaning": "",
+            "meaning": "忠实厚道",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "张大爷为人忠厚，大家都愿意找他帮忙。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "毒手",
-            "meaning": "",
+            "meaning": "伤害人的狠毒手段",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "幸亏警察及时赶到，否则他就要遭坏人毒手了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "成绩",
-            "meaning": "",
+            "meaning": "工作或学习的收获、成果",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "经过努力，小明这学期的成绩有了很大提高。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "警戒",
-            "meaning": "",
+            "meaning": "军队为防备敌人的侦察和突然袭击而采取的保障措施；也指告诫",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "哨兵时刻保持警戒，守卫着营地安全。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "预备",
-            "meaning": "",
+            "meaning": "预先准备；准备",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "上课铃响了，同学们预备好课本和文具等老师来。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "汤圆",
-            "meaning": "",
+            "meaning": "糯米粉做成的球形食品，有馅，多用来煮着吃",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "元宵节晚上，我们一家人围在一起吃汤圆。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "即将",
-            "meaning": "",
+            "meaning": "将要；就要",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "暑假即将结束，我们马上要开学了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "姿态",
-            "meaning": "",
+            "meaning": "姿势；样貌",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "荷花以亭亭玉立的姿态立在池塘中。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "高傲",
-            "meaning": "",
+            "meaning": "自以为了不起，看不起别人；也指自豪、骄傲",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "那只白鹅仰着头，摆出一副高傲的姿态。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "音调",
-            "meaning": "",
+            "meaning": "声音的高低、强弱和节奏",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他的音调柔和而清晰，每个字都听得清清楚楚。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "局促",
-            "meaning": "",
+            "meaning": "狭窄；不宽敞；也形容拘谨、不自然",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "第一次上台演讲，他显得有些局促不安。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.059Z"
           },
           {
             "word": "京剧",
-            "meaning": "",
+            "meaning": "中国主要戏曲剧种之一，流行全国，有“国粹”之称",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "奶奶是个京剧迷，每天都要听一会儿京剧。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "一丝不苟",
-            "meaning": "",
+            "meaning": "形容做事认真细致，一点儿也不马虎",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他学习一丝不苟，作业总是写得工工整整。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "譬如",
-            "meaning": "",
+            "meaning": "比如；例如",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "许多动物会冬眠，譬如蛇和青蛙。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "侍候",
-            "meaning": "",
+            "meaning": "服侍；照料",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "妈妈生病了，我端水送药，细心地侍候她。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "饭馆",
-            "meaning": "",
+            "meaning": "供人吃饭的店铺",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "中午我们在一家小饭馆里吃了面条。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "附近",
-            "meaning": "",
+            "meaning": "靠近某地的地方",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我家附近有一个美丽的公园。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "脾气",
-            "meaning": "",
+            "meaning": "人的性情；也指容易发怒的性情",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他脾气很好，从不跟别人吵架。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "敏捷",
-            "meaning": "",
+            "meaning": "动作迅速而灵敏",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "小猫动作敏捷，一下子抓住了那只老鼠。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "空空如也",
-            "meaning": "",
+            "meaning": "形容空空的什么都没有",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "放学后，教室里空空如也，一个人也没有。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "昂首",
-            "meaning": "",
+            "meaning": "抬起头",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他昂首挺胸，精神抖擞地走在队伍最前面。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "供养",
-            "meaning": "",
+            "meaning": "提供生活所需的钱物；奉养",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "父母辛苦工作，供养我们上学。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-05-07T14:17:15.437Z"
@@ -16808,171 +17211,243 @@
         "words": [
           {
             "word": "清静",
-            "meaning": "",
+            "meaning": "安静；不嘈杂",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们找了一个清静的地方看书。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "扩大",
-            "meaning": "",
+            "meaning": "使范围、规模等增大",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "学校扩大了操场，同学们有了更大的活动空间。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "范围",
-            "meaning": "",
+            "meaning": "周围界限；领域",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这次绘画比赛面向全校学生，范围很广。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "努力",
-            "meaning": "",
+            "meaning": "把力量尽量使出来",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "只要努力，就一定能取得进步。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "刹那",
-            "meaning": "",
+            "meaning": "极短的时间；瞬间",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "刹那间，一道闪电划破了夜空。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "夺目",
-            "meaning": "",
+            "meaning": "光彩耀眼",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "国庆节的夜晚，礼花绽放，光彩夺目。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "分辨",
-            "meaning": "",
+            "meaning": "辨别；区分",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "天色太暗，我分辨不出远处的人是谁。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "灿烂",
-            "meaning": "",
+            "meaning": "光彩鲜明耀眼",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "早晨的阳光灿烂地照进教室，温暖而明亮。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "不仅",
-            "meaning": "",
+            "meaning": "连词，表示递进关系，不但",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他不仅学习好，而且乐于帮助同学。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "杜鹃",
-            "meaning": "",
+            "meaning": "一种鸟，也叫布谷鸟；也指一种花",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "春天到了，山坡上的杜鹃花开得红艳艳的。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "气势",
-            "meaning": "",
+            "meaning": "人或事物表现出来的力量、威势",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "万里长城气势雄伟，是世界奇迹之一。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "聚集",
-            "meaning": "",
+            "meaning": "集合；凑在一起",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "下课了，同学们聚集在操场上玩游戏。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "拥挤",
-            "meaning": "",
+            "meaning": "人多或车多，挤在一起",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "节日的街道上人来人往，十分拥挤。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "心情",
-            "meaning": "",
+            "meaning": "心里的感情状态",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "听到获奖的消息，她的心情非常激动。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "脚跟",
-            "meaning": "",
+            "meaning": "脚的后部",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "走了很远的路，我的脚跟都磨破了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "移动",
-            "meaning": "",
+            "meaning": "改变原来的位置",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "乌云慢慢移动，遮住了太阳。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "昏暗",
-            "meaning": "",
+            "meaning": "光线不足，暗淡",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "房间里光线昏暗，打开灯后才亮堂起来。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "挤压",
-            "meaning": "",
+            "meaning": "从两边用力压或挤",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "许多石头挤压在一起，形成了一座小山。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "额角",
-            "meaning": "",
+            "meaning": "额头两边、太阳穴附近的部分",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他跑得满头大汗，汗珠顺着额角流下来。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "登陆",
-            "meaning": "",
+            "meaning": "登上陆地；也指台风等到达陆地",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "台风在沿海地区登陆，带来了狂风暴雨。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "宽广",
-            "meaning": "",
+            "meaning": "面积或范围大；宽阔",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "宽广的马路上，车辆来来往往。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "石钟乳",
-            "meaning": "",
+            "meaning": "石灰岩洞中悬在洞顶上的像冰锥的物体",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "溶洞里有许多形状奇特的石钟乳。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "石笋",
-            "meaning": "",
+            "meaning": "石灰岩洞中直立在洞底像竹笋的物体",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "洞顶的石钟乳和地上的石笋相对，十分壮观。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "观赏",
-            "meaning": "",
+            "meaning": "观看欣赏",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "周末我们去植物园观赏各种美丽的花卉。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-05-07T14:17:50.589Z"
@@ -16986,94 +17461,133 @@
         "words": [
           {
             "word": "芦花",
-            "meaning": "",
+            "meaning": "芦苇开的花，白色，毛茸茸的",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "秋天，河边的芦花随风飘荡，像雪花一样。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "发愣",
-            "meaning": "",
+            "meaning": "因发呆而显得愣住；发呆",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他听到这个消息，发愣了半天没说出话来。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "铅笔",
-            "meaning": "",
+            "meaning": "用石墨或加颜料的黏土做笔芯的笔",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我用铅笔在纸上画了一幅画。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "摇晃",
-            "meaning": "",
+            "meaning": "摇摆；晃动",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "风一吹，小树苗轻轻摇晃起来。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "胳膊",
-            "meaning": "",
+            "meaning": "肩以下、手腕以上的部分，即手臂",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他举起胳膊，向大家挥手告别。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "劫难",
-            "meaning": "",
+            "meaning": "灾难；遭到的祸害",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "经历了一场劫难后，他更加懂得珍惜眼前的生活。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "鬼脸",
-            "meaning": "",
+            "meaning": "滑稽的或丑陋的脸部表情",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "弟弟对着镜子做了一个搞笑的鬼脸。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "戒指",
-            "meaning": "",
+            "meaning": "套在手指上做纪念或装饰用的小环",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "妈妈把一枚银戒指戴在无名指上。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "绸子",
-            "meaning": "",
+            "meaning": "用蚕丝织成的薄而软的纺织品",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这件衣服是用柔软的绸子做的，穿起来很舒服。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "敌人",
-            "meaning": "",
+            "meaning": "敌对的人；敌对的方面",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "战士们英勇作战，最终把敌人赶出了阵地。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "尸首",
-            "meaning": "",
+            "meaning": "人的尸体",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "地震后，救援人员正在寻找遇难者的尸首。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "防备",
-            "meaning": "",
+            "meaning": "做好准备以应付攻击或避免受害",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "出门在外要多加防备，保管好自己的财物。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "慌忙",
-            "meaning": "",
+            "meaning": "急忙；慌张",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "听到铃声，他慌忙跑进教室。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-05-07T14:19:11.017Z"
@@ -17087,150 +17601,213 @@
         "words": [
           {
             "word": "战场",
-            "meaning": "",
+            "meaning": "两军交战的地方；也比喻斗争激烈的场所",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "战士们勇敢地冲上战场，保家卫国。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "持续",
-            "meaning": "",
+            "meaning": "延续不断",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这场大雨持续了整整三天。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "命令",
-            "meaning": "",
+            "meaning": "上级对下级发出的指示",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "将军下达了进攻的命令。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "占领",
-            "meaning": "",
+            "meaning": "用武装力量取得阵地或领土",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我军占领了敌人的一个重要据点。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "射击",
-            "meaning": "",
+            "meaning": "用枪、炮等发射",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "靶场上传来阵阵射击的声音。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "突击",
-            "meaning": "",
+            "meaning": "集中兵力向敌人猛烈进攻；也指突然行动",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "战士们发起突击，冲破了敌人的防线。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "枪弹",
-            "meaning": "",
+            "meaning": "枪支和弹药",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "敌人丢弃了大量的枪弹，狼狈逃跑。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "愤怒",
-            "meaning": "",
+            "meaning": "因极度不满而发怒",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "看到有人破坏公物，大家都很愤怒。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "注视",
-            "meaning": "",
+            "meaning": "注意地看",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他深情地注视着远方，好像在思念亲人。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "光荣",
-            "meaning": "",
+            "meaning": "由于做了有利于人民和国家的事而被公认为值得尊敬的",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "参军入伍是一件很光荣的事。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "艰巨",
-            "meaning": "",
+            "meaning": "困难而繁重",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "修建这条铁路是一项艰巨的任务。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "消息",
-            "meaning": "",
+            "meaning": "关于人或事物情况的报道；音信",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我听到了一个令人振奋的好消息。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "炮弹",
-            "meaning": "",
+            "meaning": "火炮发射的弹药",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "炮弹在远处爆炸，发出巨大的声响。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "爆炸",
-            "meaning": "",
+            "meaning": "物体体积急剧膨大，使周围气压发生强烈变化并产生巨大声响",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "气球吹得太大，突然爆炸了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "烈火",
-            "meaning": "",
+            "meaning": "猛烈的火",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "消防员冲进烈火中，救出了被困的孩子。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "子弹",
-            "meaning": "",
+            "meaning": "枪弹的俗称",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "一颗子弹擦着他的耳边飞过，真危险。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "不料",
-            "meaning": "",
+            "meaning": "没想到；出乎意料",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我本来想给他一个惊喜，不料他早就知道了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "规定",
-            "meaning": "",
+            "meaning": "预先制定要求大家共同遵守的规则",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "学校规定上课不能迟到。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "惊天动地",
-            "meaning": "",
+            "meaning": "形容声音特别响亮；也形容事业伟大",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这一声巨响惊天动地，把大家都吓了一跳。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "消灭",
-            "meaning": "",
+            "meaning": "使消灭；除掉",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们要勤打扫，消灭蚊蝇。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "行驶",
-            "meaning": "",
+            "meaning": "车船等行进",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "轮船在宽阔的江面上行驶。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "凌晨",
@@ -17243,10 +17820,13 @@
           },
           {
             "word": "窟窿",
-            "meaning": "",
+            "meaning": "洞；孔",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他的袜子上破了一个小窟窿。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "混乱",
@@ -17259,17 +17839,23 @@
           },
           {
             "word": "维持",
-            "meaning": "",
+            "meaning": "使继续存在下去；保持",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "警察叔叔在路口维持交通秩序。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "秩序",
-            "meaning": "",
+            "meaning": "有条理、不混乱的情况",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "同学们排好队，秩序井然地进入礼堂。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "岗位",
@@ -17282,24 +17868,33 @@
           },
           {
             "word": "主宰",
-            "meaning": "",
+            "meaning": "支配；统治；掌握",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们不能做情绪的奴隶，而要做情绪的主宰。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "调遣",
-            "meaning": "",
+            "meaning": "调派；差遣",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "将军根据战况调遣部队，增援前线。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "践行",
-            "meaning": "",
+            "meaning": "实行；实践",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们要用实际行动践行自己的诺言。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-05-07T14:19:41.401Z"
@@ -17313,143 +17908,203 @@
         "words": [
           {
             "word": "介绍",
-            "meaning": "",
+            "meaning": "使双方相识或发生联系；也指说明情况",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "老师向我们介绍了新来的同学。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "声明",
-            "meaning": "",
+            "meaning": "公开表态或说明",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他发表声明，澄清了误会。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "妖怪",
-            "meaning": "",
+            "meaning": "神话、传说中形状怪异、有妖术的怪物",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "孙悟空一眼就认出了变成老奶奶的妖怪。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "规矩",
-            "meaning": "",
+            "meaning": "一定的标准、法则或习惯",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们要守规矩，过马路要看红绿灯。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "劈面",
-            "meaning": "",
+            "meaning": "迎面；正对着脸",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "一阵寒风劈面吹来，我不禁打了个寒颤。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "幸福",
-            "meaning": "",
+            "meaning": "使人心情舒畅的境遇和生活",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "一家人团团圆圆，就是最大的幸福。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "向日葵",
-            "meaning": "",
+            "meaning": "一年生草本植物，茎高，花大，花常朝向太阳",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "田野里，金黄的向日葵向着太阳盛开。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "柔嫩",
-            "meaning": "",
+            "meaning": "软而嫩",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "春天的柳枝柔嫩地垂下来，随风摆动。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "丰硕",
-            "meaning": "",
+            "meaning": "果实又多又大；也指成绩大",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "经过一年的辛勤劳动，果园里结出了丰硕的果实。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "允许",
-            "meaning": "",
+            "meaning": "许可；同意",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "妈妈允许我周末去同学家玩。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "禁止",
-            "meaning": "",
+            "meaning": "不许可",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "公共场所禁止吸烟。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "踪迹",
-            "meaning": "",
+            "meaning": "行动所留的痕迹",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们在雪地上发现了小兔子的踪迹。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "呼啸",
-            "meaning": "",
+            "meaning": "发出高而长的声音",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "北风呼啸着吹过山谷，天气冷极了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "始终",
-            "meaning": "",
+            "meaning": "从开始到结束；一直",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他始终保持着认真学习的态度。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "吼叫",
-            "meaning": "",
+            "meaning": "大声喊叫；猛兽咆哮",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "狮子在草原上大声吼叫，显得威风凛凛。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "自私",
-            "meaning": "",
+            "meaning": "只为自己打算，只顾自己利益",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们不能做自私的人，要学会关心他人。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "举动",
-            "meaning": "",
+            "meaning": "动作；行动",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他帮助摔倒老人的举动，受到了大家的表扬。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "脸颊",
-            "meaning": "",
+            "meaning": "脸的两侧",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "她害羞得脸颊都红了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "凶狠",
-            "meaning": "",
+            "meaning": "凶恶狠毒",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "那只恶狗露出凶狠的目光，吓得小孩直哭。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "拆除",
-            "meaning": "",
+            "meaning": "拆掉；去除",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "工人们正在拆除路边危险的旧广告牌。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-05-07T14:20:11.243Z"
@@ -18883,94 +19538,133 @@
           },
           {
             "word": "太平盛世",
-            "meaning": "",
+            "meaning": "社会安定、繁荣昌盛的时代",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们都希望生活在太平盛世，安居乐业。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "国泰民安",
-            "meaning": "",
+            "meaning": "国家太平，人民生活安定",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "祝愿祖国繁荣昌盛，国泰民安。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "丰衣足食",
-            "meaning": "",
+            "meaning": "穿的吃的都很丰富充足，形容生活富裕",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "经过努力，村民们都过上了丰衣足食的生活。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "安居乐业",
-            "meaning": "",
+            "meaning": "安定地生活，愉快地工作",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "和平年代，人们可以安居乐业。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "政通人和",
-            "meaning": "",
+            "meaning": "政事顺遂，人民和乐",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "如今国家政通人和，各项事业蒸蒸日上。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "人寿年丰",
-            "meaning": "",
+            "meaning": "人健康长寿，年成好，形容太平兴旺的景象",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "新春佳节，家家户户贴春联，祈求人寿年丰。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "夜不闭户",
-            "meaning": "",
+            "meaning": "夜里睡觉不用关门，形容社会治安好",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这个小镇治安很好，几乎可以夜不闭户。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "多事之秋",
-            "meaning": "",
+            "meaning": "事故、事变很多的时期",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "过去那个多事之秋，百姓生活很不安定。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "兵荒马乱",
-            "meaning": "",
+            "meaning": "形容战争期间社会动荡不安的景象",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "兵荒马乱的年代，人们四处逃难。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "流离失所",
-            "meaning": "",
+            "meaning": "无处安身，到处流浪",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "战争使许多人流离失所，失去了家园。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "家破人亡",
-            "meaning": "",
+            "meaning": "家庭被毁，亲人死亡",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "日本侵略者的暴行让许多人家破人亡。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "民不聊生",
-            "meaning": "",
+            "meaning": "老百姓无法生活下去",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "在旧社会，苛捐杂税让民不聊生。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "内忧外患",
-            "meaning": "",
+            "meaning": "国内有忧患，国外有侵略",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "清朝末年，内忧外患，国家十分危机。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-09-06T01:22:54.577Z"
@@ -20651,150 +21345,213 @@
         "words": [
           {
             "word": "祭拜",
-            "meaning": "",
+            "meaning": "祭祀；叩拜",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "清明节，人们到墓前祭拜祖先。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "乃至",
-            "meaning": "",
+            "meaning": "甚至",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这次比赛吸引了全校乃至全市的同学参加。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "老翁",
-            "meaning": "",
+            "meaning": "年老的男子",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "河边有一位老翁正在悠闲地钓鱼。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "杭州",
-            "meaning": "",
+            "meaning": "浙江省省会，著名的风景旅游城市",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "俗话说：“上有天堂，下有苏杭。”"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "珍贵",
-            "meaning": "",
+            "meaning": "价值高；宝贵",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "大熊猫是非常珍贵的动物，我们要保护它。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "悲哀",
-            "meaning": "",
+            "meaning": "伤心；难过",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "听到奶奶去世的消息，他感到万分悲哀。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "欧洲",
-            "meaning": "",
+            "meaning": "世界七大洲之一",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "欧洲有许多古老的城市和美丽的风景。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "潜艇",
-            "meaning": "",
+            "meaning": "能在水下航行的舰艇",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "潜艇潜入海底，执行秘密任务。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "腾飞",
-            "meaning": "",
+            "meaning": "飞腾；也比喻国家或事业飞速发展",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "科技让中国经济腾飞起来。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "鸟兽",
-            "meaning": "",
+            "meaning": "鸟和兽的统称",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "森林里鸟兽成群，生机勃勃。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "怀胎",
-            "meaning": "",
+            "meaning": "怀孕",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "母亲怀胎十月，非常辛苦。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "皇帝",
-            "meaning": "",
+            "meaning": "最高封建统治者的称号",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "古代皇帝住在豪华的宫殿里。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "中途",
-            "meaning": "",
+            "meaning": "半路；事情进行到一半的时候",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他走到中途下起了大雨，只好先躲一躲。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "估算",
-            "meaning": "",
+            "meaning": "估计；推算",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他估算了一下，这次修路大概需要一个月。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "损害",
-            "meaning": "",
+            "meaning": "使事业、利益、健康、名誉等蒙受损失",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "熬夜会损害身体健康，我们要早睡早起。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "组织",
-            "meaning": "",
+            "meaning": "安排分散的人或事物使具有一定系统性和整体性",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "老师组织我们去参观博物馆。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "宫殿",
-            "meaning": "",
+            "meaning": "帝王居住的高大华丽的房屋",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "故宫里有许多宏伟的宫殿。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "长征",
-            "meaning": "",
+            "meaning": "中国工农红军二万五千里长征；也指长途旅行",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "红军长征的故事激励着一代又一代人。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "唐朝",
-            "meaning": "",
+            "meaning": "中国历史上的一个朝代（618—907）",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "唐朝是中国历史上非常繁荣的一个朝代。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "入侵",
-            "meaning": "",
+            "meaning": "敌军进入别国领土",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "战士们奋勇抵抗，打退了敌人的入侵。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "罪名",
-            "meaning": "",
+            "meaning": "根据犯罪或错误行为所定的名称",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他被安上了一个莫须有的罪名。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-10-25T13:02:12.261Z"
@@ -20808,52 +21565,73 @@
         "words": [
           {
             "word": "熏黑",
-            "meaning": "",
+            "meaning": "被烟或火熏得变黑",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "灶台被烟熏黑了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "新疆",
-            "meaning": "",
+            "meaning": "中国西北部的一个自治区，面积广大，物产丰富",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "新疆的葡萄和哈密瓜特别甜。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "玲珑",
-            "meaning": "",
+            "meaning": "精巧细致；也形容灵活敏捷",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这个小玉雕玲珑剔透，非常好看。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "灰烬",
-            "meaning": "",
+            "meaning": "物体燃烧后剩下的灰",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "大火过后，仓库只剩下一堆灰烬。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "租房",
-            "meaning": "",
+            "meaning": "租用房屋",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "刚毕业的哥哥在城市里租房住。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "纠正",
-            "meaning": "",
+            "meaning": "改正；纠正错误",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "老师耐心地纠正我写字姿势的错误。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "烫伤",
-            "meaning": "",
+            "meaning": "由高温物体、热液等引起的皮肤损伤",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他不小心被开水烫伤了手，赶紧用凉水冲洗。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-10-25T13:09:02.386Z"
@@ -20867,66 +21645,93 @@
         "words": [
           {
             "word": "实际",
-            "meaning": "",
+            "meaning": "真实情况；客观存在的",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们要把书本知识和实际生活结合起来。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "抵达",
-            "meaning": "",
+            "meaning": "到达",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "经过十个小时的飞行，飞机终于抵达北京。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "棉衣",
-            "meaning": "",
+            "meaning": "里面絮棉花的衣服",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "冬天来了，妈妈给我穿上厚厚的棉衣。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "细菌",
-            "meaning": "",
+            "meaning": "微生物的一大类，体积微小，肉眼看不见",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "勤洗手能减少细菌的传播。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "一滴",
-            "meaning": "",
+            "meaning": "液体的一小点",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "一滴水也能折射出太阳的光辉。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "金字塔",
-            "meaning": "",
+            "meaning": "埃及古代帝王的陵墓，外形像汉字“金”",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "埃及金字塔是世界古代奇迹之一。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "埃及",
-            "meaning": "",
+            "meaning": "非洲东北部的一个国家，有悠久的历史和金字塔",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "埃及是四大文明古国之一。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "一堆",
-            "meaning": "",
+            "meaning": "数量较多但聚集在一起的东西",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "墙角堆着一堆落叶。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "基础",
-            "meaning": "",
+            "meaning": "建筑物的根脚；也指事物发展的根本或起点",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "小学阶段是打基础的重要时期。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-11-15T08:19:35.151Z"
@@ -20940,192 +21745,273 @@
         "words": [
           {
             "word": "失魂落魄",
-            "meaning": "",
+            "meaning": "形容心神不宁、非常惊慌的样子",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "听到这个坏消息，他失魂落魄地走回家。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "缝纫机",
-            "meaning": "",
+            "meaning": "缝制衣服的机器",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "奶奶用缝纫机给我缝了一件新衬衫。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "疲惫",
-            "meaning": "",
+            "meaning": "非常疲乏",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "走了一整天山路，他疲惫地靠在沙发上睡着了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "衣兜",
-            "meaning": "",
+            "meaning": "衣服上的口袋",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他从衣兜里掏出几颗糖果分给弟弟。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "茧子",
-            "meaning": "",
+            "meaning": "手脚因摩擦而生的硬皮；也指蚕茧",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "长期劳动让爷爷的手上长满了茧子。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "冤枉",
-            "meaning": "",
+            "meaning": "受到不公平的待遇；被加上不应有的罪名",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "小明没偷东西却被误会，大家都觉得他太冤枉了。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "客栈",
-            "meaning": "",
+            "meaning": "古代或旧时的旅店",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "古装剧里，侠客们常常住在路边的客栈。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "高跷",
-            "meaning": "",
+            "meaning": "民间舞蹈的一种，表演者踩着木棍边走边舞",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "踩高跷是春节庙会上很受欢迎的表演。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "偏僻",
-            "meaning": "",
+            "meaning": "离城市或中心区远，交通不便",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这个小山村很偏僻，但风景很美。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "起迪",
-            "meaning": "",
+            "meaning": "（应为“启迪”）启发；启示",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这本好书给了我很大的启迪。（注：图中“起迪”应为“启迪”）"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "撩起",
-            "meaning": "",
+            "meaning": "掀起；揭起",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "她撩起窗帘，看了看窗外的雨。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "缴费",
-            "meaning": "",
+            "meaning": "缴纳费用",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "开学前，爸爸去银行给学校缴费。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "锡纸",
-            "meaning": "",
+            "meaning": "涂上锡的薄纸，常用来包装食品或烧烤",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "妈妈用锡纸把烤红薯包好，放进烤箱。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "嘲笑",
-            "meaning": "",
+            "meaning": "用言辞笑话对方",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "不要嘲笑别人的缺点，要学会尊重他人。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "粗鲁",
-            "meaning": "",
+            "meaning": "粗暴鲁莽；不文明",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "在公共场合大声喧哗是很粗鲁的行为。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "帐篷",
-            "meaning": "",
+            "meaning": "用帆布或塑料布等制成的遮风挡雨的棚子",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我们在草地上搭起帐篷，准备露营。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "涟漪",
-            "meaning": "",
+            "meaning": "水面被风吹起的小波纹",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "微风吹过湖面，荡起一圈圈涟漪。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "原谅",
-            "meaning": "",
+            "meaning": "宽恕；谅解",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "我诚恳地向你道歉，希望你能原谅我。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "铠甲",
-            "meaning": "",
+            "meaning": "古代军人打仗时穿的护身服装，多用金属片缀成",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "将军身披铠甲，威风凛凛。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "软肋",
-            "meaning": "",
+            "meaning": "肋软骨；也比喻薄弱环节或要害",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "每个人都有自己的软肋，需要勇敢面对。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "奔赴",
-            "meaning": "",
+            "meaning": "奔向（多指急事或危险的地方）",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "医护人员迅速奔赴灾区，救助伤员。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "星辰",
-            "meaning": "",
+            "meaning": "星星的总称",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "夜空中的星辰闪烁着微弱的光芒。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "凯旋",
-            "meaning": "",
+            "meaning": "战胜而归",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "运动健儿凯旋，受到了家乡人民的热烈欢迎。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "姥姥",
-            "meaning": "",
+            "meaning": "外祖母，即外婆",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "暑假我最喜欢去姥姥家玩。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "泥淖",
-            "meaning": "",
+            "meaning": "烂泥坑；也比喻难以自拔的困境",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "车子陷进了泥淖，怎么也开不出来。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "尚未",
-            "meaning": "",
+            "meaning": "还没有",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这项工程尚未完工，大家还需耐心等待。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "遗憾",
-            "meaning": "",
+            "meaning": "遗恨；不称心，大可惋惜",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "没能参加这次活动，我感到很遗憾。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-11-29T13:07:23.425Z"
@@ -21139,73 +22025,103 @@
         "words": [
           {
             "word": "掏出",
-            "meaning": "",
+            "meaning": "拿出；摸出",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "他从书包里掏出一本崭新的笔记本。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "皱皱",
-            "meaning": "",
+            "meaning": "起皱的样子",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "这件衣服皱皱的，需要熨一下。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "蚕丝",
-            "meaning": "",
+            "meaning": "家蚕吐的丝，可织成丝绸",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "中国的蚕丝织品非常有名。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "挣钱",
-            "meaning": "",
+            "meaning": "通过劳动获取报酬",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "爸爸每天辛苦工作挣钱养家。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "缺乏",
-            "meaning": "",
+            "meaning": "没有或不够",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "缺乏睡眠会影响第二天的学习。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "包扎",
-            "meaning": "",
+            "meaning": "用布或绷带等包裹伤口",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "护士细心地为病人包扎伤口。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "出嫁",
-            "meaning": "",
+            "meaning": "女子结婚",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "姑姑去年出嫁了，家里热闹了好几天。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "陪伴",
-            "meaning": "",
+            "meaning": "随同做伴",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "有妈妈的陪伴，我一点也不害怕。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "猪肉",
-            "meaning": "",
+            "meaning": "猪的肉，是常见的肉食",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "妈妈用新鲜猪肉包了饺子。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           },
           {
             "word": "鲁菜",
-            "meaning": "",
+            "meaning": "山东风味的菜肴，中国八大菜系之一",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "鲁菜讲究清汤和奶汤，口味鲜咸。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-11-29T13:16:21.736Z"
@@ -22188,10 +23104,13 @@
           },
           {
             "word": "新鲜",
-            "meaning": "",
+            "meaning": "食物没有变质；也指事物刚出现，不陈旧",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [
+              "早市上的蔬菜又新鲜又便宜。"
+            ],
+            "updatedAt": "2026-12-26T13:10:33.060Z"
           }
         ],
         "createdAt": "2026-12-26T08:41:21.308Z"
@@ -22230,73 +23149,73 @@
       "呆若木鸡": "2026-12-26T10:01:13.186Z",
       "虾兵蟹将": "2026-12-26T10:01:13.186Z",
       "黔驴技穷": "2026-12-26T10:01:13.186Z",
-      "地道": "2026-09-25T06:26:13.873Z",
-      "平原": "2026-09-25T06:26:13.873Z",
-      "扫荡": "2026-09-25T06:26:13.873Z",
-      "封锁": "2026-09-25T06:26:13.873Z",
-      "武装": "2026-12-13T13:06:59.274Z",
-      "粉碎": "2026-09-25T06:26:13.873Z",
-      "简直": "2026-09-25T06:26:13.873Z",
-      "广阔": "2026-09-25T06:26:13.873Z",
-      "不计其数": "2026-09-25T06:26:13.873Z",
-      "游击": "2026-09-25T06:26:13.873Z",
-      "战争": "2026-09-25T06:26:13.873Z",
-      "妨碍": "2026-12-13T13:06:59.274Z",
-      "距离": "2026-09-25T06:26:13.873Z",
-      "武器": "2026-09-25T06:26:13.873Z",
-      "拐弯": "2026-12-13T13:06:59.274Z",
-      "想方设法": "2026-09-25T06:26:13.873Z",
-      "转移": "2026-09-25T06:26:13.873Z",
-      "无穷无尽": "2026-09-25T06:26:13.873Z",
-      "无价之宝": "2026-09-25T06:26:13.873Z",
-      "召集": "2026-12-13T13:06:59.274Z",
-      "大臣": "2026-09-25T06:26:13.873Z",
-      "商议": "2026-09-25T06:26:13.873Z",
-      "理亏": "2026-09-25T06:26:13.873Z",
-      "交付": "2026-09-25T06:26:13.873Z",
-      "允诺": "2026-09-25T06:26:13.873Z",
-      "隆重": "2026-09-25T06:26:13.873Z",
-      "典礼": "2026-09-25T06:26:13.873Z",
-      "约定": "2026-09-25T06:26:13.873Z",
-      "思量": "2026-09-25T06:26:13.873Z",
-      "承诺": "2026-09-25T06:26:13.873Z",
-      "国君": "2026-09-25T06:26:13.873Z",
-      "推辞": "2026-09-25T06:26:13.873Z",
-      "记录": "2026-09-25T06:26:13.873Z",
-      "拒绝": "2026-09-25T06:26:13.873Z",
-      "同心协力": "2026-09-25T06:26:13.873Z",
-      "速度": "2026-09-25T06:26:13.873Z",
-      "赛跑": "2026-09-25T06:26:13.873Z",
-      "冠军": "2026-09-25T06:26:13.873Z",
-      "陆地": "2026-09-25T06:26:13.873Z",
-      "俯冲": "2026-09-25T06:26:13.873Z",
-      "超过": "2026-09-25T06:26:13.873Z",
-      "高度": "2026-09-25T06:26:13.873Z",
-      "火箭": "2026-09-25T06:26:13.873Z",
-      "摆脱": "2026-09-25T06:26:13.873Z",
-      "赤道": "2026-09-25T06:26:13.873Z",
-      "照例": "2026-09-25T06:26:13.873Z",
-      "航线": "2026-09-25T06:26:13.873Z",
-      "弥漫": "2026-09-25T06:26:13.873Z",
-      "小心翼翼": "2026-09-25T06:26:13.873Z",
-      "海峡": "2026-09-25T06:26:13.873Z",
-      "容量": "2026-09-25T06:26:13.873Z",
-      "凌晨": "2026-09-25T06:26:13.873Z",
-      "隐约": "2026-09-25T06:26:13.873Z",
-      "震荡": "2026-09-25T06:26:13.873Z",
-      "惊恐万状": "2026-09-25T06:26:13.873Z",
-      "混乱": "2026-09-25T06:26:13.873Z",
-      "势不可当": "2026-09-25T06:26:13.873Z",
-      "威严": "2026-09-25T06:26:13.873Z",
-      "违抗": "2026-09-25T06:26:13.873Z",
-      "悲壮": "2026-09-25T06:26:13.873Z",
-      "岗位": "2026-09-25T06:26:13.873Z",
-      "惊慌失措": "2026-09-25T06:26:13.873Z",
-      "犹如": "2026-09-25T06:26:13.873Z",
-      "纹丝不动": "2026-09-25T06:26:13.873Z",
-      "相提并论": "2026-09-25T06:26:13.873Z",
-      "忠于职守": "2026-09-25T06:26:13.874Z",
-      "壮举": "2026-09-25T06:26:13.874Z",
+      "地道": "2026-12-26T13:08:08.475Z",
+      "平原": "2026-12-26T13:08:08.475Z",
+      "扫荡": "2026-12-26T13:08:08.475Z",
+      "封锁": "2026-12-26T13:08:08.475Z",
+      "武装": "2026-12-26T13:08:08.475Z",
+      "粉碎": "2026-12-26T13:08:08.475Z",
+      "简直": "2026-12-26T13:08:08.475Z",
+      "广阔": "2026-12-26T13:08:08.475Z",
+      "不计其数": "2026-12-26T13:08:08.475Z",
+      "游击": "2026-12-26T13:08:08.476Z",
+      "战争": "2026-12-26T13:08:08.476Z",
+      "妨碍": "2026-12-26T13:08:08.475Z",
+      "距离": "2026-12-26T13:08:08.475Z",
+      "武器": "2026-12-26T13:08:08.475Z",
+      "拐弯": "2026-12-26T13:08:08.475Z",
+      "想方设法": "2026-12-26T13:08:08.475Z",
+      "转移": "2026-12-26T13:08:08.476Z",
+      "无穷无尽": "2026-12-26T13:08:08.475Z",
+      "无价之宝": "2026-12-26T13:08:08.475Z",
+      "召集": "2026-12-26T13:08:08.476Z",
+      "大臣": "2026-12-26T13:08:08.475Z",
+      "商议": "2026-12-26T13:08:08.475Z",
+      "理亏": "2026-12-26T13:08:08.475Z",
+      "交付": "2026-12-26T13:08:08.475Z",
+      "允诺": "2026-12-26T13:08:08.476Z",
+      "隆重": "2026-12-26T13:08:08.475Z",
+      "典礼": "2026-12-26T13:08:08.475Z",
+      "约定": "2026-12-26T13:08:08.476Z",
+      "思量": "2026-12-26T13:08:08.475Z",
+      "承诺": "2026-12-26T13:08:08.475Z",
+      "国君": "2026-12-26T13:08:08.475Z",
+      "推辞": "2026-12-26T13:08:08.475Z",
+      "记录": "2026-12-26T13:08:08.475Z",
+      "拒绝": "2026-12-26T13:08:08.475Z",
+      "同心协力": "2026-12-26T13:08:08.475Z",
+      "速度": "2026-12-26T13:08:08.475Z",
+      "赛跑": "2026-12-26T13:08:08.475Z",
+      "冠军": "2026-12-26T13:08:08.475Z",
+      "陆地": "2026-12-26T13:08:08.475Z",
+      "俯冲": "2026-12-26T13:08:08.475Z",
+      "超过": "2026-12-26T13:08:08.475Z",
+      "高度": "2026-12-26T13:08:08.475Z",
+      "火箭": "2026-12-26T13:08:08.475Z",
+      "摆脱": "2026-12-26T13:08:08.475Z",
+      "赤道": "2026-12-26T13:08:08.475Z",
+      "照例": "2026-12-26T13:08:08.476Z",
+      "航线": "2026-12-26T13:08:08.475Z",
+      "弥漫": "2026-12-26T13:08:08.475Z",
+      "小心翼翼": "2026-12-26T13:08:08.475Z",
+      "海峡": "2026-12-26T13:08:08.475Z",
+      "容量": "2026-12-26T13:08:08.475Z",
+      "凌晨": "2026-12-26T13:08:08.475Z",
+      "隐约": "2026-12-26T13:08:08.475Z",
+      "震荡": "2026-12-26T13:08:08.476Z",
+      "惊恐万状": "2026-12-26T13:08:08.475Z",
+      "混乱": "2026-12-26T13:08:08.475Z",
+      "势不可当": "2026-12-26T13:08:08.475Z",
+      "威严": "2026-12-26T13:08:08.475Z",
+      "违抗": "2026-12-26T13:08:08.475Z",
+      "悲壮": "2026-12-26T13:08:08.475Z",
+      "岗位": "2026-12-26T13:08:08.475Z",
+      "惊慌失措": "2026-12-26T13:08:08.475Z",
+      "犹如": "2026-12-26T13:08:08.476Z",
+      "纹丝不动": "2026-12-26T13:08:08.475Z",
+      "相提并论": "2026-12-26T13:08:08.475Z",
+      "忠于职守": "2026-12-26T13:08:08.476Z",
+      "壮举": "2026-12-26T13:08:08.476Z",
       "你好": "2026-09-24T15:09:26.007Z",
       "侵略的": "2026-09-24T15:10:04.912Z",
       "呼唤": "2026-09-24T15:11:18.425Z",
@@ -22361,33 +23280,33 @@
       "碉": "2026-09-24T15:43:06.771Z",
       "罢": "2026-09-24T15:45:12.534Z",
       "呛": "2026-09-24T15:46:16.723Z",
-      "岔道": "2026-10-08T17:39:09.681Z",
-      "任丘": "2026-10-08T17:39:09.681Z",
-      "厕所": "2026-10-08T17:38:28.102Z",
-      "民兵": "2026-10-08T17:38:28.102Z",
-      "铜铃": "2026-10-08T17:38:28.102Z",
-      "抗日": "2026-10-08T17:38:28.102Z",
-      "和氏壁": "2026-10-08T17:39:09.681Z",
-      "皇冠": "2026-10-08T17:39:09.681Z",
-      "廉颇": "2026-10-08T17:39:09.681Z",
-      "得罪": "2026-10-08T17:39:09.681Z",
-      "杀死": "2026-10-08T17:38:28.102Z",
-      "敲缶": "2026-10-08T17:38:28.102Z",
-      "鸵鸟": "2026-10-08T17:39:09.681Z",
-      "游隼": "2026-10-08T17:39:09.681Z",
-      "浩瀚": "2026-10-08T17:39:09.681Z",
-      "诺曼底号": "2026-10-08T17:39:09.681Z",
-      "南安普敦": "2026-10-08T17:39:09.681Z",
-      "玛丽号": "2026-10-08T17:39:09.681Z",
-      "救生艇": "2026-10-08T17:39:09.681Z",
-      "嘈杂": "2026-10-08T17:39:09.681Z",
-      "祸害": "2026-10-08T17:38:28.102Z",
-      "海霞": "2026-10-08T17:38:28.102Z",
-      "哗哗": "2026-10-08T17:38:28.102Z",
-      "喘气": "2026-10-08T17:38:28.102Z",
-      "违规": "2026-10-08T17:38:28.102Z",
+      "岔道": "2026-12-26T13:08:08.475Z",
+      "任丘": "2026-12-26T13:08:08.475Z",
+      "厕所": "2026-12-26T13:08:08.475Z",
+      "民兵": "2026-12-26T13:08:08.475Z",
+      "铜铃": "2026-12-26T13:08:08.475Z",
+      "抗日": "2026-12-26T13:08:08.475Z",
+      "和氏壁": "2026-12-26T13:08:08.475Z",
+      "皇冠": "2026-12-26T13:08:08.475Z",
+      "廉颇": "2026-12-26T13:08:08.475Z",
+      "得罪": "2026-12-26T13:08:08.475Z",
+      "杀死": "2026-12-26T13:08:08.475Z",
+      "敲缶": "2026-12-26T13:08:08.475Z",
+      "鸵鸟": "2026-12-26T13:08:08.475Z",
+      "游隼": "2026-12-26T13:08:08.476Z",
+      "浩瀚": "2026-12-26T13:08:08.475Z",
+      "诺曼底号": "2026-12-26T13:08:08.475Z",
+      "南安普敦": "2026-12-26T13:08:08.475Z",
+      "玛丽号": "2026-12-26T13:08:08.475Z",
+      "救生艇": "2026-12-26T13:08:08.475Z",
+      "嘈杂": "2026-12-26T13:08:08.475Z",
+      "祸害": "2026-12-26T13:08:08.475Z",
+      "海霞": "2026-12-26T13:08:08.475Z",
+      "哗哗": "2026-12-26T13:08:08.475Z",
+      "喘气": "2026-12-26T13:08:08.475Z",
+      "违规": "2026-12-26T13:08:08.475Z",
       "悲惨": "2026-09-24T15:50:08.024Z",
-      "碉堡": "2026-10-08T17:39:09.681Z",
+      "碉堡": "2026-12-26T13:08:08.475Z",
       "入侵": "2026-10-25T14:00:55.375Z",
       "零钱": "2026-12-13T13:06:59.274Z",
       "检查": "2026-12-13T13:06:59.274Z",
@@ -22426,12 +23345,12 @@
       "滇剧": "2026-12-13T15:15:22.623Z",
       "窑洞": "2026-12-13T13:24:50.992Z",
       "民居": "2026-12-13T13:25:22.618Z",
-      "百折不挠": "2026-09-25T06:26:13.874Z",
-      "泰然自若": "2026-09-25T06:26:13.874Z",
-      "身先士卒": "2026-09-25T06:26:13.874Z",
-      "神机妙算": "2026-09-25T06:26:13.874Z",
-      "勇往直前": "2026-09-25T06:26:13.874Z",
-      "坚韧不拔": "2026-09-25T06:26:13.874Z",
+      "百折不挠": "2026-12-26T13:08:08.475Z",
+      "泰然自若": "2026-12-26T13:08:08.475Z",
+      "身先士卒": "2026-12-26T13:08:08.475Z",
+      "神机妙算": "2026-12-26T13:08:08.475Z",
+      "勇往直前": "2026-12-26T13:08:08.476Z",
+      "坚韧不拔": "2026-12-26T13:08:08.475Z",
       "挑选": "2026-12-13T13:07:22.615Z",
       "挑战": "2026-12-13T13:07:22.615Z",
       "挨着": "2026-12-13T13:07:22.615Z",
@@ -22841,7 +23760,8 @@
       "烦琐": "2026-12-26T08:22:57.163Z",
       "姓贾": "2026-12-26T08:22:57.163Z",
       "敌寇": "2026-12-26T08:22:57.163Z",
-      "地煞": "2026-12-26T08:22:57.163Z"
+      "地煞": "2026-12-26T08:22:57.163Z",
+      "南安普敦": "2026-12-26T11:28:30.677Z"
     },
     "deletedBooks": {
       "单元1": "2026-10-08T17:32:56.432Z",
