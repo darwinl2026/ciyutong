@@ -473,6 +473,16 @@ function setupKeyboardShortcuts() {
             e.preventDefault();
             playWord(App.currentSession[App.currentIndex]?.word, App.currentMode, App.settings.speechRate);
         }
+        // PageUp / PageDown 上一题 / 下一题（仅在听写时；先拦滚动，再忽略长按连发）
+        else if ((e.key === 'PageUp' || e.key === 'PageDown') && App.isDictating) {
+            e.preventDefault();
+            if (e.repeat) return;
+            if (e.key === 'PageUp') {
+                previousWord();
+            } else {
+                nextWord();
+            }
+        }
     });
 }
 
