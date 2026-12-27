@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "backupDate": "2026-12-26T15:26:30.307Z",
+  "backupDate": "2026-12-27T04:08:38.948Z",
   "english": {
     "words": [
       {
@@ -15812,7 +15812,848 @@
     }
   },
   "chinese": {
-    "words": [],
+    "words": [
+      {
+        "id": 231,
+        "word": "失魂落魄",
+        "meaning": "形容心神不宁、非常惊慌的样子",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "听到这个坏消息，他失魂落魄地走回家。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 232,
+        "word": "缝纫机",
+        "meaning": "缝制衣服的机器",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "奶奶用缝纫机给我缝了一件新衬衫。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 233,
+        "word": "疲惫",
+        "meaning": "非常疲乏",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "走了一整天山路，他疲惫地靠在沙发上睡着了。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 234,
+        "word": "衣兜",
+        "meaning": "衣服上的口袋",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他从衣兜里掏出几颗糖果分给弟弟。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 235,
+        "word": "茧子",
+        "meaning": "手脚因摩擦而生的硬皮；也指蚕茧",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "长期劳动让爷爷的手上长满了茧子。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 236,
+        "word": "冤枉",
+        "meaning": "受到不公平的待遇；被加上不应有的罪名",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "小明没偷东西却被误会，大家都觉得他太冤枉了。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 237,
+        "word": "客栈",
+        "meaning": "古代或旧时的旅店",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "古装剧里，侠客们常常住在路边的客栈。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 238,
+        "word": "高跷",
+        "meaning": "民间舞蹈的一种，表演者踩着木棍边走边舞",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "踩高跷是春节庙会上很受欢迎的表演。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 239,
+        "word": "偏僻",
+        "meaning": "离城市或中心区远，交通不便",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这个小山村很偏僻，但风景很美。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 240,
+        "word": "起迪",
+        "meaning": "（应为“启迪”）启发；启示",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这本好书给了我很大的启迪。（注：图中“起迪”应为“启迪”）"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 241,
+        "word": "撩起",
+        "meaning": "掀起；揭起",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "她撩起窗帘，看了看窗外的雨。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 242,
+        "word": "缴费",
+        "meaning": "缴纳费用",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "开学前，爸爸去银行给学校缴费。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 243,
+        "word": "锡纸",
+        "meaning": "涂上锡的薄纸，常用来包装食品或烧烤",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "妈妈用锡纸把烤红薯包好，放进烤箱。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 244,
+        "word": "嘲笑",
+        "meaning": "用言辞笑话对方",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "不要嘲笑别人的缺点，要学会尊重他人。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 245,
+        "word": "粗鲁",
+        "meaning": "粗暴鲁莽；不文明",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "在公共场合大声喧哗是很粗鲁的行为。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 246,
+        "word": "帐篷",
+        "meaning": "用帆布或塑料布等制成的遮风挡雨的棚子",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "我们在草地上搭起帐篷，准备露营。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 247,
+        "word": "涟漪",
+        "meaning": "水面被风吹起的小波纹",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "微风吹过湖面，荡起一圈圈涟漪。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 248,
+        "word": "原谅",
+        "meaning": "宽恕；谅解",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "我诚恳地向你道歉，希望你能原谅我。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 249,
+        "word": "铠甲",
+        "meaning": "古代军人打仗时穿的护身服装，多用金属片缀成",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "将军身披铠甲，威风凛凛。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 250,
+        "word": "软肋",
+        "meaning": "肋软骨；也比喻薄弱环节或要害",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "每个人都有自己的软肋，需要勇敢面对。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 251,
+        "word": "奔赴",
+        "meaning": "奔向（多指急事或危险的地方）",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "医护人员迅速奔赴灾区，救助伤员。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 252,
+        "word": "星辰",
+        "meaning": "星星的总称",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "夜空中的星辰闪烁着微弱的光芒。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 253,
+        "word": "凯旋",
+        "meaning": "战胜而归",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "运动健儿凯旋，受到了家乡人民的热烈欢迎。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 254,
+        "word": "姥姥",
+        "meaning": "外祖母，即外婆",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "暑假我最喜欢去姥姥家玩。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 255,
+        "word": "泥淖",
+        "meaning": "烂泥坑；也比喻难以自拔的困境",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "车子陷进了泥淖，怎么也开不出来。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 256,
+        "word": "尚未",
+        "meaning": "还没有",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这项工程尚未完工，大家还需耐心等待。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 257,
+        "word": "遗憾",
+        "meaning": "遗恨；不称心，大可惋惜",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "没能参加这次活动，我感到很遗憾。"
+        ],
+        "addedAt": "2026-12-27T04:06:12.433Z",
+        "source": "custom_book:book_1795957643425"
+      },
+      {
+        "id": 258,
+        "word": "掏出",
+        "meaning": "拿出；摸出",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他从书包里掏出一本崭新的笔记本。"
+        ],
+        "addedAt": "2026-12-27T04:06:15.800Z",
+        "source": "custom_book:book_1795958181736"
+      },
+      {
+        "id": 259,
+        "word": "皱皱",
+        "meaning": "起皱的样子",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这件衣服皱皱的，需要熨一下。"
+        ],
+        "addedAt": "2026-12-27T04:06:15.800Z",
+        "source": "custom_book:book_1795958181736"
+      },
+      {
+        "id": 260,
+        "word": "蚕丝",
+        "meaning": "家蚕吐的丝，可织成丝绸",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "中国的蚕丝织品非常有名。"
+        ],
+        "addedAt": "2026-12-27T04:06:15.800Z",
+        "source": "custom_book:book_1795958181736"
+      },
+      {
+        "id": 261,
+        "word": "挣钱",
+        "meaning": "通过劳动获取报酬",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "爸爸每天辛苦工作挣钱养家。"
+        ],
+        "addedAt": "2026-12-27T04:06:15.800Z",
+        "source": "custom_book:book_1795958181736"
+      },
+      {
+        "id": 262,
+        "word": "缺乏",
+        "meaning": "没有或不够",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "缺乏睡眠会影响第二天的学习。"
+        ],
+        "addedAt": "2026-12-27T04:06:15.800Z",
+        "source": "custom_book:book_1795958181736"
+      },
+      {
+        "id": 263,
+        "word": "包扎",
+        "meaning": "用布或绷带等包裹伤口",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "护士细心地为病人包扎伤口。"
+        ],
+        "addedAt": "2026-12-27T04:06:15.800Z",
+        "source": "custom_book:book_1795958181736"
+      },
+      {
+        "id": 264,
+        "word": "出嫁",
+        "meaning": "女子结婚",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "姑姑去年出嫁了，家里热闹了好几天。"
+        ],
+        "addedAt": "2026-12-27T04:06:15.800Z",
+        "source": "custom_book:book_1795958181736"
+      },
+      {
+        "id": 265,
+        "word": "陪伴",
+        "meaning": "随同做伴",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "有妈妈的陪伴，我一点也不害怕。"
+        ],
+        "addedAt": "2026-12-27T04:06:15.800Z",
+        "source": "custom_book:book_1795958181736"
+      },
+      {
+        "id": 266,
+        "word": "猪肉",
+        "meaning": "猪的肉，是常见的肉食",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "妈妈用新鲜猪肉包了饺子。"
+        ],
+        "addedAt": "2026-12-27T04:06:15.800Z",
+        "source": "custom_book:book_1795958181736"
+      },
+      {
+        "id": 267,
+        "word": "鲁菜",
+        "meaning": "山东风味的菜肴，中国八大菜系之一",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "鲁菜讲究清汤和奶汤，口味鲜咸。"
+        ],
+        "addedAt": "2026-12-27T04:06:15.800Z",
+        "source": "custom_book:book_1795958181736"
+      },
+      {
+        "id": 268,
+        "word": "慈母",
+        "meaning": "慈爱的母亲",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "慈母手中线，游子身上衣。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 269,
+        "word": "长篇",
+        "meaning": "篇幅长的文章或作品",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他正在写一部长篇小说。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 270,
+        "word": "怂恿",
+        "meaning": "鼓动别人去做某事（多指不好的事）",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "在朋友的怂恿下，他逃课去打球了。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 271,
+        "word": "压抑",
+        "meaning": "对感情、力量等加以限制；也指心情不舒畅",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他压抑着心中的怒火，没有发作。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 272,
+        "word": "潮湿",
+        "meaning": "含有比正常状态下较多的水分",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "南方的春天很潮湿，衣服不容易干。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 273,
+        "word": "忙碌",
+        "meaning": "忙着做各种事情",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "妈妈忙碌了一天，终于可以休息了。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 274,
+        "word": "酷暑",
+        "meaning": "极热的夏天",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "酷暑时节，大家都躲在空调房里。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 275,
+        "word": "扫视",
+        "meaning": "目光迅速地向周围看",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他扫视了一圈教室，发现少了一个人。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 276,
+        "word": "噪声",
+        "meaning": "嘈杂、刺耳的声音",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "马路上的噪声让人心烦。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 277,
+        "word": "恶心",
+        "meaning": "想呕吐的感觉；也指使人厌恶",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "闻到那股气味，他感到一阵恶心。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 278,
+        "word": "机械",
+        "meaning": "利用力学原理组成的各种装置；也比喻方式死板",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这台机械出了故障，需要维修。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 279,
+        "word": "权利",
+        "meaning": "公民或法人依法享有的权力和利益",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "受教育是每个孩子的权利。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 280,
+        "word": "节省",
+        "meaning": "使可能被耗费掉的不被耗费或少耗费",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "我们要节省用水，珍惜水资源。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 281,
+        "word": "旅店",
+        "meaning": "供旅客住宿的地方",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他们找了一家小旅店住下。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 282,
+        "word": "教训",
+        "meaning": "从错误或失败中取得的经验；也指教育训诫",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这次失败给了他一个深刻的教训。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 283,
+        "word": "糖果",
+        "meaning": "用糖制成的小食品",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "小孩子都喜欢吃糖果。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 284,
+        "word": "委屈",
+        "meaning": "受到不公平的待遇而心里难过",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他觉得被误解了，心里很委屈。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 285,
+        "word": "抽象",
+        "meaning": "不能具体经验到的；笼统的",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "“美”是一个比较抽象的概念。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 286,
+        "word": "启迪",
+        "meaning": "启发；启示",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这本书给了我很多启迪。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 287,
+        "word": "毕业",
+        "meaning": "在学校或训练班学习期满，达到规定要求",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他今年六月就要大学毕业了。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 288,
+        "word": "品尝",
+        "meaning": "仔细地辨别滋味",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "请品尝一下我做的菜。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 289,
+        "word": "意识",
+        "meaning": "人的头脑对客观世界的反映；也指觉察",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他意识到自己犯了一个错误。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 290,
+        "word": "领略",
+        "meaning": "了解事物的情况，进而认识它的意义",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "登上山顶，我们领略了壮丽的景色。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 291,
+        "word": "星斗",
+        "meaning": "星星",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "夜晚的天空中，星斗闪烁。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 292,
+        "word": "精致",
+        "meaning": "精巧细致",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这个盒子做得很精致。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 293,
+        "word": "兄友弟恭",
+        "meaning": "哥哥对弟弟友爱，弟弟对哥哥恭敬",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他们兄弟俩兄友弟恭，从不吵架。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 294,
+        "word": "父慈子孝",
+        "meaning": "父亲慈爱，子女孝顺",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他们家父慈子孝，是村里的模范家庭。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 295,
+        "word": "家喻户晓",
+        "meaning": "每家每户都知道",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这个故事家喻户晓，人人皆知。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 296,
+        "word": "心浮气躁",
+        "meaning": "内心浮躁，不沉稳",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "做学问要沉下心来，不能心浮气躁。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 297,
+        "word": "如泣如诉",
+        "meaning": "好像在哭泣，又好像在诉说，形容声音悲切",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "这首曲子如泣如诉，听了让人心酸。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 298,
+        "word": "一张一弛",
+        "meaning": "比喻生活、工作要合理安排，有紧有松",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "学习要一张一弛，不能一直绷得太紧。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 299,
+        "word": "不卑不亢",
+        "meaning": "既不自卑，也不高傲，形容态度得体",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他在外宾面前不卑不亢，表现得很得体。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      },
+      {
+        "id": 300,
+        "word": "诗词歌赋",
+        "meaning": "泛指各种文学作品",
+        "pronunciation": "",
+        "partOfSpeech": "",
+        "examples": [
+          "他从小喜爱诗词歌赋，读了很多书。"
+        ],
+        "addedAt": "2026-12-27T04:06:19.926Z",
+        "source": "custom_book:book_1788657931565"
+      }
+    ],
     "errors": {
       "虾兵蟹将": 1,
       "黔驴技穷": 1,
@@ -15911,7 +16752,15 @@
       "悲哀": 1,
       "太平盛世": 1,
       "鸟兽": 1,
-      "象征": 1
+      "象征": 1,
+      "黏着物": 1,
+      "实际": 1,
+      "抵达": 1,
+      "摄氏度": 1,
+      "繁殖": 1,
+      "粮食": 1,
+      "地区": 1,
+      "陵墓": 1
     },
     "customBooks": {
       "root": {
@@ -20305,6 +21154,7 @@
           "book_1791478157427",
           "book_1791814627966",
           "book_1792933742386",
+          "book_1798343092386",
           "book_1795957643425",
           "book_1797167758471",
           "book_1797700347989"
@@ -23152,6 +24002,36 @@
           }
         ],
         "createdAt": "2026-12-26T08:41:21.308Z"
+      },
+      "book_1798343092386": {
+        "id": "book_1798343092386",
+        "type": "book",
+        "name": "U5",
+        "parent": "folder_1791478157421",
+        "children": [],
+        "words": [
+          {
+            "word": "甬道",
+            "meaning": "走廊；通道，也指庭院中用砖石铺成的路",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "我们沿着长长的甬道走进了古老的庭院。"
+            ],
+            "updatedAt": "2026-12-27T04:08:30.074Z"
+          },
+          {
+            "word": "黏着物",
+            "meaning": "黏附在物体上的东西",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [
+              "他用湿巾擦掉了桌面上的黏着物。"
+            ],
+            "updatedAt": "2026-12-27T04:08:30.074Z"
+          }
+        ],
+        "createdAt": "2026-12-27T03:44:52.386Z"
       }
     },
     "deletedWords": {
@@ -23534,30 +24414,30 @@
       "家破人亡": "2026-12-26T15:25:44.003Z",
       "民不聊生": "2026-12-26T15:25:44.003Z",
       "内忧外患": "2026-12-26T15:25:44.003Z",
-      "实际": "2026-11-15T08:19:38.713Z",
-      "抵达": "2026-11-15T08:19:38.713Z",
-      "棉衣": "2026-11-15T08:19:38.713Z",
-      "细菌": "2026-11-15T08:19:38.713Z",
-      "一滴": "2026-11-15T08:19:38.713Z",
-      "金字塔": "2026-11-15T08:19:38.713Z",
-      "埃及": "2026-11-15T08:19:38.713Z",
-      "一堆": "2026-11-15T08:19:38.713Z",
-      "基础": "2026-11-15T08:19:38.713Z",
+      "实际": "2026-12-27T04:06:08.473Z",
+      "抵达": "2026-12-27T04:06:08.473Z",
+      "棉衣": "2026-12-27T04:06:08.473Z",
+      "细菌": "2026-12-27T04:06:08.473Z",
+      "一滴": "2026-12-27T04:06:08.473Z",
+      "金字塔": "2026-12-27T04:06:08.473Z",
+      "埃及": "2026-12-27T04:06:08.473Z",
+      "一堆": "2026-12-27T04:06:08.473Z",
+      "基础": "2026-12-27T04:06:08.473Z",
       "彻成": "2026-11-15T08:19:03.622Z",
-      "寸草不生": "2026-11-29T12:44:59.043Z",
-      "摄氏度": "2026-11-29T12:44:59.043Z",
-      "繁殖": "2026-11-29T12:44:59.043Z",
-      "粮食": "2026-11-29T12:44:59.043Z",
-      "煤炭": "2026-11-29T12:44:59.043Z",
-      "水蒸气": "2026-11-29T12:44:59.043Z",
-      "地区": "2026-11-29T12:44:59.043Z",
-      "热量": "2026-11-29T12:44:59.043Z",
-      "杀菌": "2026-11-29T12:44:59.043Z",
-      "治疗": "2026-11-29T12:44:59.043Z",
-      "陵墓": "2026-11-29T12:44:59.043Z",
-      "堆砌": "2026-11-29T12:44:59.043Z",
-      "狭长": "2026-11-29T12:44:59.043Z",
-      "叹为观止": "2026-11-29T12:44:59.043Z",
+      "寸草不生": "2026-12-27T04:06:08.473Z",
+      "摄氏度": "2026-12-27T04:06:08.473Z",
+      "繁殖": "2026-12-27T04:06:08.473Z",
+      "粮食": "2026-12-27T04:06:08.473Z",
+      "煤炭": "2026-12-27T04:06:08.473Z",
+      "水蒸气": "2026-12-27T04:06:08.473Z",
+      "地区": "2026-12-27T04:06:08.473Z",
+      "热量": "2026-12-27T04:06:08.473Z",
+      "杀菌": "2026-12-27T04:06:08.473Z",
+      "治疗": "2026-12-27T04:06:08.473Z",
+      "陵墓": "2026-12-27T04:06:08.473Z",
+      "堆砌": "2026-12-27T04:06:08.473Z",
+      "狭长": "2026-12-27T04:06:08.473Z",
+      "叹为观止": "2026-12-27T04:06:08.473Z",
       "慈母": "2026-12-13T13:22:06.091Z",
       "长篇": "2026-12-13T13:22:06.091Z",
       "怂恿": "2026-12-13T13:22:06.091Z",
@@ -23719,7 +24599,9 @@
       "茅亭": "2026-12-26T10:01:13.186Z",
       "矮小": "2026-12-26T10:01:13.186Z",
       "温和": "2026-12-26T10:01:13.186Z",
-      "新鲜": "2026-12-26T10:01:13.186Z"
+      "新鲜": "2026-12-26T10:01:13.186Z",
+      "甬道": "2026-12-27T04:06:08.473Z",
+      "黏着物": "2026-12-27T04:06:08.473Z"
     },
     "deletedErrors": {
       "碉": "2026-09-24T15:15:06.468Z",
