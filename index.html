@@ -2357,9 +2357,10 @@
                                 <button class="data-tab-btn" onclick="showBackupModal()">💾 备份数据</button>
                                 <button class="data-tab-btn" onclick="importBackupFromFile()">📂 恢复数据</button>
                                 <button class="data-tab-btn" onclick="cleanEmptyBooks()">🧹 清理空词库</button>
+                                <button class="data-tab-btn" onclick="cleanOrphanNodes()">🧼 清理孤立词库</button>
                             </div>
                             <p style="color: #6c757d; font-size: 0.75rem; margin-top: 8px; line-height: 1.6;">
-                                清理空词库会在本机记录删除，其他设备同步时一并删除（不会再被云端「搬回来」）。
+                                清理空词库 / 孤立词库会在本机记录删除，其他设备同步时一并删除（不会再被云端「搬回来」）。<br>孤立词库：树上看不到、但搜索能搜到的隐藏词库（多为旧的同名重复文件夹）。
                             </p>
                         </div>
                         <div style="margin-top: 20px; padding-top: 15px; border-top: 1px dashed #dee2e6;">

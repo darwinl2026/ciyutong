@@ -240,7 +240,7 @@ function handleWordSearch(query) {
  * 同一个词出现在多本小词库时合并为一条，记录全部来源。
  * 已存在于主词库的词不重复展示（主词库列表里已经有了）。
  * @param {string} query 关键词
- * @returns {Array<{word:string,meaning:string,examples:Array,pronunciation:string,partOfSpeech:string,bookIds:Array<string>,bookNames:Array<string>}>}
+ * @returns {Array<{word:string,meaning:string,examples:Array,pronunciation:string,partOfSpeech:string,bookIds:Array<string>,bookNames:Array<string>,bookPaths:Array<string>}>}
  */
 function collectBookSearchHits(query) {
     const q = (query || '').trim().toLowerCase();
@@ -248,8 +248,9 @@ function collectBookSearchHits(query) {
 
     const mainWordKeys = new Set(App.words.map(w => (w.word || '').toLowerCase()));
     const hitMap = new Map();
+    const books = getCurrentCustomBooks();
 
-    Object.values(getCurrentCustomBooks()).forEach(node => {
+    Object.values(books).forEach(node => {
         if (!Array.isArray(node.words)) return;  // 文件夹节点没有 words
         node.words.forEach(w => {
             if (!w || typeof w.word !== 'string') return;
@@ -272,12 +273,15 @@ function collectBookSearchHits(query) {
                     pronunciation: w.pronunciation || '',
                     partOfSpeech: w.partOfSpeech || '',
                     bookIds: [],
-                    bookNames: []
+                    bookNames: [],
+                    bookPaths: []
                 };
                 hitMap.set(key, hit);
             }
             if (!hit.bookNames.includes(node.name)) hit.bookNames.push(node.name);
             if (!hit.bookIds.includes(node.id)) hit.bookIds.push(node.id);
+            const nodePath = bookNamePath(books, node.id);
+            if (nodePath && !hit.bookPaths.includes(nodePath)) hit.bookPaths.push(nodePath);
             // 多本小词库内容不一致时，补齐缺失的释义/例句
             if (!hit.meaning && meaning) hit.meaning = meaning;
             if (hit.examples.length === 0 && Array.isArray(w.examples) && w.examples.length) {
@@ -313,7 +317,8 @@ function renderBookSearchHits(hits) {
         const meaning = hit.meaning
             ? ` <span class="book-hit-meaning">${escapeHtml(hit.meaning)}</span>`
             : '';
-        const books = hit.bookNames.map(n => escapeHtml(n)).join(' / ');
+        const pathList = (hit.bookPaths && hit.bookPaths.length) ? hit.bookPaths : hit.bookNames;
+        const books = pathList.map(n => escapeHtml(n)).join(' / ');
         return `
         <div class="book-hit-item">
             <span class="book-hit-dot"></span>

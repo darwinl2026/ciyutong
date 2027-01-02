@@ -2530,6 +2530,83 @@ function cleanEmptyBooks() {
     showNotification(`已清理 ${removed} 个空词库`, 'success', 4000);
 }
 
+// ==================== 清理孤立词库节点 ====================
+
+/** 收集孤立节点：从 root 沿 children 走不到的节点（树里看不到，但搜索能命中） */
+function collectOrphanNodes(books) {
+    const reachable = new Set();
+    const walk = (id) => {
+        if (!id || reachable.has(id) || !books[id]) return;
+        reachable.add(id);
+        (Array.isArray(books[id].children) ? books[id].children : []).forEach(walk);
+    };
+    walk('root');
+    // 树上正常节点的「类型|路径」集合：孤立节点与之同名同路径时，不写墓碑（否则会连带删掉树上那个）
+    const reachableKeys = new Set();
+    reachable.forEach(id => { if (id !== 'root') reachableKeys.add(DataManager.kindOf(books[id]) + '|' + bookNamePath(books, id)); });
+    const list = [];
+    Object.keys(books || {}).forEach(id => {
+        if (id === 'root' || reachable.has(id)) return;
+        const node = books[id];
+        if (!node) return;
+        const path = bookNamePath(books, id);
+        const kind = DataManager.kindOf(node);
+        list.push({
+            id: id,
+            name: String(node.name || ''),
+            path: path,
+            words: Array.isArray(node.words) ? node.words.length : 0,
+            children: Array.isArray(node.children) ? node.children.length : 0,
+            shadowed: reachableKeys.has(kind + '|' + path)
+        });
+    });
+    return list;
+}
+
+/** 清理孤立词库节点（英语 + 语文一起处理；写墓碑防同步回来） */
+function cleanOrphanNodes() {
+    const targets = [];
+    [['english', App.englishCustomBooks, '英语'], ['chinese', App.chineseCustomBooks, '语文']].forEach(t => {
+        const items = collectOrphanNodes(t[1]);
+        if (items.length) targets.push({ mode: t[0], label: t[2], books: t[1], items: items });
+    });
+    if (targets.length === 0) {
+        showNotification('没有发现孤立词库节点', 'info');
+        return;
+    }
+
+    let total = 0, lines = '';
+    targets.forEach(t => {
+        lines += `【${t.label}】
+`;
+        t.items.forEach((o, i) => {
+            total++;
+            const tail = o.words > 0 ? `（${o.words} 词）` : (o.children > 0 ? `（含 ${o.children} 个子项）` : '');
+            lines += `  ${i + 1}. ${o.path}${tail}
+`;
+        });
+    });
+    if (!confirm(`发现 ${total} 个孤立词库节点（树上看不到、但搜索能搜到）：
+
+${lines}
+全部删除？（删除记录会同步到其他设备）`)) return;
+
+    let removed = 0;
+    targets.forEach(t => {
+        t.items.forEach(o => {
+            if (!o.shadowed) recordBookDeletion(o.path, t.mode);
+            if (t.books[o.id]) {
+                const n = DataManager.removeNodeCascade(t.books, o.id);
+                if (n > 0) removed += n;
+            }
+        });
+    });
+
+    saveData();
+    renderCustomWordBooks();
+    showNotification(`已清理 ${removed} 个孤立词库节点`, 'success', 4000);
+}
+
 // 弹出创建文件夹对话框
 function promptCreateFolder() {
     const customBooks = getCurrentCustomBooks();
