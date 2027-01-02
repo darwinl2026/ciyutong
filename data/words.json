@@ -1,189 +1,8 @@
 {
   "version": "2.0",
-  "backupDate": "2026-12-27T13:29:52.122Z",
+  "backupDate": "2027-01-02T14:39:08.552Z",
   "english": {
-    "words": [
-      {
-        "id": 177,
-        "word": "flu",
-        "meaning": "流行性感冒",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 178,
-        "word": "sore",
-        "meaning": "疼痛的，酸痛的",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 179,
-        "word": "throat",
-        "meaning": "咽喉，喉咙",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 180,
-        "word": "fever",
-        "meaning": "发烧",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 181,
-        "word": "catch",
-        "meaning": "患（病）",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 182,
-        "word": "cold",
-        "meaning": "感冒",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 183,
-        "word": "cough",
-        "meaning": "咳嗽",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 184,
-        "word": "sleep",
-        "meaning": "睡觉",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 185,
-        "word": "feel",
-        "meaning": "感觉到，觉得",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 186,
-        "word": "headache",
-        "meaning": "头疼",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 187,
-        "word": "matter",
-        "meaning": "问题",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 188,
-        "word": "temperature",
-        "meaning": "体温",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 189,
-        "word": "night",
-        "meaning": "夜晚",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 190,
-        "word": "medicine",
-        "meaning": "药",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 191,
-        "word": "record",
-        "meaning": "记录",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 192,
-        "word": "word",
-        "meaning": "话，言语",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 193,
-        "word": "soup",
-        "meaning": "汤",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      },
-      {
-        "id": 194,
-        "word": "dress",
-        "meaning": "穿衣服",
-        "pronunciation": "",
-        "partOfSpeech": "",
-        "examples": [],
-        "addedAt": "2026-12-21T10:32:19.762Z",
-        "source": "custom_book:book_1783927314240"
-      }
-    ],
+    "words": [],
     "errors": {
       "delicious": 1,
       "America": 1,
@@ -569,17 +388,19 @@
           },
           {
             "word": "often",
-            "meaning": "经常，时常",
+            "meaning": "经常",
             "pronunciation": "",
             "partOfSpeech": "adv.",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "quiet",
-            "meaning": "安静的",
+            "meaning": "文静的",
             "pronunciation": "",
             "partOfSpeech": "adj.",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "metro station",
@@ -593,7 +414,8 @@
             "meaning": "照顾",
             "pronunciation": "",
             "partOfSpeech": "v.",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:29:52.161Z"
           },
           {
             "word": "give",
@@ -677,10 +499,11 @@
         "words": [
           {
             "word": "special",
-            "meaning": "特殊的",
+            "meaning": "特别的",
             "pronunciation": "",
             "partOfSpeech": "adj.",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:29:26.758Z"
           },
           {
             "word": "January",
@@ -688,7 +511,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "culture",
@@ -703,7 +526,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "School Open Day",
@@ -718,7 +541,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "plant",
@@ -747,7 +570,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "sport",
@@ -769,7 +592,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "museum",
@@ -784,7 +607,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "Children's Day",
@@ -799,7 +622,7 @@
             "pronunciation": "",
             "partOfSpeech": "adv.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "fly",
@@ -849,7 +672,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "photo",
@@ -864,7 +687,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "September",
@@ -872,7 +695,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "meal",
@@ -887,7 +710,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "trip",
@@ -902,7 +725,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "December",
@@ -910,7 +733,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "card",
@@ -939,7 +762,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-12-15T10:34:29.038Z"
+            "updatedAt": "2027-01-02T14:31:34.534Z"
           },
           {
             "word": "fair",
@@ -995,9 +818,9 @@
           },
           {
             "word": "cold",
-            "meaning": "寒冷的，冷的",
+            "meaning": "感冒",
             "pronunciation": "",
-            "partOfSpeech": "adj.",
+            "partOfSpeech": "",
             "examples": []
           },
           {
@@ -1065,10 +888,11 @@
           },
           {
             "word": "usually",
-            "meaning": "通常地；惯常地",
+            "meaning": "通常",
             "pronunciation": "",
             "partOfSpeech": "adv.",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "spring",
@@ -1431,14 +1255,16 @@
             "meaning": "总是",
             "pronunciation": "",
             "partOfSpeech": "adv.",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "sometimes",
-            "meaning": "有时，不时",
+            "meaning": "有时候",
             "pronunciation": "",
             "partOfSpeech": "adv.",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "win",
@@ -1516,7 +1342,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "February",
@@ -1524,7 +1350,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "March",
@@ -1532,7 +1358,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "April",
@@ -1540,7 +1366,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "May",
@@ -1548,7 +1374,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "June",
@@ -1556,7 +1382,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "July",
@@ -1564,7 +1390,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "August",
@@ -1572,7 +1398,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "September",
@@ -1580,7 +1406,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "October",
@@ -1588,7 +1414,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "November",
@@ -1596,7 +1422,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "December",
@@ -1604,7 +1430,7 @@
             "pronunciation": "",
             "partOfSpeech": "n.",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           }
         ],
         "createdAt": "2026-05-07T07:10:27.769Z"
@@ -1749,7 +1575,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "It is summer in Sydney.",
@@ -5254,7 +5080,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "why",
@@ -5262,7 +5088,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "how",
@@ -5377,7 +5203,8 @@
             "meaning": "在……之前",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:35:02.662Z"
           },
           {
             "word": "next",
@@ -5420,7 +5247,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "be",
@@ -5546,28 +5373,32 @@
             "meaning": "总是",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "usually",
-            "meaning": "通常地；惯常地",
+            "meaning": "通常",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "often",
-            "meaning": "经常；时常",
+            "meaning": "经常",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "sometimes",
-            "meaning": "有时；不时",
+            "meaning": "有时候",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "never",
@@ -5818,17 +5649,19 @@
           },
           {
             "word": "read books",
-            "meaning": "读书",
+            "meaning": "看书",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "have fun",
-            "meaning": "玩得愉快",
+            "meaning": "玩得开心",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "go to the park",
@@ -5912,7 +5745,8 @@
             "meaning": "照顾",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:29:52.161Z"
           },
           {
             "word": "mind your head",
@@ -6095,7 +5929,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-23T06:29:35.388Z"
+            "updatedAt": "2027-01-02T14:20:15.363Z"
           },
           {
             "word": "have a picnic",
@@ -6349,7 +6183,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:07.496Z"
+            "updatedAt": "2027-01-02T14:26:01.630Z"
           },
           {
             "word": "on the river",
@@ -6511,7 +6345,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:00:58.108Z"
+            "updatedAt": "2027-01-02T14:25:14.914Z"
           },
           {
             "word": "in the afternoon",
@@ -6519,7 +6353,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:00:58.108Z"
+            "updatedAt": "2027-01-02T14:25:14.914Z"
           },
           {
             "word": "in the evening",
@@ -6527,7 +6361,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:00:58.108Z"
+            "updatedAt": "2027-01-02T14:25:14.914Z"
           },
           {
             "word": "by the lake",
@@ -6625,14 +6459,16 @@
             "meaning": "跳远",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:20:15.363Z"
           },
           {
             "word": "do the high jump",
             "meaning": "跳高",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:20:15.363Z"
           },
           {
             "word": "after school",
@@ -6640,7 +6476,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-23T13:34:49.071Z"
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "come on",
@@ -6725,9 +6561,8 @@
         "parent": "root",
         "children": [
           "folder_1783923387660",
-          "folder_1791478157418",
           "folder_1792692461673",
-          "book_1785486405296",
+          "folder_1798899646284",
           "book_1791478157421"
         ]
       },
@@ -6820,7 +6655,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:00:58.108Z"
+            "updatedAt": "2027-01-02T14:25:14.914Z"
           },
           {
             "word": "learn",
@@ -6884,7 +6719,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "leave",
@@ -6982,10 +6817,11 @@
           },
           {
             "word": "helpful",
-            "meaning": "有用的；愿意帮忙的",
+            "meaning": "乐于助人的",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:29:52.161Z"
           },
           {
             "word": "set",
@@ -7017,11 +6853,11 @@
           },
           {
             "word": "make the bed",
-            "meaning": "整理床铺",
+            "meaning": "铺床",
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-23T13:34:49.071Z"
+            "updatedAt": "2027-01-02T14:29:26.759Z"
           },
           {
             "word": "dish",
@@ -7043,14 +6879,15 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-23T13:34:49.071Z"
+            "updatedAt": "2027-01-02T14:29:26.759Z"
           },
           {
             "word": "helper",
             "meaning": "帮手",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:29:52.161Z"
           },
           {
             "word": "rest",
@@ -7096,10 +6933,11 @@
           },
           {
             "word": "boring",
-            "meaning": "乏味的，无聊的",
+            "meaning": "无聊的",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:29:52.161Z"
           },
           {
             "word": "every day",
@@ -7284,7 +7122,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
+            "updatedAt": "2027-01-02T14:32:11.395Z"
           },
           {
             "word": "glass",
@@ -7443,1178 +7281,6 @@
         ],
         "createdAt": "2026-07-13T07:00:57.735Z"
       },
-      "book_1785486405296": {
-        "id": "book_1785486405296",
-        "type": "book",
-        "name": "五上词组",
-        "parent": "folder_1783923255818",
-        "children": [],
-        "words": [
-          {
-            "word": "get to know",
-            "meaning": "了解",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "each other",
-            "meaning": "相互",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "help with",
-            "meaning": "帮着做",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "warm up",
-            "meaning": "做准备活动",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "make the bed",
-            "meaning": "整理床铺",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T13:34:49.071Z"
-          },
-          {
-            "word": "set the table",
-            "meaning": "摆放餐桌餐具",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T13:34:49.071Z"
-          },
-          {
-            "word": "wash dishes",
-            "meaning": "洗碗",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T13:34:49.071Z"
-          },
-          {
-            "word": "do the washing",
-            "meaning": "洗衣服",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T13:34:49.071Z"
-          },
-          {
-            "word": "take out the rubbish",
-            "meaning": "把垃圾倒出去",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T13:19:08.818Z"
-          },
-          {
-            "word": "sweep the floor",
-            "meaning": "扫地",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T13:19:08.819Z"
-          },
-          {
-            "word": "clean the blackboard",
-            "meaning": "擦黑板",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T13:19:08.819Z"
-          },
-          {
-            "word": "tidy up",
-            "meaning": "整理",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "pick up",
-            "meaning": "拾起",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "water the plants",
-            "meaning": "浇植物",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "turn in",
-            "meaning": "上交",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "book report",
-            "meaning": "读书报告",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "computer project",
-            "meaning": "电脑项目",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "play football",
-            "meaning": "踢足球",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "go shopping",
-            "meaning": "去购物",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "watch films",
-            "meaning": "看电影",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "cook meals",
-            "meaning": "做饭",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have a fever",
-            "meaning": "发烧",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have a sore throat",
-            "meaning": "喉咙痛",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "take medicine",
-            "meaning": "吃药",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "three times a day",
-            "meaning": "一天三次",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "stay at home",
-            "meaning": "待在家里",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have a headache",
-            "meaning": "头疼",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "feel well",
-            "meaning": "感觉好",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "hurt my leg",
-            "meaning": "弄伤腿",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "ask for leave",
-            "meaning": "请假",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "keep healthy",
-            "meaning": "保持健康",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "do exercise",
-            "meaning": "做运动",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "go to bed",
-            "meaning": "上床睡觉",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "get up",
-            "meaning": "起床",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have enough sleep",
-            "meaning": "有足够的睡眠",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "eat healthy",
-            "meaning": "健康饮食",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "order food",
-            "meaning": "点餐",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "save food",
-            "meaning": "节约食物",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "clear the plate",
-            "meaning": "光盘",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "take back",
-            "meaning": "带回",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "keep in the fridge",
-            "meaning": "放在冰箱里",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "come from",
-            "meaning": "来自",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "would like",
-            "meaning": "想要",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "smell good",
-            "meaning": "闻起来好",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "taste good",
-            "meaning": "尝起来好",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "fast food",
-            "meaning": "快餐",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "soft drinks",
-            "meaning": "软饮料",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "plenty of",
-            "meaning": "许多",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "different groups of food",
-            "meaning": "不同种类的食物",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "on time",
-            "meaning": "按时",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:40:33.568Z"
-          },
-          {
-            "word": "play ping-pong",
-            "meaning": "打乒乓球",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "play basketball",
-            "meaning": "打篮球",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "do kung fu",
-            "meaning": "练功夫",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have fun",
-            "meaning": "玩得开心",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "help each other",
-            "meaning": "互相帮助",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T06:29:35.388Z"
-          },
-          {
-            "word": "share things",
-            "meaning": "分享东西",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T06:29:35.388Z"
-          },
-          {
-            "word": "play games",
-            "meaning": "玩游戏",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T06:29:35.388Z"
-          },
-          {
-            "word": "do puzzles",
-            "meaning": "玩拼图",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "make robots",
-            "meaning": "做机器人",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "draw pictures",
-            "meaning": "画画",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "make models",
-            "meaning": "做模型",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "go to school",
-            "meaning": "上学",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "go to the library",
-            "meaning": "去图书馆",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "visit the museum",
-            "meaning": "参观博物馆",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "take notes",
-            "meaning": "记笔记",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "help with homework",
-            "meaning": "帮着做作业",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "bring books",
-            "meaning": "带书",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "write a card",
-            "meaning": "写卡片",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "visit a friend",
-            "meaning": "拜访朋友",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "go to hospital",
-            "meaning": "去医院",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "go to the doctor",
-            "meaning": "去看医生",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "take temperature",
-            "meaning": "量体温",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "drink warm water",
-            "meaning": "喝温水",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have a cold",
-            "meaning": "感冒",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "cough a lot",
-            "meaning": "咳嗽厉害",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "sleep well",
-            "meaning": "睡得好",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "stay happy",
-            "meaning": "保持快乐",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "eat on time",
-            "meaning": "准时吃饭",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "eat enough",
-            "meaning": "吃足够",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "drink milk",
-            "meaning": "喝牛奶",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have rice",
-            "meaning": "吃米饭",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have vegetables",
-            "meaning": "吃蔬菜",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have fruit",
-            "meaning": "吃水果",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have meat",
-            "meaning": "吃肉",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have eggs",
-            "meaning": "吃鸡蛋",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "drink juice",
-            "meaning": "喝果汁",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "drink tea",
-            "meaning": "喝茶",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have lunch",
-            "meaning": "吃午餐",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have breakfast",
-            "meaning": "吃早餐",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have dinner",
-            "meaning": "吃晚餐",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "do chores",
-            "meaning": "做家务",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "make breakfast",
-            "meaning": "做早餐",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T13:34:49.071Z"
-          },
-          {
-            "word": "cook dinner",
-            "meaning": "做晚饭",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T13:34:49.071Z"
-          },
-          {
-            "word": "walk the dog",
-            "meaning": "遛狗",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "feed the dog",
-            "meaning": "喂狗",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "clean the house",
-            "meaning": "打扫房子",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-16T16:02:07.496Z"
-          },
-          {
-            "word": "put away",
-            "meaning": "收好",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "take care of",
-            "meaning": "照顾",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "try one's best",
-            "meaning": "尽最大努力",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "be proud of",
-            "meaning": "以……为自豪",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "be good at",
-            "meaning": "擅长",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "go on the go",
-            "meaning": "边走边吃（随身携带）",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have a look",
-            "meaning": "看一看",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "give a hand",
-            "meaning": "帮把手",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "stand up",
-            "meaning": "站起来",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "fall down",
-            "meaning": "摔倒",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "get well",
-            "meaning": "康复",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-07-31T08:26:45.296Z"
-      },
-      "book_1790085440236": {
-        "id": "book_1790085440236",
-        "type": "book",
-        "name": "U1L1",
-        "parent": "folder_1790085468247",
-        "children": [],
-        "words": [
-          {
-            "word": "Class 2, Grade 5",
-            "meaning": "五年级2班",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "tall",
-            "meaning": "高的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "short",
-            "meaning": "1、矮的；2、短的(short hair 短头发)",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "long hair",
-            "meaning": "长头发",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "cute",
-            "meaning": "可爱的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "a lovely nose",
-            "meaning": "可爱的鼻子",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "big eyes",
-            "meaning": "大眼睛",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "fat",
-            "meaning": "胖的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "thin",
-            "meaning": "瘦的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "come from/be from",
-            "meaning": "来自...",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "play ping-pong/basketball",
-            "meaning": "打乒乓球/打篮球",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "strong",
-            "meaning": "强壮的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "a fan of",
-            "meaning": "...迷",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "good friends",
-            "meaning": "好朋友",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "best friend",
-            "meaning": "最好的朋友",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "do sports",
-            "meaning": "做运动",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T06:29:35.388Z"
-          },
-          {
-            "word": "be good at +V-ing",
-            "meaning": "擅长做...",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-09-22T13:57:20.236Z"
-      },
-      "folder_1790085468247": {
-        "id": "folder_1790085468247",
-        "type": "folder",
-        "name": "五上重点短语",
-        "parent": "folder_1783923255818",
-        "children": [
-          "book_1790085440236",
-          "book_1790085657261",
-          "book_1790085694707"
-        ]
-      },
-      "book_1790085657261": {
-        "id": "book_1790085657261",
-        "type": "book",
-        "name": "U1L2",
-        "parent": "folder_1790085468247",
-        "children": [],
-        "words": [
-          {
-            "word": "with my friends",
-            "meaning": "与朋友一起",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have basketball games",
-            "meaning": "举行篮球比赛",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "at school",
-            "meaning": "在学校",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "after class",
-            "meaning": "课后、课余时间",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "on school days",
-            "meaning": "上学的日子",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "draw pictures on the computer",
-            "meaning": "用电脑绘图",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "basketball training",
-            "meaning": "篮球训练",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "Basketball Club",
-            "meaning": "篮球俱乐部",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have parties",
-            "meaning": "开派对",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "skip rope",
-            "meaning": "跳绳",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "visit the museums",
-            "meaning": "参观博物馆",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "do experiments",
-            "meaning": "做实验",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "kind",
-            "meaning": "善良的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "team",
-            "meaning": "团队",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "visit the Science Museum",
-            "meaning": "参观科学博物馆",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "It's time for ......",
-            "meaning": "到......的时间了",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-09-22T14:00:57.261Z"
-      },
-      "book_1790085694707": {
-        "id": "book_1790085694707",
-        "type": "book",
-        "name": "U1L3",
-        "parent": "folder_1790085468247",
-        "children": [],
-        "words": [
-          {
-            "word": "be kind to each other",
-            "meaning": "相互友善",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "listen to each other",
-            "meaning": "彼此倾听",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "hurt his foot",
-            "meaning": "他的脚受伤",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "help sb. with homework",
-            "meaning": "辅导某人写作业",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "help sb. with studies",
-            "meaning": "辅导某人学习",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "get -well card",
-            "meaning": "祝愿康复卡",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "share good ideas with me",
-            "meaning": "分享好主意",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "give me a nice card",
-            "meaning": "给我一张漂亮的卡片",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "friends in need",
-            "meaning": "患难中的朋友",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "make each other happy",
-            "meaning": "让彼此快乐",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "in hospital",
-            "meaning": "住院",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "interesting books",
-            "meaning": "有趣的书",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "science books",
-            "meaning": "科普书",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "write to sb.",
-            "meaning": "写给...",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "good idea",
-            "meaning": "好主意",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "make me laugh",
-            "meaning": "使我大笑",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "thank-you note",
-            "meaning": "感谢信",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "bring me some books",
-            "meaning": "带一些书给我",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-09-22T14:01:34.707Z"
-      },
       "book_1783923620132": {
         "id": "book_1783923620132",
         "type": "book",
@@ -8631,24 +7297,27 @@
           },
           {
             "word": "lovely",
-            "meaning": "可爱的；美丽的",
+            "meaning": "可爱的",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:20:15.363Z"
           },
           {
             "word": "both",
             "meaning": "两个都",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:20:15.363Z"
           },
           {
             "word": "best",
             "meaning": "最好的",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:35:02.662Z"
           },
           {
             "word": "fan",
@@ -8690,7 +7359,8 @@
             "meaning": "做准备活动",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "train",
@@ -8704,7 +7374,8 @@
             "meaning": "聪明的",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:22:15.240Z"
           },
           {
             "word": "model",
@@ -8719,7 +7390,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:00:58.108Z"
+            "updatedAt": "2027-01-02T14:25:14.914Z"
           },
           {
             "word": "hurt （",
@@ -8937,10 +7608,11 @@
           },
           {
             "word": "move",
-            "meaning": "移动",
+            "meaning": "移动，活动",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:35:02.662Z"
           },
           {
             "word": "ask",
@@ -9000,405 +7672,6 @@
           }
         ],
         "createdAt": "2026-07-13T07:21:54.240Z"
-      },
-      "folder_1791478157418": {
-        "id": "folder_1791478157418",
-        "type": "folder",
-        "name": "五上重点短语",
-        "parent": "folder_1783923255818",
-        "children": [
-          "book_1791478157418",
-          "book_1791478157419",
-          "book_1791478157420",
-          "book_1792166477700",
-          "book_1792166545375",
-          "book_1792166573097",
-          "book_1797330904789",
-          "book_1797330964359",
-          "book_1797331259989"
-        ]
-      },
-      "book_1791478157418": {
-        "id": "book_1791478157418",
-        "type": "book",
-        "name": "U1L1",
-        "parent": "folder_1791478157418",
-        "words": [
-          {
-            "word": "Class 2, Grade 5",
-            "meaning": "五年级2班",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "tall",
-            "meaning": "高的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "short",
-            "meaning": "1、矮的；2、短的(short hair 短头发)",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "long hair",
-            "meaning": "长头发",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "cute",
-            "meaning": "可爱的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "a lovely nose",
-            "meaning": "可爱的鼻子",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "big eyes",
-            "meaning": "大眼睛",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "fat",
-            "meaning": "胖的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "thin",
-            "meaning": "瘦的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "come from/be from",
-            "meaning": "来自...",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "play ping-pong/basketball",
-            "meaning": "打乒乓球/打篮球",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "strong",
-            "meaning": "强壮的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "a fan of",
-            "meaning": "...迷",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "good friends",
-            "meaning": "好朋友",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "best friend",
-            "meaning": "最好的朋友",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "do sports",
-            "meaning": "做运动",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-10-23T06:29:35.388Z"
-          },
-          {
-            "word": "be good at +V-ing",
-            "meaning": "擅长做...",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ]
-      },
-      "book_1791478157419": {
-        "id": "book_1791478157419",
-        "type": "book",
-        "name": "U1L2",
-        "parent": "folder_1791478157418",
-        "words": [
-          {
-            "word": "with my friends",
-            "meaning": "与朋友一起",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have basketball games",
-            "meaning": "举行篮球比赛",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "at school",
-            "meaning": "在学校",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "after class",
-            "meaning": "课后、课余时间",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "on school days",
-            "meaning": "上学的日子",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "draw pictures on the computer",
-            "meaning": "用电脑绘图",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "basketball training",
-            "meaning": "篮球训练",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "Basketball Club",
-            "meaning": "篮球俱乐部",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have parties",
-            "meaning": "开派对",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "skip rope",
-            "meaning": "跳绳",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "visit the museums",
-            "meaning": "参观博物馆",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "do experiments",
-            "meaning": "做实验",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "kind",
-            "meaning": "善良的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "team",
-            "meaning": "团队",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "visit the Science Museum",
-            "meaning": "参观科学博物馆",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "It's time for ......",
-            "meaning": "到......的时间了",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ]
-      },
-      "book_1791478157420": {
-        "id": "book_1791478157420",
-        "type": "book",
-        "name": "U1L3",
-        "parent": "folder_1791478157418",
-        "words": [
-          {
-            "word": "be kind to each other",
-            "meaning": "相互友善",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "listen to each other",
-            "meaning": "彼此倾听",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "hurt his foot",
-            "meaning": "他的脚受伤",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "help sb. with homework",
-            "meaning": "辅导某人写作业",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "help sb. with studies",
-            "meaning": "辅导某人学习",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "get -well card",
-            "meaning": "祝愿康复卡",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "share good ideas with me",
-            "meaning": "分享好主意",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "give me a nice card",
-            "meaning": "给我一张漂亮的卡片",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "friends in need",
-            "meaning": "患难中的朋友",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "make each other happy",
-            "meaning": "让彼此快乐",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "in hospital",
-            "meaning": "住院",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "interesting books",
-            "meaning": "有趣的书",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "science books",
-            "meaning": "科普书",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "write to sb.",
-            "meaning": "写给...",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "good idea",
-            "meaning": "好主意",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "make me laugh",
-            "meaning": "使我大笑",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "thank-you note",
-            "meaning": "感谢信",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "bring me some books",
-            "meaning": "带一些书给我",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ]
       },
       "book_1791478157421": {
         "id": "book_1791478157421",
@@ -9534,7 +7807,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "when",
@@ -9542,7 +7815,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "than",
@@ -9609,10 +7882,11 @@
           },
           {
             "word": "before",
-            "meaning": "在……之前（介词/连词）：表示时间或顺序在前",
+            "meaning": "在……之前",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:35:02.662Z"
           },
           {
             "word": "under",
@@ -9893,7 +8167,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "might",
@@ -9915,7 +8189,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-12-15T10:40:33.568Z"
+            "updatedAt": "2027-01-02T14:32:40.232Z"
           },
           {
             "word": "must",
@@ -9972,7 +8246,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-10-16T16:02:38.133Z"
+            "updatedAt": "2027-01-02T14:26:35.695Z"
           },
           {
             "word": "how",
@@ -10035,7 +8309,8 @@
             "meaning": "两个都",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:20:15.363Z"
           },
           {
             "word": "neither",
@@ -10101,351 +8376,6 @@
             "examples": []
           }
         ]
-      },
-      "book_1792166477700": {
-        "id": "book_1792166477700",
-        "type": "book",
-        "name": "U2L1",
-        "parent": "folder_1791478157418",
-        "children": [],
-        "words": [
-          {
-            "word": "lunch time",
-            "meaning": "午饭时间",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "club time",
-            "meaning": "社团活动时间",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "on Mondays",
-            "meaning": "在周一",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "from...to...",
-            "meaning": "从…到…",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "labor",
-            "meaning": "劳动",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "morality",
-            "meaning": "道德",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "a.m.",
-            "meaning": "早上",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "p.m.",
-            "meaning": "下午",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "at+时间点",
-            "meaning": "在几点",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "want to be a/an",
-            "meaning": "想要成为…",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "after-school clubs",
-            "meaning": "课后社团",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "an art club",
-            "meaning": "一个美术社团",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "make friends with",
-            "meaning": "和…交朋友",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "learn a lot",
-            "meaning": "学到很多",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "paint pictures",
-            "meaning": "画画",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "What a/an+形容词+名词!",
-            "meaning": "多么…",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-10-16T16:01:17.700Z"
-      },
-      "book_1792166545375": {
-        "id": "book_1792166545375",
-        "type": "book",
-        "name": "U2L2",
-        "parent": "folder_1791478157418",
-        "children": [],
-        "words": [
-          {
-            "word": "at weekends",
-            "meaning": "在周末",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "this weekend",
-            "meaning": "这个周末",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "play chess",
-            "meaning": "下棋",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have a reading party",
-            "meaning": "进行阅读派对",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "visit my grandma",
-            "meaning": "探望我的奶奶",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "feed the animals",
-            "meaning": "喂动物",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "live in",
-            "meaning": "居住在…",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "family",
-            "meaning": "家庭；家人",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "cousin",
-            "meaning": "堂/表兄弟姐妹",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "aunt",
-            "meaning": "阿姨",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "uncle",
-            "meaning": "叔叔",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "sister",
-            "meaning": "姐妹",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "parents(father+mother)",
-            "meaning": "父母",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "grandparents",
-            "meaning": "外/祖父母",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-10-16T16:02:25.375Z"
-      },
-      "book_1792166573097": {
-        "id": "book_1792166573097",
-        "type": "book",
-        "name": "U2L3",
-        "parent": "folder_1791478157418",
-        "children": [],
-        "words": [
-          {
-            "word": "this...",
-            "meaning": "这个...",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "next...",
-            "meaning": "下一个...",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "this morning",
-            "meaning": "今天早上",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "this afternoon",
-            "meaning": "今天下午",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "this evening",
-            "meaning": "今天晚上",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "tonight",
-            "meaning": "今晚",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "the day after tomorrow",
-            "meaning": "后天",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "on Sunday",
-            "meaning": "在周日",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "on+星期",
-            "meaning": "在星期几",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "for +时间段",
-            "meaning": "持续...",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "need +名词",
-            "meaning": "需要某物",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "need to+V原",
-            "meaning": "需要做某事",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "which one",
-            "meaning": "哪一个",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "... and I + V原",
-            "meaning": "我和...",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "I + V原 + with...",
-            "meaning": "一起做某事",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-10-16T16:02:53.097Z"
       },
       "folder_1792692461673": {
         "id": "folder_1792692461673",
@@ -12400,10 +10330,11 @@
           },
           {
             "word": "tidy up the desks and chairs",
-            "meaning": "整理桌椅",
+            "meaning": "整理桌子和椅子",
             "pronunciation": "",
             "partOfSpeech": "",
-            "examples": []
+            "examples": [],
+            "updatedAt": "2027-01-02T14:28:58.619Z"
           },
           {
             "word": "take out the rubbish-",
@@ -13521,7 +11452,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
+            "updatedAt": "2027-01-02T14:32:11.395Z"
           },
           {
             "word": "Orange juice",
@@ -13529,7 +11460,7 @@
             "pronunciation": "",
             "partOfSpeech": "",
             "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
+            "updatedAt": "2027-01-02T14:32:11.395Z"
           }
         ],
         "createdAt": "2026-10-23T13:53:29.860Z"
@@ -14095,345 +12026,6 @@
         ],
         "createdAt": "2026-10-23T14:02:20.165Z"
       },
-      "book_1797330904789": {
-        "id": "book_1797330904789",
-        "type": "book",
-        "name": "U4L1",
-        "parent": "folder_1791478157418",
-        "children": [],
-        "words": [
-          {
-            "word": "sour",
-            "meaning": "酸的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "bitter",
-            "meaning": "苦的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "salty",
-            "meaning": "咸的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "England",
-            "meaning": "英格兰",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "spaghetti",
-            "meaning": "意大利面",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "yummy/tasty",
-            "meaning": "美味的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "foods around the world",
-            "meaning": "世界各地美食",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "different",
-            "meaning": "不同的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "I would like=I'd like",
-            "meaning": "我想要",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "sweet",
-            "meaning": "甜的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "spicy/hot",
-            "meaning": "辣的",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "America=the USA",
-            "meaning": "美国",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "Italy",
-            "meaning": "意大利",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "Thailand",
-            "meaning": "泰国",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "hamburger",
-            "meaning": "汉堡",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "come from=be from",
-            "meaning": "来自",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "have it with tea",
-            "meaning": "搭配着茶来吃",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "on the go",
-            "meaning": "在路上",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-12-15T10:35:04.789Z"
-      },
-      "book_1797330964359": {
-        "id": "book_1797330964359",
-        "type": "book",
-        "name": "U4L2",
-        "parent": "folder_1791478157418",
-        "children": [],
-        "words": [
-          {
-            "word": "dining out",
-            "meaning": "外出就餐",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "starters",
-            "meaning": "前菜",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "drinks",
-            "meaning": "饮品",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "a glass of",
-            "meaning": "一杯…",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "a cup of",
-            "meaning": "一杯…",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "let me think",
-            "meaning": "让我想想",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "way(s)",
-            "meaning": "方法",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "meat",
-            "meaning": "肉类",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "main courses",
-            "meaning": "主菜",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "chicken",
-            "meaning": "鸡肉",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "too much",
-            "meaning": "太多",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "two glasses of",
-            "meaning": "两杯…",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "two cups of",
-            "meaning": "两杯…",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "think well",
-            "meaning": "仔细思考",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          },
-          {
-            "word": "clear your plate",
-            "meaning": "光盘行动",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": [],
-            "updatedAt": "2026-12-15T10:37:13.098Z"
-          }
-        ],
-        "createdAt": "2026-12-15T10:36:04.359Z"
-      },
-      "book_1797331259989": {
-        "id": "book_1797331259989",
-        "type": "book",
-        "name": "U4L3",
-        "parent": "folder_1791478157418",
-        "children": [],
-        "words": [
-          {
-            "word": "groups",
-            "meaning": "种类",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "grains",
-            "meaning": "谷物",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "for breakfast/lunch/dinner",
-            "meaning": "早餐/午餐/晚餐吃…",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "scan-scanning",
-            "meaning": "查看",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "good for you",
-            "meaning": "对你有好处",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "dairy",
-            "meaning": "奶制品",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "protein",
-            "meaning": "蛋白质",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "fried food",
-            "meaning": "油炸食品",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          },
-          {
-            "word": "shouldn't",
-            "meaning": "不应该",
-            "pronunciation": "",
-            "partOfSpeech": "",
-            "examples": []
-          }
-        ],
-        "createdAt": "2026-12-15T10:40:59.989Z"
-      },
       "book_1797772148592": {
         "id": "book_1797772148592",
         "type": "book",
@@ -14788,60 +12380,1817 @@
           }
         ],
         "createdAt": "2026-12-20T13:19:11.748Z"
+      },
+      "folder_1798899646284": {
+        "id": "folder_1798899646284",
+        "type": "folder",
+        "name": "五上词组",
+        "parent": "folder_1783923255818",
+        "children": [
+          "book_1798899661645",
+          "book_1798899775191",
+          "book_1798899838280",
+          "book_1798899939693",
+          "book_1798899983274",
+          "book_1798900012028",
+          "book_1798900152914",
+          "book_1798900180062",
+          "book_1798900223749",
+          "book_1798900314152",
+          "book_1798900348232",
+          "book_1798900380954",
+          "book_1798900453620",
+          "book_1798900489169",
+          "book_1798900513348"
+        ]
+      },
+      "book_1798899661645": {
+        "id": "book_1798899661645",
+        "type": "book",
+        "name": "U1L1",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "Class 2, Grade 5",
+            "meaning": "五年级2班",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "tall",
+            "meaning": "高的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "short",
+            "meaning": "矮的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "short 短的(short hair",
+            "meaning": "短头发)",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "long hair",
+            "meaning": "长头发",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "cute",
+            "meaning": "可爱的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "a lovely nose",
+            "meaning": "可爱的鼻子",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "big eyes",
+            "meaning": "大眼睛",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "fat",
+            "meaning": "胖的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "thin",
+            "meaning": "瘦的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "come from/ be from",
+            "meaning": "来自...",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "play ping-pong/basketball",
+            "meaning": "打乒乓球/打篮球",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "strong",
+            "meaning": "强壮的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "a fan of ...",
+            "meaning": "迷",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "good friends",
+            "meaning": "好朋友",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "best friend",
+            "meaning": "最好的朋友",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "do sports",
+            "meaning": "做运动",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "do kung fu",
+            "meaning": "练功夫",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "be good at +V-ing",
+            "meaning": "擅长做...",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:21:01.645Z"
+      },
+      "book_1798899775191": {
+        "id": "book_1798899775191",
+        "type": "book",
+        "name": "U1L2",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "with my friends",
+            "meaning": "与朋友一起",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "help each other",
+            "meaning": "互相帮助",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2027-01-02T14:23:46.138Z"
+          },
+          {
+            "word": "share things",
+            "meaning": "分享东西",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have basketball games",
+            "meaning": "举行篮球比赛",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "at school",
+            "meaning": "在学校",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "after class",
+            "meaning": "课后、课余时间",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "on school days",
+            "meaning": "上学的日子",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "clever boy",
+            "meaning": "聪明的男孩",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "draw pictures on the computer",
+            "meaning": "用电脑绘图",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "go to the library",
+            "meaning": "去图书馆",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "basketball training",
+            "meaning": "篮球训练",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Basketball Club",
+            "meaning": "篮球俱乐部",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "do puzzles",
+            "meaning": "玩拼图",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have parties",
+            "meaning": "开派对",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "skip rope",
+            "meaning": "跳绳",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "visit the museums",
+            "meaning": "参观博物馆",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "do experiments",
+            "meaning": "做实验",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "kind",
+            "meaning": "善良的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "make robots",
+            "meaning": "制作机器人",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "make models",
+            "meaning": "做模型",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "team",
+            "meaning": "团队",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "visit the Science Museum",
+            "meaning": "参观科学博物馆",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "It's time for ......",
+            "meaning": "到......的时间了",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:22:55.191Z"
+      },
+      "book_1798899838280": {
+        "id": "book_1798899838280",
+        "type": "book",
+        "name": "U1L3",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "be kind to each other",
+            "meaning": "相互友善",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "listen to each other",
+            "meaning": "彼此倾听",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "hurt his foot",
+            "meaning": "他的脚受伤",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "take notes",
+            "meaning": "写笔记",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "help sb. with homework",
+            "meaning": "辅导某人写作业",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "help sb. with studies",
+            "meaning": "辅导某人学习",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "get -well card",
+            "meaning": "祝愿康复卡",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "share good ideas with me",
+            "meaning": "分享好主意",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "give me a nice card",
+            "meaning": "给我一张漂亮的卡片",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "friends in need",
+            "meaning": "患难中的朋友",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "make each other happy",
+            "meaning": "让彼此快乐",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "in hospital",
+            "meaning": "住院",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "interesting books",
+            "meaning": "有趣的书",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "science books",
+            "meaning": "科普书",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "write to sb.",
+            "meaning": "写给...",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "good idea",
+            "meaning": "好主意",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "make me laugh",
+            "meaning": "使我大笑",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "thank-you note",
+            "meaning": "感谢信",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "bring me some books",
+            "meaning": "带一些书给我",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:23:58.280Z"
+      },
+      "book_1798899939693": {
+        "id": "book_1798899939693",
+        "type": "book",
+        "name": "U2L1",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "lunch time",
+            "meaning": "午饭时间",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "club time",
+            "meaning": "社团活动时间",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "on Mondays",
+            "meaning": "在周一",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "from...to...",
+            "meaning": "从…到…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "labor",
+            "meaning": "劳动",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "morality",
+            "meaning": "道德",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "a.m.",
+            "meaning": "早上",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "p.m.",
+            "meaning": "下午",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "at+时间点",
+            "meaning": "在几点",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "want to be a/an",
+            "meaning": "想要成为…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "after-school clubs",
+            "meaning": "课后社团",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "an art club",
+            "meaning": "一个美术社团",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "make friends with",
+            "meaning": "和…交朋友",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "learn a lot",
+            "meaning": "学到很多",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "paint pictures",
+            "meaning": "画画",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "What a/an+形容词+名词!",
+            "meaning": "多么…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:25:39.693Z"
+      },
+      "book_1798899983274": {
+        "id": "book_1798899983274",
+        "type": "book",
+        "name": "U2L2",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "at weekends",
+            "meaning": "在周末",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "this weekend",
+            "meaning": "这个周末",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "play chess",
+            "meaning": "下棋",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have a reading party",
+            "meaning": "进行阅读派对",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "visit my grandma",
+            "meaning": "探望我的奶奶",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "clean the house",
+            "meaning": "打扫房子",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "feed the animals",
+            "meaning": "喂动物",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "live in",
+            "meaning": "居住在…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "family",
+            "meaning": "家庭；家人",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "cousin",
+            "meaning": "堂/表兄弟姐妹",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "aunt",
+            "meaning": "阿姨",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "uncle",
+            "meaning": "叔叔",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "sister",
+            "meaning": "姐妹",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "parents(father+mother)",
+            "meaning": "父母",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "grandparents",
+            "meaning": "外/祖父母",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:26:23.274Z"
+      },
+      "book_1798900012028": {
+        "id": "book_1798900012028",
+        "type": "book",
+        "name": "U2L3",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "this...",
+            "meaning": "这个...",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "next...",
+            "meaning": "下一个...",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "this morning",
+            "meaning": "今天早上",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "this afternoon",
+            "meaning": "今天下午",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "this evening",
+            "meaning": "今天晚上",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "tonight",
+            "meaning": "今晚",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "the day after tomorrow",
+            "meaning": "后天",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "on Sunday",
+            "meaning": "在周日",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "on+星期",
+            "meaning": "在星期几",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "for +时间段",
+            "meaning": "持续...",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "need +名词",
+            "meaning": "需要某物",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "need to+V原",
+            "meaning": "需要做某事",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "which one",
+            "meaning": "哪一个",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "... and I + V原",
+            "meaning": "我和...",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "I + V原 + with...",
+            "meaning": "一起做某事",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:26:52.028Z"
+      },
+      "book_1798900152914": {
+        "id": "book_1798900152914",
+        "type": "book",
+        "name": "U3L1",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "share school duties",
+            "meaning": "分担学校值日",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "clean the blackboard",
+            "meaning": "擦黑板",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "sweep the floor",
+            "meaning": "扫地",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "take out the rubbish",
+            "meaning": "拿走垃圾",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "set the table",
+            "meaning": "摆好餐具",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "pick up litter",
+            "meaning": "捡起垃圾",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "water plants",
+            "meaning": "为植物浇水",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "children",
+            "meaning": "孩子们",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "open day",
+            "meaning": "开放日",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "in the art room",
+            "meaning": "美术室",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "in the dining hall",
+            "meaning": "在餐厅",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:29:12.914Z"
+      },
+      "book_1798900180062": {
+        "id": "book_1798900180062",
+        "type": "book",
+        "name": "U3L2",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "chore(s)",
+            "meaning": "家务",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "make breakfast",
+            "meaning": "做早餐",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "cook dinner",
+            "meaning": "煮晚饭",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "wash(es) dishes",
+            "meaning": "洗碗",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "wash the vegetables",
+            "meaning": "洗蔬菜",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "walk the dog",
+            "meaning": "遛狗",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "cook some noodles",
+            "meaning": "煮一些面条",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have a good rest",
+            "meaning": "好好休息",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "before/after school",
+            "meaning": "上学前/放学后",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "plan",
+            "meaning": "计划",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "at noon",
+            "meaning": "中午",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "at first/then/next/after that/at last",
+            "meaning": "首先/接着/然后/在那之后/最后",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:29:40.062Z"
+      },
+      "book_1798900223749": {
+        "id": "book_1798900223749",
+        "type": "book",
+        "name": "U3L3",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "enjoy+Ving",
+            "meaning": "享受",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "feed the dog",
+            "meaning": "喂狗",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "be proud of",
+            "meaning": "为...感到自豪",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "different",
+            "meaning": "不同的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": [],
+            "updatedAt": "2027-01-02T14:31:34.534Z"
+          },
+          {
+            "word": "pet",
+            "meaning": "宠物",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "share food with...",
+            "meaning": "和...分享食物",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "try my best to...",
+            "meaning": "尽我最大努力做",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:30:23.749Z"
+      },
+      "book_1798900314152": {
+        "id": "book_1798900314152",
+        "type": "book",
+        "name": "U4L1",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "sour",
+            "meaning": "酸的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "bitter",
+            "meaning": "苦的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "salty",
+            "meaning": "咸的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "England",
+            "meaning": "英格兰",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "spaghetti",
+            "meaning": "意大利面",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "yummy/tasty",
+            "meaning": "美味的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "foods around the world",
+            "meaning": "世界各地美食",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "I would like=I'd like",
+            "meaning": "我想要",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "sweet",
+            "meaning": "甜的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "spicy/hot",
+            "meaning": "辣的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "America=the USA",
+            "meaning": "美国",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Italy",
+            "meaning": "意大利",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "Thailand",
+            "meaning": "泰国",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "hamburger",
+            "meaning": "汉堡",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "come from=be from",
+            "meaning": "来自",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have it with tea",
+            "meaning": "搭配着茶来吃",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "on the go",
+            "meaning": "在路上",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:31:54.152Z"
+      },
+      "book_1798900348232": {
+        "id": "book_1798900348232",
+        "type": "book",
+        "name": "U4L2",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "dining out",
+            "meaning": "外出就餐",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "starters",
+            "meaning": "前菜",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "drinks",
+            "meaning": "饮品",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "a glass of",
+            "meaning": "一杯…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "a cup of",
+            "meaning": "一杯…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "let me think",
+            "meaning": "让我想想",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "way(s)",
+            "meaning": "方法",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "meat",
+            "meaning": "肉类",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "main courses",
+            "meaning": "主菜",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "chicken",
+            "meaning": "鸡肉",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "too much",
+            "meaning": "太多",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "two glasses of",
+            "meaning": "两杯…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "two cups of",
+            "meaning": "两杯…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "think well",
+            "meaning": "仔细思考",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "clear your plate",
+            "meaning": "光盘行动",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:32:28.232Z"
+      },
+      "book_1798900380954": {
+        "id": "book_1798900380954",
+        "type": "book",
+        "name": "U4L3",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "groups",
+            "meaning": "种类",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "grains",
+            "meaning": "谷物",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "for+三餐 for breakfast/lunch/dinner",
+            "meaning": "早餐/午餐/晚餐吃…",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "scan-scanning",
+            "meaning": "查看",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "good for you",
+            "meaning": "对你有好处",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "dairy",
+            "meaning": "奶制品",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "protein",
+            "meaning": "蛋白质",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "fried food",
+            "meaning": "油炸食品",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "shouldn't",
+            "meaning": "不应该",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "on time",
+            "meaning": "按时",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:33:00.954Z"
+      },
+      "book_1798900453620": {
+        "id": "book_1798900453620",
+        "type": "book",
+        "name": "U5L1",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "see the doctor",
+            "meaning": "看医生",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "a few",
+            "meaning": "一些",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "feel sick",
+            "meaning": "觉得不适",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "be ill",
+            "meaning": "生病的",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "stay in bed",
+            "meaning": "卧病在床",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "hospital",
+            "meaning": "医院",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "cough a lot",
+            "meaning": "咳得厉害",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "minute",
+            "meaning": "分钟",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "later",
+            "meaning": "稍后",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "be runing a fever",
+            "meaning": "正在发烧",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have/get/catch a cold",
+            "meaning": "患上感冒",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have a running nose",
+            "meaning": "流鼻涕",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "stay at home",
+            "meaning": "待在家里",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "warm water",
+            "meaning": "温水",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "cold drinks",
+            "meaning": "冷饮",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "patient",
+            "meaning": "病人",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have a toothache",
+            "meaning": "牙疼",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have a stomachache",
+            "meaning": "肚子疼",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have an earache",
+            "meaning": "耳朵疼",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have a high fever",
+            "meaning": "高烧",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "once a week",
+            "meaning": "一周一次",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "twice a month",
+            "meaning": "一月两次",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "three times a year",
+            "meaning": "一年三次",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "dress warm",
+            "meaning": "穿暖和点",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "sleep well",
+            "meaning": "睡得好",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:34:13.620Z"
+      },
+      "book_1798900489169": {
+        "id": "book_1798900489169",
+        "type": "book",
+        "name": "U5L2",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "stay happy",
+            "meaning": "保持开心",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "get well",
+            "meaning": "康复",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "worry about",
+            "meaning": "担心",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have a fall",
+            "meaning": "摔倒",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "ask for a leave",
+            "meaning": "请假",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "fall down",
+            "meaning": "摔倒",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "give me a hand",
+            "meaning": "帮一下忙",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "hear",
+            "meaning": "听见",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "nurse",
+            "meaning": "护士",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have a look",
+            "meaning": "看一看",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:34:49.169Z"
+      },
+      "book_1798900513348": {
+        "id": "book_1798900513348",
+        "type": "book",
+        "name": "U5L3",
+        "parent": "folder_1798899646284",
+        "children": [],
+        "words": [
+          {
+            "word": "keep healthy",
+            "meaning": "保持健康",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "have no idea",
+            "meaning": "不知道",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "eight hours of sleep",
+            "meaning": "八小时的睡眠",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "smile",
+            "meaning": "微笑",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "grandmother",
+            "meaning": "奶奶，外婆",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "one year old",
+            "meaning": "一岁",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "get up early",
+            "meaning": "早起",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "two years old",
+            "meaning": "两岁",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "go to bed early",
+            "meaning": "早睡",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "walk",
+            "meaning": "走路",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "dance",
+            "meaning": "跳舞",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          },
+          {
+            "word": "first,/Second,/Third,/Fourth,",
+            "meaning": "第一，第二，第三，第四，...",
+            "pronunciation": "",
+            "partOfSpeech": "",
+            "examples": []
+          }
+        ],
+        "createdAt": "2027-01-02T14:35:13.348Z"
       }
     },
     "deletedWords": {
-      "class 2, grade 5": "2026-10-08T17:31:55.156Z",
-      "tall": "2026-10-08T17:31:55.156Z",
-      "short": "2026-10-08T17:31:55.156Z",
-      "long hair": "2026-10-08T17:31:55.156Z",
-      "cute": "2026-10-08T17:31:55.156Z",
-      "a lovely nose": "2026-10-08T17:31:55.156Z",
-      "big eyes": "2026-10-08T17:31:55.156Z",
-      "fat": "2026-10-08T17:31:55.156Z",
-      "thin": "2026-10-08T17:31:55.156Z",
+      "class 2, grade 5": "2027-01-02T14:21:04.134Z",
+      "tall": "2027-01-02T14:21:04.134Z",
+      "short": "2027-01-02T14:21:04.134Z",
+      "long hair": "2027-01-02T14:21:04.134Z",
+      "cute": "2027-01-02T14:21:04.134Z",
+      "a lovely nose": "2027-01-02T14:21:04.134Z",
+      "big eyes": "2027-01-02T14:21:04.134Z",
+      "fat": "2027-01-02T14:21:04.134Z",
+      "thin": "2027-01-02T14:21:04.134Z",
       "come from/be from": "2026-10-08T17:31:55.156Z",
-      "play ping-pong/basketball": "2026-10-08T17:31:55.156Z",
-      "strong": "2026-10-08T17:31:55.156Z",
+      "play ping-pong/basketball": "2027-01-02T14:21:04.134Z",
+      "strong": "2027-01-02T14:21:04.134Z",
       "a fan of": "2026-10-08T17:31:55.156Z",
-      "good friends": "2026-10-08T17:31:55.156Z",
-      "best friend": "2026-10-08T17:31:55.156Z",
-      "do sports": "2026-10-08T17:31:55.156Z",
-      "be good at +v-ing": "2026-10-08T17:31:55.156Z",
-      "with my friends": "2026-10-20T12:14:51.283Z",
-      "have basketball games": "2026-10-20T12:14:51.283Z",
-      "at school": "2026-10-20T12:14:51.283Z",
-      "after class": "2026-10-20T12:14:51.283Z",
-      "on school days": "2026-10-20T12:14:51.283Z",
-      "draw pictures on the computer": "2026-10-20T12:14:51.283Z",
-      "basketball training": "2026-10-20T12:14:51.283Z",
-      "basketball club": "2026-10-20T12:14:51.283Z",
-      "have parties": "2026-10-20T12:14:51.283Z",
-      "skip rope": "2026-10-20T12:14:51.283Z",
-      "visit the museums": "2026-10-20T12:14:51.283Z",
-      "do experiments": "2026-10-20T12:14:51.283Z",
-      "kind": "2026-10-20T12:14:51.283Z",
-      "team": "2026-10-20T12:14:51.283Z",
-      "visit the science museum": "2026-10-20T12:14:51.283Z",
-      "it's time for ......": "2026-10-20T12:14:51.283Z",
-      "be kind to each other": "2026-09-23T02:54:39.685Z",
-      "listen to each other": "2026-09-23T02:54:39.685Z",
-      "hurt his foot": "2026-09-23T02:54:39.685Z",
-      "help sb. with homework": "2026-09-23T02:54:39.685Z",
-      "help sb. with studies": "2026-09-23T02:54:39.685Z",
-      "get -well card": "2026-09-23T02:54:39.685Z",
-      "share good ideas with me": "2026-09-23T02:54:39.685Z",
-      "give me a nice card": "2026-09-23T02:54:39.685Z",
-      "friends in need": "2026-09-23T02:54:39.685Z",
-      "make each other happy": "2026-09-23T02:54:39.685Z",
-      "in hospital": "2026-09-23T02:54:39.685Z",
-      "interesting books": "2026-09-23T02:54:39.685Z",
-      "science books": "2026-09-23T02:54:39.685Z",
-      "write to sb.": "2026-09-23T02:54:39.685Z",
-      "good idea": "2026-09-23T02:54:39.685Z",
-      "make me laugh": "2026-09-23T02:54:39.685Z",
-      "thank-you note": "2026-09-23T02:54:39.685Z",
-      "bring me some books": "2026-09-23T02:54:39.685Z",
+      "good friends": "2027-01-02T14:21:04.134Z",
+      "best friend": "2027-01-02T14:21:04.134Z",
+      "do sports": "2027-01-02T14:21:04.134Z",
+      "be good at +v-ing": "2027-01-02T14:21:04.134Z",
+      "with my friends": "2027-01-02T14:23:34.288Z",
+      "have basketball games": "2027-01-02T14:23:34.288Z",
+      "at school": "2027-01-02T14:23:34.288Z",
+      "after class": "2027-01-02T14:23:34.288Z",
+      "on school days": "2027-01-02T14:23:34.288Z",
+      "draw pictures on the computer": "2027-01-02T14:23:34.288Z",
+      "basketball training": "2027-01-02T14:23:34.288Z",
+      "basketball club": "2027-01-02T14:23:34.288Z",
+      "have parties": "2027-01-02T14:23:34.288Z",
+      "skip rope": "2027-01-02T14:23:34.288Z",
+      "visit the museums": "2027-01-02T14:23:34.288Z",
+      "do experiments": "2027-01-02T14:23:34.288Z",
+      "kind": "2027-01-02T14:23:34.288Z",
+      "team": "2027-01-02T14:23:34.288Z",
+      "visit the science museum": "2027-01-02T14:23:34.288Z",
+      "it's time for ......": "2027-01-02T14:23:34.288Z",
+      "be kind to each other": "2027-01-02T14:24:00.643Z",
+      "listen to each other": "2027-01-02T14:24:00.643Z",
+      "hurt his foot": "2027-01-02T14:24:00.643Z",
+      "help sb. with homework": "2027-01-02T14:24:00.643Z",
+      "help sb. with studies": "2027-01-02T14:24:00.643Z",
+      "get -well card": "2027-01-02T14:24:00.643Z",
+      "share good ideas with me": "2027-01-02T14:24:00.643Z",
+      "give me a nice card": "2027-01-02T14:24:00.643Z",
+      "friends in need": "2027-01-02T14:24:00.643Z",
+      "make each other happy": "2027-01-02T14:24:00.643Z",
+      "in hospital": "2027-01-02T14:24:00.643Z",
+      "interesting books": "2027-01-02T14:24:00.643Z",
+      "science books": "2027-01-02T14:24:00.643Z",
+      "write to sb.": "2027-01-02T14:24:00.643Z",
+      "good idea": "2027-01-02T14:24:00.643Z",
+      "make me laugh": "2027-01-02T14:24:00.643Z",
+      "thank-you note": "2027-01-02T14:24:00.643Z",
+      "bring me some books": "2027-01-02T14:24:00.643Z",
       "grade": "2026-12-15T10:43:58.523Z",
       "lovely": "2026-12-15T10:43:58.523Z",
       "both": "2026-12-15T10:43:58.523Z",
@@ -14962,7 +14311,7 @@
       "join the tennis club": "2026-10-08T17:04:30.165Z",
       "play tennis": "2026-10-08T17:04:30.165Z",
       "do the long jump": "2026-10-08T17:04:30.165Z",
-      "do kung fu": "2026-10-08T17:04:30.166Z",
+      "do kung fu": "2027-01-02T14:21:04.134Z",
       "come on": "2026-10-08T17:04:30.166Z",
       "one": "2026-10-08T17:28:52.634Z",
       "two": "2026-10-08T17:28:52.634Z",
@@ -15059,51 +14408,51 @@
       "just": "2026-10-08T17:30:37.605Z",
       "only": "2026-10-08T17:30:37.605Z",
       "also": "2026-12-15T10:39:30.621Z",
-      "lunch time": "2026-10-21T14:58:04.638Z",
-      "club time": "2026-10-21T14:58:04.638Z",
-      "on mondays": "2026-10-21T14:58:04.638Z",
-      "from...to...": "2026-10-21T14:58:04.638Z",
-      "labor": "2026-10-21T14:58:04.638Z",
-      "morality": "2026-10-21T14:58:04.638Z",
-      "a.m.": "2026-10-21T14:58:04.638Z",
-      "p.m.": "2026-10-21T14:58:04.638Z",
-      "at+时间点": "2026-10-21T14:12:13.353Z",
-      "want to be a/an": "2026-10-21T14:58:04.638Z",
-      "after-school clubs": "2026-10-21T14:58:04.638Z",
-      "an art club": "2026-10-21T14:58:04.638Z",
-      "make friends with": "2026-10-21T14:58:04.638Z",
-      "learn a lot": "2026-10-21T14:58:04.638Z",
-      "paint pictures": "2026-10-21T14:58:04.638Z",
-      "what a/an+形容词+名词!": "2026-10-21T14:12:07.890Z",
-      "at weekends": "2026-10-21T14:58:04.638Z",
-      "this weekend": "2026-10-21T14:58:04.638Z",
-      "play chess": "2026-10-21T14:58:04.638Z",
-      "have a reading party": "2026-10-21T14:58:04.638Z",
-      "visit my grandma": "2026-10-21T14:58:04.638Z",
-      "feed the animals": "2026-10-21T14:58:04.638Z",
-      "live in": "2026-10-21T14:58:04.638Z",
-      "family": "2026-10-21T14:58:04.638Z",
-      "cousin": "2026-10-21T14:58:04.638Z",
-      "aunt": "2026-10-21T14:58:04.638Z",
-      "uncle": "2026-10-21T14:58:04.638Z",
-      "sister": "2026-10-21T14:58:04.638Z",
-      "parents(father+mother)": "2026-10-21T14:58:04.638Z",
-      "grandparents": "2026-10-21T14:58:04.639Z",
-      "this...": "2026-12-15T10:31:50.347Z",
-      "next...": "2026-12-15T10:31:50.347Z",
-      "this morning": "2026-12-15T10:31:50.347Z",
-      "this afternoon": "2026-12-15T10:31:50.347Z",
-      "this evening": "2026-12-15T10:31:50.347Z",
-      "tonight": "2026-12-15T10:31:50.347Z",
-      "the day after tomorrow": "2026-12-15T10:31:50.347Z",
-      "on sunday": "2026-12-15T10:31:50.347Z",
-      "on+星期": "2026-12-15T10:31:50.347Z",
-      "for +时间段": "2026-12-15T10:31:50.347Z",
-      "need +名词": "2026-12-15T10:31:50.347Z",
-      "need to+v原": "2026-12-15T10:31:50.347Z",
-      "which one": "2026-12-15T10:31:50.347Z",
-      "... and i + v原": "2026-12-15T10:31:50.347Z",
-      "i + v原 + with...": "2026-12-15T10:31:50.347Z",
+      "lunch time": "2027-01-02T14:25:42.032Z",
+      "club time": "2027-01-02T14:25:42.033Z",
+      "on mondays": "2027-01-02T14:25:42.033Z",
+      "from...to...": "2027-01-02T14:25:42.033Z",
+      "labor": "2027-01-02T14:25:42.033Z",
+      "morality": "2027-01-02T14:25:42.033Z",
+      "a.m.": "2027-01-02T14:25:42.033Z",
+      "p.m.": "2027-01-02T14:25:42.033Z",
+      "at+时间点": "2027-01-02T14:25:42.033Z",
+      "want to be a/an": "2027-01-02T14:25:42.033Z",
+      "after-school clubs": "2027-01-02T14:25:42.033Z",
+      "an art club": "2027-01-02T14:25:42.033Z",
+      "make friends with": "2027-01-02T14:25:42.033Z",
+      "learn a lot": "2027-01-02T14:25:42.033Z",
+      "paint pictures": "2027-01-02T14:25:42.033Z",
+      "what a/an+形容词+名词!": "2027-01-02T14:25:42.033Z",
+      "at weekends": "2027-01-02T14:26:25.224Z",
+      "this weekend": "2027-01-02T14:26:25.224Z",
+      "play chess": "2027-01-02T14:26:25.224Z",
+      "have a reading party": "2027-01-02T14:26:25.225Z",
+      "visit my grandma": "2027-01-02T14:26:25.225Z",
+      "feed the animals": "2027-01-02T14:26:25.225Z",
+      "live in": "2027-01-02T14:26:25.225Z",
+      "family": "2027-01-02T14:26:25.225Z",
+      "cousin": "2027-01-02T14:26:25.225Z",
+      "aunt": "2027-01-02T14:26:25.225Z",
+      "uncle": "2027-01-02T14:26:25.225Z",
+      "sister": "2027-01-02T14:26:25.225Z",
+      "parents(father+mother)": "2027-01-02T14:26:25.225Z",
+      "grandparents": "2027-01-02T14:26:25.225Z",
+      "this...": "2027-01-02T14:26:55.448Z",
+      "next...": "2027-01-02T14:26:55.448Z",
+      "this morning": "2027-01-02T14:26:55.448Z",
+      "this afternoon": "2027-01-02T14:26:55.448Z",
+      "this evening": "2027-01-02T14:26:55.448Z",
+      "tonight": "2027-01-02T14:26:55.448Z",
+      "the day after tomorrow": "2027-01-02T14:26:55.448Z",
+      "on sunday": "2027-01-02T14:26:55.448Z",
+      "on+星期": "2027-01-02T14:26:55.448Z",
+      "for +时间段": "2027-01-02T14:26:55.448Z",
+      "need +名词": "2027-01-02T14:26:55.448Z",
+      "need to+v原": "2027-01-02T14:26:55.448Z",
+      "which one": "2027-01-02T14:26:55.448Z",
+      "... and i + v原": "2027-01-02T14:26:55.448Z",
+      "i + v原 + with...": "2027-01-02T14:26:55.448Z",
       "what day is it today?": "2026-10-23T06:33:37.201Z",
       "it's friday.": "2026-10-23T06:09:10.061Z",
       "we have chinese from monday to friday.": "2026-10-23T06:10:05.664Z",
@@ -15554,48 +14903,48 @@
       "step 4 think and share what you learn in this project.-": "2026-10-23T14:01:53.962Z",
       "the mice like rice and ice cream.": "2026-10-23T14:02:27.262Z",
       "the girl rides a bicycle to do exercise in the city.": "2026-10-23T14:02:27.263Z",
-      "sour": "2026-12-16T11:03:37.477Z",
-      "bitter": "2026-12-16T11:03:37.477Z",
-      "salty": "2026-12-16T11:03:37.477Z",
-      "england": "2026-12-16T11:03:37.477Z",
-      "spaghetti": "2026-12-16T11:03:37.477Z",
-      "yummy/tasty": "2026-12-16T11:03:37.477Z",
-      "foods around the world": "2026-12-16T11:03:37.477Z",
-      "different": "2026-12-16T11:03:37.477Z",
-      "i would like=i'd like": "2026-12-16T11:03:37.477Z",
-      "sweet": "2026-12-16T11:03:37.477Z",
-      "spicy/hot": "2026-12-16T11:03:37.477Z",
-      "america=the usa": "2026-12-16T11:03:37.477Z",
-      "italy": "2026-12-16T11:03:37.477Z",
-      "thailand": "2026-12-16T11:03:37.477Z",
-      "hamburger": "2026-12-16T11:03:37.477Z",
-      "come from=be from": "2026-12-16T11:03:37.477Z",
-      "have it with tea": "2026-12-16T11:03:37.477Z",
-      "on the go": "2026-12-16T11:03:37.477Z",
-      "dining out": "2026-12-16T11:03:37.477Z",
-      "starters": "2026-12-16T11:03:37.477Z",
-      "drinks": "2026-12-16T11:03:37.477Z",
-      "a glass of": "2026-12-16T11:03:37.477Z",
-      "a cup of": "2026-12-16T11:03:37.477Z",
-      "let me think": "2026-12-16T11:03:37.477Z",
-      "way(s)": "2026-12-16T11:03:37.477Z",
-      "meat": "2026-12-16T11:03:37.477Z",
-      "main courses": "2026-12-16T11:03:37.477Z",
-      "chicken": "2026-12-16T11:03:37.477Z",
-      "too much": "2026-12-16T11:03:37.477Z",
-      "two glasses of": "2026-12-16T11:03:37.477Z",
-      "two cups of": "2026-12-16T11:03:37.477Z",
-      "think well": "2026-12-16T11:03:37.477Z",
-      "clear your plate": "2026-12-16T11:03:37.477Z",
-      "groups": "2026-12-16T11:03:37.477Z",
-      "grains": "2026-12-16T11:03:37.477Z",
-      "for+三餐 for breakfast/lunch/dinner": "2026-12-15T10:39:59.429Z",
-      "scan-scanning": "2026-12-16T11:03:37.477Z",
-      "good for you": "2026-12-16T11:03:37.477Z",
-      "dairy": "2026-12-16T11:03:37.477Z",
-      "protein": "2026-12-16T11:03:37.477Z",
-      "fried food": "2026-12-16T11:03:37.477Z",
-      "shouldn't": "2026-12-16T11:03:37.477Z",
+      "sour": "2027-01-02T14:31:59.057Z",
+      "bitter": "2027-01-02T14:31:59.057Z",
+      "salty": "2027-01-02T14:31:59.057Z",
+      "england": "2027-01-02T14:31:59.057Z",
+      "spaghetti": "2027-01-02T14:31:59.057Z",
+      "yummy/tasty": "2027-01-02T14:31:59.057Z",
+      "foods around the world": "2027-01-02T14:31:59.057Z",
+      "different": "2027-01-02T14:30:25.925Z",
+      "i would like=i'd like": "2027-01-02T14:31:59.057Z",
+      "sweet": "2027-01-02T14:31:59.057Z",
+      "spicy/hot": "2027-01-02T14:31:59.057Z",
+      "america=the usa": "2027-01-02T14:31:59.057Z",
+      "italy": "2027-01-02T14:31:59.057Z",
+      "thailand": "2027-01-02T14:31:59.057Z",
+      "hamburger": "2027-01-02T14:31:59.057Z",
+      "come from=be from": "2027-01-02T14:31:59.057Z",
+      "have it with tea": "2027-01-02T14:31:59.057Z",
+      "on the go": "2027-01-02T14:31:59.057Z",
+      "dining out": "2027-01-02T14:32:30.977Z",
+      "starters": "2027-01-02T14:32:30.977Z",
+      "drinks": "2027-01-02T14:32:30.977Z",
+      "a glass of": "2027-01-02T14:32:30.977Z",
+      "a cup of": "2027-01-02T14:32:30.977Z",
+      "let me think": "2027-01-02T14:32:30.977Z",
+      "way(s)": "2027-01-02T14:32:30.977Z",
+      "meat": "2027-01-02T14:32:30.977Z",
+      "main courses": "2027-01-02T14:32:30.977Z",
+      "chicken": "2027-01-02T14:32:30.977Z",
+      "too much": "2027-01-02T14:32:30.977Z",
+      "two glasses of": "2027-01-02T14:32:30.977Z",
+      "two cups of": "2027-01-02T14:32:30.977Z",
+      "think well": "2027-01-02T14:32:30.977Z",
+      "clear your plate": "2027-01-02T14:32:30.977Z",
+      "groups": "2027-01-02T14:33:21.008Z",
+      "grains": "2027-01-02T14:33:21.008Z",
+      "for+三餐 for breakfast/lunch/dinner": "2027-01-02T14:33:21.008Z",
+      "scan-scanning": "2027-01-02T14:33:21.008Z",
+      "good for you": "2027-01-02T14:33:21.008Z",
+      "dairy": "2027-01-02T14:33:21.008Z",
+      "protein": "2027-01-02T14:33:21.008Z",
+      "fried food": "2027-01-02T14:33:21.008Z",
+      "shouldn't": "2027-01-02T14:33:21.008Z",
       "all": "2026-12-15T10:39:30.621Z",
       "already": "2026-12-15T10:39:30.621Z",
       "always": "2026-12-15T10:39:30.621Z",
@@ -15634,24 +14983,24 @@
       "well": "2026-12-15T10:39:30.621Z",
       "yes": "2026-12-15T10:39:30.621Z",
       "for breakfast/lunch/dinner": "2026-12-16T11:03:37.477Z",
-      "flu": "2026-12-20T13:21:51.501Z",
-      "sore": "2026-12-20T13:21:51.501Z",
-      "throat": "2026-12-20T13:21:51.501Z",
-      "fever": "2026-12-20T13:21:51.501Z",
-      "catch": "2026-12-20T13:21:51.501Z",
-      "cold": "2026-12-20T13:21:51.501Z",
-      "cough": "2026-12-20T13:21:51.501Z",
-      "sleep": "2026-12-20T13:21:51.501Z",
-      "feel": "2026-12-20T13:21:51.501Z",
-      "headache": "2026-12-20T13:21:51.501Z",
-      "matter": "2026-12-20T13:21:51.501Z",
-      "temperature": "2026-12-20T13:21:51.501Z",
-      "night": "2026-12-20T13:21:51.501Z",
-      "medicine": "2026-12-20T13:21:51.501Z",
-      "record": "2026-12-20T13:21:51.501Z",
-      "word": "2026-12-20T13:21:51.501Z",
-      "soup": "2026-12-20T13:21:51.501Z",
-      "dress": "2026-12-20T13:21:51.501Z",
+      "flu": "2027-01-02T13:42:56.106Z",
+      "sore": "2027-01-02T13:42:56.106Z",
+      "throat": "2027-01-02T13:42:56.106Z",
+      "fever": "2027-01-02T13:42:56.106Z",
+      "catch": "2027-01-02T13:42:56.106Z",
+      "cold": "2027-01-02T13:42:56.106Z",
+      "cough": "2027-01-02T13:42:56.106Z",
+      "sleep": "2027-01-02T13:42:56.106Z",
+      "feel": "2027-01-02T13:42:56.106Z",
+      "headache": "2027-01-02T13:42:56.106Z",
+      "matter": "2027-01-02T13:42:56.106Z",
+      "temperature": "2027-01-02T13:42:56.106Z",
+      "night": "2027-01-02T13:42:56.106Z",
+      "medicine": "2027-01-02T13:42:56.106Z",
+      "record": "2027-01-02T13:42:56.106Z",
+      "word": "2027-01-02T13:42:56.106Z",
+      "soup": "2027-01-02T13:42:56.106Z",
+      "dress": "2027-01-02T13:42:56.106Z",
       "fall": "2026-12-21T10:34:11.981Z",
       "wet": "2026-12-21T10:34:11.981Z",
       "stand up": "2026-12-21T10:34:11.981Z",
@@ -15746,7 +15095,97 @@
       "holly has a fever.": "2026-12-20T13:19:17.559Z",
       "she has a running nose.": "2026-12-20T13:19:17.559Z",
       "stay": "2026-12-21T10:31:27.073Z",
-      "few": "2026-12-21T10:31:27.074Z"
+      "few": "2026-12-21T10:31:27.074Z",
+      "short 短的(short hair": "2027-01-02T14:21:04.134Z",
+      "come from/ be from": "2027-01-02T14:21:04.134Z",
+      "a fan of ...": "2027-01-02T14:21:04.134Z",
+      "help each other": "2027-01-02T14:23:34.288Z",
+      "share things": "2027-01-02T14:23:34.288Z",
+      "clever 聪明的 (clever boy": "2027-01-02T14:22:01.598Z",
+      "go to the library": "2027-01-02T14:23:34.288Z",
+      "do puzzles": "2027-01-02T14:23:34.288Z",
+      "make robots": "2027-01-02T14:23:34.288Z",
+      "make models": "2027-01-02T14:23:34.288Z",
+      "clever boy": "2027-01-02T14:23:34.288Z",
+      "take notes": "2027-01-02T14:24:00.643Z",
+      "clean the house": "2027-01-02T14:26:25.225Z",
+      "share school duties": "2027-01-02T14:29:14.841Z",
+      "clean the blackboard": "2027-01-02T14:29:14.841Z",
+      "sweep the floor": "2027-01-02T14:29:14.841Z",
+      "take out the rubbish": "2027-01-02T14:29:14.841Z",
+      "set the table": "2027-01-02T14:29:14.841Z",
+      "pick up litter": "2027-01-02T14:29:14.841Z",
+      "water plants": "2027-01-02T14:29:14.841Z",
+      "children": "2027-01-02T14:29:14.841Z",
+      "open day": "2027-01-02T14:29:14.841Z",
+      "in the art room": "2027-01-02T14:29:14.841Z",
+      "in the dining hall": "2027-01-02T14:29:14.841Z",
+      "chore(s)": "2027-01-02T14:29:44.158Z",
+      "make breakfast": "2027-01-02T14:29:44.158Z",
+      "cook dinner": "2027-01-02T14:29:44.158Z",
+      "wash(es) dishes": "2027-01-02T14:29:44.158Z",
+      "wash the vegetables": "2027-01-02T14:29:44.158Z",
+      "walk the dog": "2027-01-02T14:29:44.158Z",
+      "cook some noodles": "2027-01-02T14:29:44.158Z",
+      "have a good rest": "2027-01-02T14:29:44.158Z",
+      "before/after school": "2027-01-02T14:29:44.158Z",
+      "plan": "2027-01-02T14:29:44.158Z",
+      "at noon": "2027-01-02T14:29:44.158Z",
+      "at first/then/next/after that/at last": "2027-01-02T14:29:44.158Z",
+      "enjoy+ving": "2027-01-02T14:30:25.925Z",
+      "feed the dog": "2027-01-02T14:30:25.925Z",
+      "be proud of": "2027-01-02T14:30:25.925Z",
+      "pet": "2027-01-02T14:30:25.925Z",
+      "share food with...": "2027-01-02T14:30:25.925Z",
+      "try my best to...": "2027-01-02T14:30:25.925Z",
+      "on time": "2027-01-02T14:33:21.008Z",
+      "see the doctor": "2027-01-02T14:34:15.457Z",
+      "a few": "2027-01-02T14:34:15.457Z",
+      "feel sick": "2027-01-02T14:34:15.457Z",
+      "be ill": "2027-01-02T14:34:15.457Z",
+      "stay in bed": "2027-01-02T14:34:15.457Z",
+      "hospital": "2027-01-02T14:34:15.457Z",
+      "cough a lot": "2027-01-02T14:34:15.457Z",
+      "minute": "2027-01-02T14:34:15.457Z",
+      "later": "2027-01-02T14:34:15.457Z",
+      "be runing a fever": "2027-01-02T14:34:15.457Z",
+      "have/get/catch a cold": "2027-01-02T14:34:15.457Z",
+      "have a running nose": "2027-01-02T14:34:15.457Z",
+      "stay at home": "2027-01-02T14:34:15.457Z",
+      "warm water": "2027-01-02T14:34:15.457Z",
+      "cold drinks": "2027-01-02T14:34:15.457Z",
+      "patient": "2027-01-02T14:34:15.457Z",
+      "have a toothache": "2027-01-02T14:34:15.457Z",
+      "have a stomachache": "2027-01-02T14:34:15.457Z",
+      "have an earache": "2027-01-02T14:34:15.457Z",
+      "have a high fever": "2027-01-02T14:34:15.457Z",
+      "once a week": "2027-01-02T14:34:15.457Z",
+      "twice a month": "2027-01-02T14:34:15.457Z",
+      "three times a year": "2027-01-02T14:34:15.457Z",
+      "dress warm": "2027-01-02T14:34:15.457Z",
+      "sleep well": "2027-01-02T14:34:15.457Z",
+      "stay happy": "2027-01-02T14:34:50.991Z",
+      "get well": "2027-01-02T14:34:50.991Z",
+      "worry about": "2027-01-02T14:34:50.991Z",
+      "have a fall": "2027-01-02T14:34:50.991Z",
+      "ask for a leave": "2027-01-02T14:34:50.991Z",
+      "fall down": "2027-01-02T14:34:50.991Z",
+      "give me a hand": "2027-01-02T14:34:50.991Z",
+      "hear": "2027-01-02T14:34:50.991Z",
+      "nurse": "2027-01-02T14:34:50.991Z",
+      "have a look": "2027-01-02T14:34:50.991Z",
+      "keep healthy": "2027-01-02T14:35:16.581Z",
+      "have no idea": "2027-01-02T14:35:16.581Z",
+      "eight hours of sleep": "2027-01-02T14:35:16.581Z",
+      "smile": "2027-01-02T14:35:16.581Z",
+      "grandmother": "2027-01-02T14:35:16.581Z",
+      "one year old": "2027-01-02T14:35:16.581Z",
+      "get up early": "2027-01-02T14:35:16.581Z",
+      "two years old": "2027-01-02T14:35:16.581Z",
+      "go to bed early": "2027-01-02T14:35:16.581Z",
+      "walk": "2027-01-02T14:35:16.581Z",
+      "dance": "2027-01-02T14:35:16.581Z",
+      "first,/second,/third,/fourth,": "2027-01-02T14:35:16.581Z"
     },
     "deletedErrors": {
       "idea": "2026-09-23T02:54:46.802Z",
@@ -15808,7 +15247,18 @@
       "五上资料/五上单词/U5": "2026-12-15T10:44:34.335Z",
       "五上资料/五上课文/(P67) U5L1 Listen and say": "2026-12-20T13:08:33.223Z",
       "(P69) U5L1 Listen, read and say": "2026-12-20T13:15:48.434Z",
-      "五上资料/五上课文/(P68) U5L1 Listen, read and talk": "2026-12-20T13:15:53.429Z"
+      "五上资料/五上课文/(P68) U5L1 Listen, read and talk": "2026-12-20T13:15:53.429Z",
+      "五上资料/五上重点短语/U1L1": "2027-01-02T14:14:50.223Z",
+      "五上资料/五上重点短语/U1L2": "2027-01-02T14:14:50.223Z",
+      "五上资料/五上重点短语/U1L3": "2027-01-02T14:14:50.223Z",
+      "五上资料/五上重点短语/U2L1": "2027-01-02T13:40:42.669Z",
+      "五上资料/五上重点短语/U2L2": "2027-01-02T13:40:45.767Z",
+      "五上资料/五上重点短语/U2L3": "2027-01-02T13:40:48.541Z",
+      "五上资料/五上重点短语/U4L2": "2027-01-02T13:40:51.976Z",
+      "五上资料/五上重点短语/U4L1": "2027-01-02T13:40:55.441Z",
+      "五上资料/五上重点短语/U4L3": "2027-01-02T13:40:59.573Z",
+      "五上资料/五上重点短语": "2027-01-02T14:14:50.223Z",
+      "五上资料/五上词组": "2027-01-02T14:20:09.626Z"
     }
   },
   "chinese": {
